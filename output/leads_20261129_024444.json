@@ -1,0 +1,135 @@
+{
+  "success": true,
+  "query": "dental clinic in Manila",
+  "started": "2026-11-29T02:43:59.230407",
+  "finished": "2026-11-29T02:44:44.273868",
+  "scraped_count": 6,
+  "skipped_known": 0,
+  "enriched_count": 2,
+  "leads": [
+    {
+      "input_id": "1bb96a61-f80c-4344-a198-4f30e3d88dbf",
+      "link": "https://www.google.com/maps/place/White+House+Dental+Clinic+-+SM+San+Lazaro/data=!4m7!3m6!1s0x3397b5fd0afa8d47:0xc52c10f65e5929bf!8m2!3d14.6176396!4d120.9859957!16s%2Fg%2F1td4m6_p!19sChIJR436Cv21lzMRvylZXvYQLMU?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+      "title": "White House Dental Clinic - SM San Lazaro",
+      "category": "Dental clinic",
+      "address": "Lower Ground Floor, SM San Lazaro, Felix Huertas St, Corner Lacson Ave, Santa Cruz, Manila, 1014 Metro Manila, Philippines",
+      "open_hours": "{\"Friday\":[\"10 AM–9 PM\"],\"Monday\":[\"10 AM–9 PM\"],\"Saturday\":[\"10 AM–9 PM\"],\"Sunday\":[\"10 AM–9 PM\"],\"Thursday\":[\"10 AM–9 PM\"],\"Tuesday\":[\"10 AM–9 PM\"],\"Wednesday\":[\"10 AM–9 PM\"]}",
+      "popular_times": "{}",
+      "website": "",
+      "phone": "+63 935 343 9000",
+      "plus_code": "JX9P+39 Manila, Metro Manila, Philippines",
+      "review_count": "656",
+      "review_rating": "4.900000",
+      "reviews_per_rating": "{\"1\":10,\"2\":2,\"3\":3,\"4\":38,\"5\":603}",
+      "latitude": "14.617640",
+      "longitude": "120.985996",
+      "cid": "14207749574777973183",
+      "status": "",
+      "descriptions": "",
+      "reviews_link": "",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLca0sDoATpGX8Mqe-yNdFLZaqUHDK8mGObdljUsY0z3m0-WdQTROk3Rp0FbDvj0qWEGzAVyJsNkTA0DIrGRsDgZH9LXlXg_1v32UggRT4bZanqjKKhqk4wxXsQ1xdlLQEOll5iP=w427-h240-k-no",
+      "timezone": "Asia/Manila",
+      "price_range": "",
+      "data_id": "0x3397b5fd0afa8d47:0xc52c10f65e5929bf",
+      "street_view_url": "",
+      "place_id": "ChIJR436Cv21lzMRvylZXvYQLMU",
+      "images": "[]",
+      "reservations": "null",
+      "order_online": "null",
+      "menu": "{\"link\":\"\",\"source\":\"\"}",
+      "owner": "{\"id\":\"100757703022357429394\",\"name\":\"White House Dental Clinic - SM San Lazaro (Owner)\",\"link\":\"https://www.google.com/maps/contrib/100757703022357429394\"}",
+      "complete_address": "{\"borough\":\"Santa Cruz\",\"street\":\"Lower Ground Floor, SM San Lazaro, Felix Huertas St, Corner Lacson Ave\",\"city\":\"Manila\",\"postal_code\":\"1014\",\"state\":\"Metro Manila\",\"country\":\"PH\"}",
+      "credit_cards_accepted": "",
+      "about": "[{\"id\":\"accessibility\",\"name\":\"Accessibility\",\"options\":[{\"name\":\"Wheelchair accessible entrance\",\"enabled\":true},{\"name\":\"Wheelchair accessible parking lot\",\"enabled\":true},{\"name\":\"Wheelchair accessible restroom\",\"enabled\":true}]}]",
+      "user_reviews": "[{\"Name\":\"finn\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjXQsyi5WgDo6pGP-W-C-hWnk1ie6icX_rBZz-hWfWsgAK99f7rc=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"My experience was wonderful! From the desk to the surgery - I was comfortable and was well informed. Doc Mark was generous with explanations and kind with handling the surgery. Doc She also assisted and was gentle and accomodating. I hope more people visit this clinic.\",\"Images\":null,\"When\":\"3 months ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT2sxT2RHWmFNa0l4Y1hSUWIzY3lPWEZEZFVkWlNYYxAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/117019166947699054962/reviews?hl=en-US\",\"posted_at_unix_micros\":1785492863449772,\"updated_at_unix_micros\":1785492863449772,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"My experience was wonderful! From the desk to the surgery - I was comfortable and was well informed. Doc Mark was generous with explanations and kind with handling the surgery. Doc She also assisted and was gentle and accomodating. I hope more people visit this clinic.\",\"text_translated\":\"\",\"published_at\":\"2026-07-31T10:14:23.449772Z\"},{\"Name\":\"Reign Laberinto\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a/ACg8ocJjXu-AcGKVEOPG4MQ7cAje-zEpKQmBX-LdhbC4dg8gm0RZgg=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"i got my x-ray panoramic in this clinic, and it didn't take an hour, they are good at talking and explaining, the staff is nice, friendly and easy to talk too, the place is nice and clean, the sofa is comfortable and soft 💯, overall 100000/10\",\"Images\":null,\"When\":\"a month ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT2tkcWRDMWhZVkJYZDJwbmRGWmFjWEl3WjJaRU9WRRAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/106797618508508284538/reviews?hl=en-US\",\"posted_at_unix_micros\":1792592608262566,\"updated_at_unix_micros\":1792592608262566,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"i got my x-ray panoramic in this clinic, and it didn't take an hour, they are good at talking and explaining, the staff is nice, friendly and easy to talk too, the place is nice and clean, the sofa is comfortable and soft 💯, overall 100000/10\",\"text_translated\":\"\",\"published_at\":\"2026-10-21T14:23:28.262566Z\"},{\"Name\":\"EN B\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjVki8dkZXx4YjqOSIZauHvvzNMphnGhJ6Xn-NGQHNlBAbtUnkI=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"Very convenient. High quality service.\",\"Images\":[\"https://lh3.googleusercontent.com/grass-cs/AABkmLe-Dr6Gl88lwqtrdFS5T55s9cJ9cFNYdVL-yQhyekFTJ9xR9IZQnJjv_NJZ7U1Ui8bOK-lkYz5h-pQKyAKRjn_I2VhtqDNaXJOaZ19dPAV7_1dcYvg8i1iwrv3bgHzIIYMh4G0uehzLXBAY=k-no\"],\"When\":\"3 months ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT2pWc2FIWjZYekpUYWw5UVpUZ3hlVkF0VDAxeVQwRRAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/117252176059684440299/reviews?hl=en-US\",\"posted_at_unix_micros\":1785658974132911,\"updated_at_unix_micros\":1785659053470955,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"Very convenient. High quality service.\",\"text_translated\":\"\",\"published_at\":\"2026-08-02T08:22:54.132911Z\"},{\"Name\":\"Mila Guada Mae Barcelona\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjUMpjL5HYK3699xtBemclpUdLV0_Wnc5zULGQm4L26dMcspp_lz=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"Excellent service! Been having dental problems that really hit my self esteem (not able to smile and eat properly). Super tagal kong dinelay magpaayos ng teeth until one random afternoon after my duty, I stumbled into this clinic sa SM. Had my teeth fixed and dentures done in less than a week!! Super kind staff (sorry po hindi ko na nakuha yung names nila Ma'am) and super thankful to Dr. Velasco for helping me restore my confidence. 🩷 10/10 would recommend! Worth it lahat, and ang bilis ng service. Thank you very much po!\",\"Images\":null,\"When\":\"5 months ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT21WZmNtdE5ObWxQVXpkd2JqUkphVlJMVVhodGVHYxAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/102602826526045083344/reviews?hl=en-US\",\"posted_at_unix_micros\":1782285343193631,\"updated_at_unix_micros\":1782285343193631,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"Excellent service! Been having dental problems that really hit my self esteem (not able to smile and eat properly). Super tagal kong dinelay magpaayos ng teeth until one random afternoon after my duty, I stumbled into this clinic sa SM. Had my teeth fixed and dentures done in less than a week!! Super kind staff (sorry po hindi ko na nakuha yung names nila Ma'am) and super thankful to Dr. Velasco for helping me restore my confidence. 🩷 10/10 would recommend! Worth it lahat, and ang bilis ng service. Thank you very much po!\",\"text_translated\":\"\",\"published_at\":\"2026-06-24T07:15:43.193631Z\"},{\"Name\":\"Aly Vitto\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjUyN7JGd4HLJGta06gVnwm9O7RivbAiofR1uQ8nMgjXooVQePMs=s120-c-rp-mo-ba12-br100\",\"Rating\":5,\"Description\":\"⭐⭐⭐⭐⭐\\nQuick and hassle-free dental X-ray service. Super smooth experience overall. Plus, the receptionist was very kind and accommodating, which made the visit even better. Highly recommended!\",\"Images\":[\"https://lh3.googleusercontent.com/grass-cs/AABkmLfVQLsJ33TDKdUD5HHwXu4-ytmMiqvUWqFOHzF6rUvJR66jIf07hlkjPps_3I2oHC7p1Hhp3SlBH3tMkWdGl_cHceHY0ic51X2hnhR-ZrL6rfY4Z9J4T7QOSUpOn-7oTNOIRZBwPYsqwrOL=k-no\"],\"When\":\"10 months ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT21WT1JETnpObUptYjNaV1EyZDVNblJ1ZWxwZlZuYxAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/109828301605590022491/reviews?hl=en-US\",\"posted_at_unix_micros\":1769068385573824,\"updated_at_unix_micros\":1769068385573824,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"⭐⭐⭐⭐⭐\\nQuick and hassle-free dental X-ray service. Super smooth experience overall. Plus, the receptionist was very kind and accommodating, which made the visit even better. Highly recommended!\",\"text_translated\":\"\",\"published_at\":\"2026-01-22T07:53:05.573824Z\"}]",
+      "user_reviews_extended": "null",
+      "emails": [],
+      "review_collection": "null",
+      "audit": {
+        "problems": [],
+        "summary": "No website"
+      },
+      "outreach": {
+        "subject": "",
+        "body": ""
+      }
+    },
+    {
+      "input_id": "1bb96a61-f80c-4344-a198-4f30e3d88dbf",
+      "link": "https://www.google.com/maps/place/Dentacare+SM+Manila/data=!4m7!3m6!1s0x3397cbc1bc596715:0x283fd7140050d385!8m2!3d14.5901469!4d120.9830916!16s%2Fg%2F11twtvgz2f!19sChIJFWdZvMHLlzMRhdNQABTXPyg?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+      "title": "Dentacare SM Manila",
+      "category": "Dental clinic",
+      "address": "SM City Manila, Natividad Lopez St, Ermita, Manila, 1000 Metro Manila, Philippines",
+      "open_hours": "{\"Friday\":[\"10 AM–9 PM\"],\"Monday\":[\"10 AM–9 PM\"],\"Saturday\":[\"10 AM–9 PM\"],\"Sunday\":[\"10 AM–9 PM\"],\"Thursday\":[\"10 AM–9 PM\"],\"Tuesday\":[\"10 AM–9 PM\"],\"Wednesday\":[\"10 AM–9 PM\"]}",
+      "popular_times": "{}",
+      "website": "http://dentacarephilippines.com.ph/",
+      "phone": "+63 998 868 9387",
+      "plus_code": "HXRM+36 Manila, Metro Manila, Philippines",
+      "review_count": "73",
+      "review_rating": "4.700000",
+      "reviews_per_rating": "{\"1\":4,\"2\":0,\"3\":1,\"4\":3,\"5\":65}",
+      "latitude": "14.590147",
+      "longitude": "120.983092",
+      "cid": "2900273165954503557",
+      "status": "",
+      "descriptions": "",
+      "reviews_link": "",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcaQyup6gI5Djh6KevjOC_-wPm-N_hZmJXVfgP9-kj3ro0607tWOCzQvDKNlz0UuklzdrXP3xVyEq9i01PvQWyoaaDfc0bYeZPoTbJ8_VavDfeMB8Sas3UpsckccrwHr1GgOrmC4QQRB4E=w408-h544-k-no",
+      "timezone": "Asia/Manila",
+      "price_range": "",
+      "data_id": "0x3397cbc1bc596715:0x283fd7140050d385",
+      "street_view_url": "",
+      "place_id": "ChIJFWdZvMHLlzMRhdNQABTXPyg",
+      "images": "[]",
+      "reservations": "null",
+      "order_online": "null",
+      "menu": "{\"link\":\"\",\"source\":\"\"}",
+      "owner": "{\"id\":\"114904716247277073984\",\"name\":\"Dentacare SM Manila (Owner)\",\"link\":\"https://www.google.com/maps/contrib/114904716247277073984\"}",
+      "complete_address": "{\"borough\":\"Ermita\",\"street\":\"SM City Manila, Natividad Lopez St\",\"city\":\"Manila\",\"postal_code\":\"1000\",\"state\":\"Metro Manila\",\"country\":\"PH\"}",
+      "credit_cards_accepted": "",
+      "about": "null",
+      "user_reviews": "[{\"Name\":\"Allieh Permito\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjU_V04WEWrHU9Qx21JUAM1kv0ZET4Ir6469t9K0KjZO7-n0sE8=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"ambiance is very nice and clean. all the staffs were accommodating and friendly. they even gave vouchers and discounts/offers.\",\"Images\":[\"https://lh3.googleusercontent.com/grass-cs/AABkmLcwQG5ELAS9mjTGYXGOXUPH1pR9FzznfPCXHPVHCO3CXX9y2omjUuQY1RE9W8jIQyF4don71mLWwPrr1LSlMzbE6qZO9SQGvB2CtC5DDyr_lKP_xgUwbcOJyvlHR5i6B2qqwc2pltl0ko6n=k-no\"],\"When\":\"a month ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT2xwTlZVOW5aMjF4V0U1ZlJ6WkVVVGRJV0ZCSE5uYxAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/101935011539924762844/reviews?hl=en-US\",\"posted_at_unix_micros\":1790928218021917,\"updated_at_unix_micros\":1790928218021917,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"ambiance is very nice and clean. all the staffs were accommodating and friendly. they even gave vouchers and discounts/offers.\",\"text_translated\":\"\",\"published_at\":\"2026-10-02T08:03:38.021917Z\"},{\"Name\":\"Carol ine\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a/ACg8ocJxZXyVmYU7oEc6rYmdQeQD9bVG85B63zKCN75JUxoR774n1Jc=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"Very nice experience. We use our maxicare card and the doctor attended to us with care and attention. Not like other doctors who rushed with our cleaning. Dr Erica even checked my teeth for any cavities and gave me good advices on one of the molars that’s impacted\",\"Images\":null,\"When\":\"2 months ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT25jdFEzbFpiMHRxYmtFMWFHOUtaR2hGWVhZNU9FRRAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/113574814431284328592/reviews?hl=en-US\",\"posted_at_unix_micros\":1790481494551162,\"updated_at_unix_micros\":1790481494551162,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"Very nice experience. We use our maxicare card and the doctor attended to us with care and attention. Not like other doctors who rushed with our cleaning. Dr Erica even checked my teeth for any cavities and gave me good advices on one of the molars that’s impacted\",\"text_translated\":\"\",\"published_at\":\"2026-09-27T03:58:14.551162Z\"},{\"Name\":\"Nicolette Delacruz\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjV1XdnWVSfQa09QeiH0Oj5AAQN3pnDuvjQwpJy8WP_f-heZuyoP=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"Clinic is clean, staffs are accommodating. Mabait rin si Doc and detailed mag explain regarding my inquiries.\",\"Images\":[\"https://lh3.googleusercontent.com/grass-cs/AABkmLcYIprs_NZ5n4qBsrFjmuriCOZXXEeClFTD1VWGckb2vl0RaIdJ1N-jBkyT1XPS162Fej74Bs8ZgdJthPMEYkKXIFZ40PYgBmvWWZvGzU_7_yKkR15zDt--hkXzGHAYhep5hfqAsqhnVct8=k-no\"],\"When\":\"2 months ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT21kRFlrdzROak5IWWpsWGVHdGFaR2RyVFZwSFZHYxAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/109890986566099404469/reviews?hl=en-US\",\"posted_at_unix_micros\":1788678401248552,\"updated_at_unix_micros\":1788678401248552,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"Clinic is clean, staffs are accommodating. Mabait rin si Doc and detailed mag explain regarding my inquiries.\",\"text_translated\":\"\",\"published_at\":\"2026-09-06T07:06:41.248552Z\"},{\"Name\":\"Queences Balobo\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjWZa90jZC-Q_kJ9BHZa8TswucVHsf11MMIkPlFdFuvP_xak7nq6KQ=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"I had a great experience at Dentacare SM City Manila. The staff were friendly and welcoming, and the dentist explained every procedure clearly, which made me feel comfortable and at ease. The clinic was clean and well-maintained, and the treatment was done professionally with minimal discomfort. I highly recommend this clinic to anyone looking for quality dental care and excellent customer service.\",\"Images\":null,\"When\":\"4 months ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT2tGR1JWUkZabmR1TjAxSVJGODVRVVpXUW1sdmJHYxAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/107140017573289342679/reviews?hl=en-US\",\"posted_at_unix_micros\":1784979881138876,\"updated_at_unix_micros\":1784979881138876,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"I had a great experience at Dentacare SM City Manila. The staff were friendly and welcoming, and the dentist explained every procedure clearly, which made me feel comfortable and at ease. The clinic was clean and well-maintained, and the treatment was done professionally with minimal discomfort. I highly recommend this clinic to anyone looking for quality dental care and excellent customer service.\",\"text_translated\":\"\",\"reply_text_original\":\"Thank you for choosing Dentacare for your oral health needs! We truly appreciate your trust and are committed to providing you with the best care possible. Your message means a lot to us, and we look forward to seeing you again at our clinic. For all your oral health needs, i-Dentacare Mo Na Yan! 🦷💙\",\"reply_language\":\"en\",\"reply_posted_at_unix_micros\":1785485221000000,\"reply_updated_at_unix_micros\":1785485221000000,\"published_at\":\"2026-07-25T11:44:41.138876Z\"},{\"Name\":\"Roy Gagal\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjVVC4Ln0riQIH9dqyz6Is2kVuAytIuIjUT54WFMtSN9Jh1Cv-7S=s120-c-rp-mo-br100\",\"Rating\":1,\"Description\":\"Booked an appointment through their website for the SM San Lazaro branch. Got a reply the next morning asking for my personal details to process the request, then silence. No confirmation, no follow-up.\\n\\nI did a walk-in instead at their SM Manila Branch. The receptionist took my details, had me complete a survey and submit a Google review, then confirmed my appointment for Friday at 4 PM.\\n\\nCame in Friday at 4:10 PM and was told by a different receptionist that I wasn't in their schedule. He couldn't explain what happened and said he wasn't the one I spoke to, so he had nothing further to offer.\\n\\nConfirmed appointment, no record of it, no accountability when it fell apart. Also worth noting they collect Google reviews from customers before service is even delivered.\",\"Images\":null,\"When\":\"Edited 2 months ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT2pWMGJ6STVZM0Y0UW5ORk1ITkdOblJ3YkV0UGNuYxAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":1,\"author_url\":\"https://www.google.com/maps/contrib/108159402164148627374/reviews?hl=en-US\",\"posted_at_unix_micros\":1789553944467001,\"updated_at_unix_micros\":1789720490895364,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"Booked an appointment through their website for the SM San Lazaro branch. Got a reply the next morning asking for my personal details to process the request, then silence. No confirmation, no follow-up.\\n\\nI did a walk-in instead at their SM Manila Branch. The receptionist took my details, had me complete a survey and submit a Google review, then confirmed my appointment for Friday at 4 PM.\\n\\nCame in Friday at 4:10 PM and was told by a different receptionist that I wasn't in their schedule. He couldn't explain what happened and said he wasn't the one I spoke to, so he had nothing further to offer.\\n\\nConfirmed appointment, no record of it, no accountability when it fell apart. Also worth noting they collect Google reviews from customers before service is even delivered.\",\"text_translated\":\"\",\"published_at\":\"2026-09-16T10:19:04.467001Z\"}]",
+      "user_reviews_extended": "null",
+      "emails": [
+        "admin@dentacarephilippines.com.ph",
+        "marketing@dentacarephilippines.com.ph"
+      ],
+      "review_collection": "null",
+      "audit": {
+        "problems": [
+          {
+            "issue": "Truncated meta description and title tags lack localized keywords for specific Philippine cities outside of the country name.",
+            "impact": "Reduces local SEO visibility for users searching for dentists in specific areas (e.g., Manila, Quezon City).",
+            "severity": "medium"
+          },
+          {
+            "issue": "Heavy reliance on JavaScript for routing/navigation ('window.location.href') on primary conversion buttons rather than standard HTML anchor links.",
+            "impact": "Can hinder accessibility for screen readers and search engine crawling of key conversion paths like appointment booking.",
+            "severity": "medium"
+          },
+          {
+            "issue": "Article card excerpt cuts off abruptly ('Discover Denta').",
+            "impact": "Harms brand professionalism and reduces user engagement with the content section.",
+            "severity": "low"
+          }
+        ],
+        "opportunities": [
+          "Implement schema markup (LocalBusiness / Dentist) to enhance local search snippets and Google Maps integration.",
+          "Add prominent trust signals such as patient review ratings, accreditations, or doctor credentials directly above the fold.",
+          "Optimize image alt tags and lazy loading for service cards to improve page load speed and image SEO."
+        ],
+        "summary": "Dentacare Philippines has a clean, modern website with clear call-to-actions and service offerings, but it can significantly improve local SEO targeting, accessibility of conversion funnels, and trust-building elements to increase patient bookings.",
+        "url": "http://dentacarephilippines.com.ph/",
+        "business_type": "business"
+      },
+      "outreach": {
+        "subject": "Quick thought on Dentacare SM Manila's booking flow",
+        "body": "Hi there,\n\nI was just looking over dentacarephilippines.com.ph and really like the clean, modern layout and clear service offerings you have set up.\n\nWhile browsing, I noticed a couple of technical snags that might be quietly holding you back. For one, the primary booking buttons rely on JavaScript routing instead of standard links, which can make it tough for search engines to crawl and screen readers to navigate.\n\nWe actually put together a quick live demo showing how to smooth this out and boost your local Manila search visibility. \n\nWould it be useful if I sent it over?\n\nBest,\nRahul\n\n---\nIf you'd prefer not to hear from me again, just reply 'unsubscribe' and I'll remove you right away.",
+        "provider": "gemini"
+      }
+    }
+  ],
+  "store_stats": {
+    "new": 1
+  }
+}
