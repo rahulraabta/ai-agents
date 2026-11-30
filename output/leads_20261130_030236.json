@@ -1,0 +1,127 @@
+{
+  "success": true,
+  "query": "dental clinic in Manila",
+  "started": "2026-11-30T03:01:48.613400",
+  "finished": "2026-11-30T03:02:36.302658",
+  "scraped_count": 6,
+  "skipped_known": 0,
+  "enriched_count": 2,
+  "leads": [
+    {
+      "input_id": "06173bc9-fea6-4fe7-b882-e84d86b07e2f",
+      "link": "https://www.google.com/maps/place/MaxSmile+Dental+Clinic+-+Manila+Main/data=!4m7!3m6!1s0x3397c9b93a9b5a3b:0x281be1309a897b1f!8m2!3d14.5618091!4d120.9968415!16s%2Fg%2F11nwwpyxfd!19sChIJO1qbOrnJlzMRH3uJmjDhGyg?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+      "title": "MaxSmile Dental Clinic - Manila Main",
+      "category": "Dental clinic",
+      "address": "Dolores Corner, 2670 Dominga Street, Malate, Manila, 1004 Metro Manila, Philippines",
+      "open_hours": "{\"Friday\":[\"10 AM–6 PM\"],\"Monday\":[\"10 AM–6 PM\"],\"Saturday\":[\"10 AM–6 PM\"],\"Sunday\":[\"10 AM–6 PM\"],\"Thursday\":[\"10 AM–5 PM\"],\"Tuesday\":[\"Closed\"],\"Wednesday\":[\"10 AM–6 PM\"]}",
+      "popular_times": "{}",
+      "website": "https://www.facebook.com/JCOrtega.fbpage/",
+      "phone": "+63 956 895 4726",
+      "plus_code": "HX6W+PP Manila, Metro Manila, Philippines",
+      "review_count": "50",
+      "review_rating": "4.500000",
+      "reviews_per_rating": "{\"1\":6,\"2\":0,\"3\":1,\"4\":1,\"5\":42}",
+      "latitude": "14.561809",
+      "longitude": "120.996841",
+      "cid": "2890151184755686175",
+      "status": "",
+      "descriptions": "",
+      "reviews_link": "",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdnq3Dt4QsIocx--UHlBhIr7Y8UkRSMfyySHL3FmUH-VtVMIlibZj3EvNKRLNofT6OxIDZ5vnbAdL6N2hAfqhdDUfG2AOjfce5pJP4lPM4512MMIpQBbXUEcDtD8Wx36i_4YC8=w408-h544-k-no",
+      "timezone": "Asia/Manila",
+      "price_range": "",
+      "data_id": "0x3397c9b93a9b5a3b:0x281be1309a897b1f",
+      "street_view_url": "",
+      "place_id": "ChIJO1qbOrnJlzMRH3uJmjDhGyg",
+      "images": "[]",
+      "reservations": "null",
+      "order_online": "null",
+      "menu": "{\"link\":\"\",\"source\":\"\"}",
+      "owner": "{\"id\":\"116955390006534636387\",\"name\":\"MaxSmile Dental Clinic - Manila Main (Owner)\",\"link\":\"https://www.google.com/maps/contrib/116955390006534636387\"}",
+      "complete_address": "{\"borough\":\"Malate\",\"street\":\"Dolores Corner, 2670 Dominga Street\",\"city\":\"Manila\",\"postal_code\":\"1004\",\"state\":\"Metro Manila\",\"country\":\"PH\"}",
+      "credit_cards_accepted": "",
+      "about": "null",
+      "user_reviews": "[{\"Name\":\"Lady Brigette Martin\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjXQ4kirVGVxABGxuZQE2a8u031tgMd0FT8lbkoA7aDNLek2nXI=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"I had such a great experience with MaxSmile! The clinic is clean, organized, and well-maintained, and the entire team is very accommodating, kind, and welcoming. They made me feel comfortable and at ease throughout the whole process.\\n\\nI'm especially happy and grateful with how my zirconia crown turned out. The result exceeded my expectations, and I truly appreciate the dentist's excellent work and gentle hands throughout the procedure. Everything was handled with care and professionalism.\\n\\nWhat I love most is how my new smile has boosted my confidence. I can now smile more freely without feeling self-conscious, and that means so much to me!\\n\\nThank you, MaxSmile, for the wonderful experience and for giving me a smile I can confidently show off. Excellent service, quality work, and genuinely caring staff. Highly recommended! 😊❤️\",\"Images\":[\"https://lh3.googleusercontent.com/grass-cs/AABkmLfmGA8rRALk4eg6MMVoKP9lrvoh8Jwy9he67q6UPeSbscPApydPHFSBjpm4Wt6NK3x1qBrKCVoiti6wd2kRI-J981TWX2A33GijpOP7izdg-x7Fd4jzXP-TeLzQS8bYbqR97OqR9yRpSf4Q=k-no\"],\"When\":\"Edited a week ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT2kxdmNVOUpjV2hNVUU4M1NrMUNRMjVEZFVOU09VRRAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/110661762712666544484/reviews?hl=en-US\",\"posted_at_unix_micros\":1794630627469984,\"updated_at_unix_micros\":1794806004787803,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"I had such a great experience with MaxSmile! The clinic is clean, organized, and well-maintained, and the entire team is very accommodating, kind, and welcoming. They made me feel comfortable and at ease throughout the whole process.\\n\\nI'm especially happy and grateful with how my zirconia crown turned out. The result exceeded my expectations, and I truly appreciate the dentist's excellent work and gentle hands throughout the procedure. Everything was handled with care and professionalism.\\n\\nWhat I love most is how my new smile has boosted my confidence. I can now smile more freely without feeling self-conscious, and that means so much to me!\\n\\nThank you, MaxSmile, for the wonderful experience and for giving me a smile I can confidently show off. Excellent service, quality work, and genuinely caring staff. Highly recommended! 😊❤️\",\"text_translated\":\"\",\"published_at\":\"2026-11-14T04:30:27.469984Z\"},{\"Name\":\"Fiona Nicdao\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a/ACg8ocLXQEvQiEym6gFf4pV6vfoHGoBFRPd52Xtbkq4A3StdOeC_smg=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"I usually get super anxious about going to the dentist, but Max Smile changed that completely. The staff is so reassuring, and Dentist has a incredibly gentle touch. They took the time to answer all my questions and made sure I was completely comfortable throughout the whole appointment. Excellent service!\",\"Images\":null,\"When\":\"3 months ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT2tneFVtNUtSREJsWjBKbWVFMUxiV3BEY0dWTE9XYxAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/117883263718425358559/reviews?hl=en-US\",\"posted_at_unix_micros\":1785713785400672,\"updated_at_unix_micros\":1785713785400672,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"I usually get super anxious about going to the dentist, but Max Smile changed that completely. The staff is so reassuring, and Dentist has a incredibly gentle touch. They took the time to answer all my questions and made sure I was completely comfortable throughout the whole appointment. Excellent service!\",\"text_translated\":\"\",\"published_at\":\"2026-08-02T23:36:25.400672Z\"},{\"Name\":\"Dennie John Beso\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjVSk7_V0zyCbG3SovGHKFQOE110QNMZcORoQo21sbefXFOzX_8=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"I had an excellent experience at this dental clinic. The staff were welcoming and professional from the moment I walked in. The dentist was very gentle, explained everything clearly, and made sure I was comfortable throughout the procedure. The clinic is clean, modern, and well-organized. I highly recommend this place to anyone looking for quality dental care!\",\"Images\":[\"https://lh3.googleusercontent.com/grass-cs/AABkmLfcww7ha6yuLORsL2QpVeGZp8I3AoKzo7My4yfuouK5w7QJGru5gMrusNri4mG3JR5qiaQPJ4Om-Y0qLcfntbMQpAFLiQkoNyl8bRQaD1wYARcumjRnBou85V3VFewdnIc_UIaX6HgbGB38=k-no\"],\"When\":\"9 months ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT21waVYzRnNaSGhDTFZaWVYyRlNkbTQxTVhKTVZYYxAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/117851640122354664337/reviews?hl=en-US\",\"posted_at_unix_micros\":1772245889556398,\"updated_at_unix_micros\":1772245889556398,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"I had an excellent experience at this dental clinic. The staff were welcoming and professional from the moment I walked in. The dentist was very gentle, explained everything clearly, and made sure I was comfortable throughout the procedure. The clinic is clean, modern, and well-organized. I highly recommend this place to anyone looking for quality dental care!\",\"text_translated\":\"\",\"published_at\":\"2026-02-28T02:31:29.556398Z\"},{\"Name\":\"Jessa Alvarez\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjUOapjs9vgjVV37c6x4jxCg-QJe4t7SDs7iaUNqEYcbzIM63Sk=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"MaxSmile Dental Clinic is clean and ensures proper sanitation before accepting clients. The space is a bit small and can only accommodate a few patients at a time, but the quality of service more than makes up for it. The receptionist is also very friendly and easy to talk to.\\n\\nAs for the service, I had an excellent experience. I underwent an RCT and had veneers done, and I can now smile with confidence without hiding it. Special thanks to Dr. Janelle for her skillful and careful work, everything was done neatly and professionally.\\n\\nHighly recommended!\",\"Images\":null,\"When\":\"7 months ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT2toTWVqWnZaRWxJY2psUExXeGFWVEF5YW5KbFlVRRAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/112461957861177811958/reviews?hl=en-US\",\"posted_at_unix_micros\":1775691105394128,\"updated_at_unix_micros\":1775691105394128,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"MaxSmile Dental Clinic is clean and ensures proper sanitation before accepting clients. The space is a bit small and can only accommodate a few patients at a time, but the quality of service more than makes up for it. The receptionist is also very friendly and easy to talk to.\\n\\nAs for the service, I had an excellent experience. I underwent an RCT and had veneers done, and I can now smile with confidence without hiding it. Special thanks to Dr. Janelle for her skillful and careful work, everything was done neatly and professionally.\\n\\nHighly recommended!\",\"text_translated\":\"\",\"published_at\":\"2026-04-08T23:31:45.394128Z\"},{\"Name\":\"Jean Rose Diego\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a/ACg8ocKEXE2DhmBE_zx8m3bVfdVIZYXL1Xp8wklL88mDbrdvrWCUJc8f=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"This dental clinic was recommended with my co-worker. The root canal procedure was done and good for now, cause I have follow check up soon. Doc was so helpful and knowledgeable with my concerns.\",\"Images\":[\"https://lh3.googleusercontent.com/grass-cs/AABkmLfxGdcwpzxjP0nbX8otQJyeBVSJP6gyt-1B36cPDBFf6wd2HaOboRH069yHkFcbYbAQtAFqVG1qno9kAbEUUcZfcwkWz3k_pQocWuogWCwznYA6_GqOfp6OoR06MeBkJ4MtH9x-U_4GWCCU=k-no\"],\"When\":\"11 months ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT205QmVDMW9lbHBPTkc5RWVFMXFkVTk1VFRsMlptYxAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/102699305476152763321/reviews?hl=en-US\",\"posted_at_unix_micros\":1766153550119121,\"updated_at_unix_micros\":1766153550119121,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"This dental clinic was recommended with my co-worker. The root canal procedure was done and good for now, cause I have follow check up soon. Doc was so helpful and knowledgeable with my concerns.\",\"text_translated\":\"\",\"published_at\":\"2025-12-19T14:12:30.119121Z\"}]",
+      "user_reviews_extended": "null",
+      "emails": [],
+      "review_collection": "null",
+      "audit": {
+        "problems": [
+          {
+            "issue": "Social media dependency on Facebook without a primary business-owned domain or website.",
+            "impact": "Limits brand credibility, full control over digital assets, and advanced SEO capabilities.",
+            "severity": "high"
+          },
+          {
+            "issue": "Content is gated behind login walls or login redirection for non-authenticated users.",
+            "impact": "Friction for potential customers trying to view business information, reducing conversion rates.",
+            "severity": "high"
+          }
+        ],
+        "opportunities": [
+          "Develop a dedicated, SEO-optimized business website to serve as the primary conversion hub.",
+          "Implement clear calls-to-action on social profiles directing traffic to lead generation forms or a storefront.",
+          "Ensure public-facing business details (hours, services, contact info) are easily accessible without requiring a social media login."
+        ],
+        "summary": "The current digital presence relies entirely on a Facebook page with restricted public access, creating friction for potential customers and lacking the brand authority of an independent website.",
+        "url": "https://www.facebook.com/JCOrtega.fbpage/",
+        "business_type": "business"
+      },
+      "outreach": {
+        "subject": "Quick thought on MaxSmile Manila's Facebook page",
+        "body": "Hi there,\n\nI was looking at the MaxSmile Manila Facebook page and noticed that visitors without an active Facebook login often hit friction trying to view your clinic's details. Relying solely on social media also means missing out on the trust and search visibility a dedicated website brings.\n\nWe actually put together a quick, lightweight website demo that gives patients instant access to your info without any login walls.\n\nWould it be useful if I sent it over?\n\nBest,\nRahul\n\n---\nIf you'd prefer not to hear from me again, just reply 'unsubscribe' and I'll remove you right away.",
+        "provider": "gemini"
+      }
+    },
+    {
+      "input_id": "06173bc9-fea6-4fe7-b882-e84d86b07e2f",
+      "link": "https://www.google.com/maps/place/White+House+Dental+Clinic+-+SM+San+Lazaro/data=!4m7!3m6!1s0x3397b5fd0afa8d47:0xc52c10f65e5929bf!8m2!3d14.6176396!4d120.9859957!16s%2Fg%2F1td4m6_p!19sChIJR436Cv21lzMRvylZXvYQLMU?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+      "title": "White House Dental Clinic - SM San Lazaro",
+      "category": "Dental clinic",
+      "address": "Lower Ground Floor, SM San Lazaro, Felix Huertas St, Corner Lacson Ave, Santa Cruz, Manila, 1014 Metro Manila, Philippines",
+      "open_hours": "{\"Friday\":[\"10 AM–9 PM\"],\"Monday\":[\"10 AM–9 PM\"],\"Saturday\":[\"10 AM–9 PM\"],\"Sunday\":[\"10 AM–9 PM\"],\"Thursday\":[\"10 AM–9 PM\"],\"Tuesday\":[\"10 AM–9 PM\"],\"Wednesday\":[\"10 AM–9 PM\"]}",
+      "popular_times": "{}",
+      "website": "",
+      "phone": "+63 935 343 9000",
+      "plus_code": "JX9P+39 Manila, Metro Manila, Philippines",
+      "review_count": "656",
+      "review_rating": "4.900000",
+      "reviews_per_rating": "{\"1\":10,\"2\":2,\"3\":3,\"4\":38,\"5\":603}",
+      "latitude": "14.617640",
+      "longitude": "120.985996",
+      "cid": "14207749574777973183",
+      "status": "",
+      "descriptions": "",
+      "reviews_link": "",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf5hiYQx4SJNxEQ_A0iJJpkAvRELWlMbtVvHV52kdfC86Sa3ePdL6UDeXJJtjig-DO7HK635GOpK1GphmUfHUS4M8EYbIHFl4EGdxXkY0bTt2kTbv9zWDvcs9D7vPJU87sQVn6c=w427-h240-k-no",
+      "timezone": "Asia/Manila",
+      "price_range": "",
+      "data_id": "0x3397b5fd0afa8d47:0xc52c10f65e5929bf",
+      "street_view_url": "",
+      "place_id": "ChIJR436Cv21lzMRvylZXvYQLMU",
+      "images": "[]",
+      "reservations": "null",
+      "order_online": "null",
+      "menu": "{\"link\":\"\",\"source\":\"\"}",
+      "owner": "{\"id\":\"100757703022357429394\",\"name\":\"White House Dental Clinic - SM San Lazaro (Owner)\",\"link\":\"https://www.google.com/maps/contrib/100757703022357429394\"}",
+      "complete_address": "{\"borough\":\"Santa Cruz\",\"street\":\"Lower Ground Floor, SM San Lazaro, Felix Huertas St, Corner Lacson Ave\",\"city\":\"Manila\",\"postal_code\":\"1014\",\"state\":\"Metro Manila\",\"country\":\"PH\"}",
+      "credit_cards_accepted": "",
+      "about": "[{\"id\":\"accessibility\",\"name\":\"Accessibility\",\"options\":[{\"name\":\"Wheelchair accessible entrance\",\"enabled\":true},{\"name\":\"Wheelchair accessible parking lot\",\"enabled\":true},{\"name\":\"Wheelchair accessible restroom\",\"enabled\":true}]}]",
+      "user_reviews": "[{\"Name\":\"finn\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjXQsyi5WgDo6pGP-W-C-hWnk1ie6icX_rBZz-hWfWsgAK99f7rc=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"My experience was wonderful! From the desk to the surgery - I was comfortable and was well informed. Doc Mark was generous with explanations and kind with handling the surgery. Doc She also assisted and was gentle and accomodating. I hope more people visit this clinic.\",\"Images\":null,\"When\":\"3 months ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT2sxT2RHWmFNa0l4Y1hSUWIzY3lPWEZEZFVkWlNYYxAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/117019166947699054962/reviews?hl=en-US\",\"posted_at_unix_micros\":1785492863449772,\"updated_at_unix_micros\":1785492863449772,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"My experience was wonderful! From the desk to the surgery - I was comfortable and was well informed. Doc Mark was generous with explanations and kind with handling the surgery. Doc She also assisted and was gentle and accomodating. I hope more people visit this clinic.\",\"text_translated\":\"\",\"published_at\":\"2026-07-31T10:14:23.449772Z\"},{\"Name\":\"Reign Laberinto\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a/ACg8ocJjXu-AcGKVEOPG4MQ7cAje-zEpKQmBX-LdhbC4dg8gm0RZgg=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"i got my x-ray panoramic in this clinic, and it didn't take an hour, they are good at talking and explaining, the staff is nice, friendly and easy to talk too, the place is nice and clean, the sofa is comfortable and soft 💯, overall 100000/10\",\"Images\":null,\"When\":\"a month ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT2tkcWRDMWhZVkJYZDJwbmRGWmFjWEl3WjJaRU9WRRAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/106797618508508284538/reviews?hl=en-US\",\"posted_at_unix_micros\":1792592608262566,\"updated_at_unix_micros\":1792592608262566,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"i got my x-ray panoramic in this clinic, and it didn't take an hour, they are good at talking and explaining, the staff is nice, friendly and easy to talk too, the place is nice and clean, the sofa is comfortable and soft 💯, overall 100000/10\",\"text_translated\":\"\",\"published_at\":\"2026-10-21T14:23:28.262566Z\"},{\"Name\":\"EN B\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjVki8dkZXx4YjqOSIZauHvvzNMphnGhJ6Xn-NGQHNlBAbtUnkI=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"Very convenient. High quality service.\",\"Images\":[\"https://lh3.googleusercontent.com/grass-cs/AABkmLe-Dr6Gl88lwqtrdFS5T55s9cJ9cFNYdVL-yQhyekFTJ9xR9IZQnJjv_NJZ7U1Ui8bOK-lkYz5h-pQKyAKRjn_I2VhtqDNaXJOaZ19dPAV7_1dcYvg8i1iwrv3bgHzIIYMh4G0uehzLXBAY=k-no\"],\"When\":\"3 months ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT2pWc2FIWjZYekpUYWw5UVpUZ3hlVkF0VDAxeVQwRRAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/117252176059684440299/reviews?hl=en-US\",\"posted_at_unix_micros\":1785658974132911,\"updated_at_unix_micros\":1785659053470955,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"Very convenient. High quality service.\",\"text_translated\":\"\",\"published_at\":\"2026-08-02T08:22:54.132911Z\"},{\"Name\":\"Mila Guada Mae Barcelona\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjUMpjL5HYK3699xtBemclpUdLV0_Wnc5zULGQm4L26dMcspp_lz=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"Excellent service! Been having dental problems that really hit my self esteem (not able to smile and eat properly). Super tagal kong dinelay magpaayos ng teeth until one random afternoon after my duty, I stumbled into this clinic sa SM. Had my teeth fixed and dentures done in less than a week!! Super kind staff (sorry po hindi ko na nakuha yung names nila Ma'am) and super thankful to Dr. Velasco for helping me restore my confidence. 🩷 10/10 would recommend! Worth it lahat, and ang bilis ng service. Thank you very much po!\",\"Images\":null,\"When\":\"5 months ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT21WZmNtdE5ObWxQVXpkd2JqUkphVlJMVVhodGVHYxAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/102602826526045083344/reviews?hl=en-US\",\"posted_at_unix_micros\":1782285343193631,\"updated_at_unix_micros\":1782285343193631,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"Excellent service! Been having dental problems that really hit my self esteem (not able to smile and eat properly). Super tagal kong dinelay magpaayos ng teeth until one random afternoon after my duty, I stumbled into this clinic sa SM. Had my teeth fixed and dentures done in less than a week!! Super kind staff (sorry po hindi ko na nakuha yung names nila Ma'am) and super thankful to Dr. Velasco for helping me restore my confidence. 🩷 10/10 would recommend! Worth it lahat, and ang bilis ng service. Thank you very much po!\",\"text_translated\":\"\",\"published_at\":\"2026-06-24T07:15:43.193631Z\"},{\"Name\":\"Aly Vitto\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjUyN7JGd4HLJGta06gVnwm9O7RivbAiofR1uQ8nMgjXooVQePMs=s120-c-rp-mo-ba12-br100\",\"Rating\":5,\"Description\":\"⭐⭐⭐⭐⭐\\nQuick and hassle-free dental X-ray service. Super smooth experience overall. Plus, the receptionist was very kind and accommodating, which made the visit even better. Highly recommended!\",\"Images\":[\"https://lh3.googleusercontent.com/grass-cs/AABkmLfVQLsJ33TDKdUD5HHwXu4-ytmMiqvUWqFOHzF6rUvJR66jIf07hlkjPps_3I2oHC7p1Hhp3SlBH3tMkWdGl_cHceHY0ic51X2hnhR-ZrL6rfY4Z9J4T7QOSUpOn-7oTNOIRZBwPYsqwrOL=k-no\"],\"When\":\"10 months ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT21WT1JETnpObUptYjNaV1EyZDVNblJ1ZWxwZlZuYxAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/109828301605590022491/reviews?hl=en-US\",\"posted_at_unix_micros\":1769068385573824,\"updated_at_unix_micros\":1769068385573824,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"⭐⭐⭐⭐⭐\\nQuick and hassle-free dental X-ray service. Super smooth experience overall. Plus, the receptionist was very kind and accommodating, which made the visit even better. Highly recommended!\",\"text_translated\":\"\",\"published_at\":\"2026-01-22T07:53:05.573824Z\"}]",
+      "user_reviews_extended": "null",
+      "emails": [],
+      "review_collection": "null",
+      "audit": {
+        "problems": [],
+        "summary": "No website"
+      },
+      "outreach": {
+        "subject": "",
+        "body": ""
+      }
+    }
+  ],
+  "store_stats": {
+    "new": 1
+  }
+}
