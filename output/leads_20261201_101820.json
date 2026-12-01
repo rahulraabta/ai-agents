@@ -1,0 +1,127 @@
+{
+  "success": true,
+  "query": "dental clinic in Manila",
+  "started": "2026-12-01T10:17:40.821640",
+  "finished": "2026-12-01T10:18:20.874267",
+  "scraped_count": 6,
+  "skipped_known": 0,
+  "enriched_count": 2,
+  "leads": [
+    {
+      "input_id": "4f0d89dc-baca-49f7-9d84-dc4500784262",
+      "link": "https://www.google.com/maps/place/Lumina+Dental+Clinic/data=!4m7!3m6!1s0x3397c9006c97c341:0xdcef1c04f4051a17!8m2!3d14.5880649!4d120.9976292!16s%2Fg%2F11nq1z2s7r!19sChIJQcOXbADJlzMRFxoF9AQc79w?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+      "title": "Lumina Dental Clinic",
+      "category": "Dental clinic",
+      "address": "1676 M Guazon, Paco, Manila, Metro Manila, Philippines",
+      "open_hours": "{\"Friday\":[\"9 AM–6 PM\"],\"Monday\":[\"9 AM–6 PM\"],\"Saturday\":[\"9 AM–6 PM\"],\"Sunday\":[\"9 AM–6 PM\"],\"Thursday\":[\"9 AM–6 PM\"],\"Tuesday\":[\"9 AM–6 PM\"],\"Wednesday\":[\"9 AM–6 PM\"]}",
+      "popular_times": "{}",
+      "website": "https://www.facebook.com/profile.php?id=61582508733698",
+      "phone": "+63 945 186 6145",
+      "plus_code": "HXQX+63 Manila, Metro Manila, Philippines",
+      "review_count": "21",
+      "review_rating": "5.000000",
+      "reviews_per_rating": "{\"1\":0,\"2\":0,\"3\":0,\"4\":1,\"5\":20}",
+      "latitude": "14.588065",
+      "longitude": "120.997629",
+      "cid": "15919974015377414679",
+      "status": "",
+      "descriptions": "",
+      "reviews_link": "",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfd3-wBHbeEmH50NiVl681pgfpLNU4mKixbN6lsNxaBr_2r7TeIHCrx047Rmel9TqJmaBA2JiF1u8JUUvT4-w8-00gDdifkxoGmtnjKTvWU8TyWmildbW_b830YVOcrzwuShZmtBNCZXzeW=w408-h886-k-no",
+      "timezone": "Asia/Manila",
+      "price_range": "",
+      "data_id": "0x3397c9006c97c341:0xdcef1c04f4051a17",
+      "street_view_url": "",
+      "place_id": "ChIJQcOXbADJlzMRFxoF9AQc79w",
+      "images": "[]",
+      "reservations": "null",
+      "order_online": "null",
+      "menu": "{\"link\":\"\",\"source\":\"\"}",
+      "owner": "{\"id\":\"112952626041358182783\",\"name\":\"Lumina Dental Clinic (Owner)\",\"link\":\"https://www.google.com/maps/contrib/112952626041358182783\"}",
+      "complete_address": "{\"borough\":\"Paco\",\"street\":\"1676 M Guazon\",\"city\":\"Manila\",\"postal_code\":\"\",\"state\":\"Metro Manila\",\"country\":\"PH\"}",
+      "credit_cards_accepted": "",
+      "about": "null",
+      "user_reviews": "[{\"Name\":\"Darius Forio\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjX9mRIrUqscRf-jwwiV64vYj_65pkY6E7maAFw8nZvizOpCJcsQ=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"Clean and comfortable clinic! The staff made me feel at ease and explained everything well. I had a great experience with my treatment last day. Equipment was modern, and the place was very hygienic. Highly recommend👌\",\"Images\":[\"https://lh3.googleusercontent.com/grass-cs/AABkmLcRqPFrf80C6gDWps-7c-kcjLr98SRBmgjPrPMDzZMLExvjkKE86iIhtXASS5XQliywOJrWo57bRonhJVvis72pDAbrWOUtOuCUg5A0qcFab-afZUUktfdt-gutX0YFgC5ynlqu4yyAcKAz=k-no\"],\"When\":\"3 months ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT2xJemFVSmxSRVJDYjFwaGExZG5URzA1UzNKeE5WRRAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/116390307588924657043/reviews?hl=en-US\",\"posted_at_unix_micros\":1786861361778359,\"updated_at_unix_micros\":1786861361778359,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"Clean and comfortable clinic! The staff made me feel at ease and explained everything well. I had a great experience with my treatment last day. Equipment was modern, and the place was very hygienic. Highly recommend👌\",\"text_translated\":\"\",\"published_at\":\"2026-08-16T06:22:41.778359Z\"},{\"Name\":\"Kineath Jabanes\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjXYA5gUMVSpsRSpHJXrwRKRHCnFLwnF_0A8gntdhRY2n46ddHN8=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"Thank you, LUMINA Dental Clinic, for the excellent service! Highly recommended for anyone looking for quality dental care. Grazie mille, Doc! 🦷✨💪🏻\",\"Images\":[\"https://lh3.googleusercontent.com/grass-cs/AABkmLdnQDJGfSvH8YGSoWTHle8r8yzm4WRDlapplRFrMSP4iJY3-I-jW30qRthQpHnLb_RLHrKvj2OEK-zKwPKFf9zukDcS3-o6_L6bioBm3Yen_BsvtcCXGZH85dCtZKf_oQS4ecXeREyRq2bH=k-no\",\"https://lh3.googleusercontent.com/grass-cs/AABkmLfqjAtbjolXBvf97WtxuUdqpQ5IMuno24MPhvaK1Bm0E5aSNcM59aRESAZMfjh4-ZyCnKoWAfTT5P4uAkPYdG3dC2_GXtc3BTU0XscqejqmFsfQFeaBIMkFpcw6jD14Nuw7Umr0j_Q1jVY=k-no\",\"https://lh3.googleusercontent.com/grass-cs/AABkmLfQ94btjMQNs2SmHY-YWlL1ErUBzE7LeYN8npjsAJWcY8gYyHfTw9rBnBJagJwZfIW2ebiGKKcjIkjlyvwXO8HjtCYe2dHWO4cGXbWiNZrpFNtro7Q_K9u6ZKvdqTQ01AeaVypU2e6OxMF_=k-no\"],\"When\":\"2 months ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT21jelJVaGZUamxKV0VobVpEZE9abVJmVjNOWFJrRRAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/114211069252433888956/reviews?hl=en-US\",\"posted_at_unix_micros\":1788270233860713,\"updated_at_unix_micros\":1788270233860713,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"Thank you, LUMINA Dental Clinic, for the excellent service! Highly recommended for anyone looking for quality dental care. Grazie mille, Doc! 🦷✨💪🏻\",\"text_translated\":\"\",\"published_at\":\"2026-09-01T13:43:53.860713Z\"},{\"Name\":\"Kenneth Rey Recio\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjWzsvvYD7DWpY_xGh9gEYgOlguyFxY6BtXjfbx13OoMdhtUVNi3=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"Had a pleasant experience at this dental clinic! The dentists and staff are very accommodating and welcoming. They take the time to answer all your questions and make sure you feel comfortable throughout the process. Would definitely come back and would highly recommend this clinic to everyone! ☺️\",\"Images\":null,\"When\":\"3 months ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT2psUVMzSlJPSFZMYURKR1lUQnlWME50YUZwMVptYxAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/112723487070872642138/reviews?hl=en-US\",\"posted_at_unix_micros\":1787886322197208,\"updated_at_unix_micros\":1787886322197208,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"Had a pleasant experience at this dental clinic! The dentists and staff are very accommodating and welcoming. They take the time to answer all your questions and make sure you feel comfortable throughout the process. Would definitely come back and would highly recommend this clinic to everyone! ☺️\",\"text_translated\":\"\",\"published_at\":\"2026-08-28T03:05:22.197208Z\"},{\"Name\":\"Raf Lim\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjVPI6rexRD-zzIiDj8TYQuFa9_jAX6uA1Zu_JXSlVDssON8P4w=s120-c-rp-mo-ba12-br100\",\"Rating\":5,\"Description\":\"Great doctors, very easy to deal with. The service is topnotch!\\n\\nThe place is very convenient with lots of parking, Its safe because the barangay hall is literally outside the clinic. The place is clean, smells good and they have great taste in music.\",\"Images\":null,\"When\":\"3 months ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT2xBMVVVOWFNMU5wYkZCeFdYQmliRmczV0ZOM2QxRRAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/105487020797881471641/reviews?hl=en-US\",\"posted_at_unix_micros\":1786866332460763,\"updated_at_unix_micros\":1786866332460763,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"Great doctors, very easy to deal with. The service is topnotch!\\n\\nThe place is very convenient with lots of parking, Its safe because the barangay hall is literally outside the clinic. The place is clean, smells good and they have great taste in music.\",\"text_translated\":\"\",\"reply_text_original\":\"Thank you so much, Raf! 😊 We truly appreciate your kind words and for taking the time to share your experience. We’re glad you felt comfortable and enjoyed your visit—from the service and cleanliness to the music and convenient parking. 🦷✨\\n\\nWe look forward to seeing you again at Lumina Dental Clinic. Bringing Light to Every Smile. 🤍✨\",\"reply_language\":\"en\",\"reply_posted_at_unix_micros\":1786938123000000,\"reply_updated_at_unix_micros\":1786938123000000,\"published_at\":\"2026-08-16T07:45:32.460763Z\"},{\"Name\":\"Marie Chris Moreno\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a/ACg8ocLqkgKgHvJeJSXJLAPWUWNh_4iKQOzTq3SMyoXFPjDqEeErFw=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"My dental visit with Doc Vincent was very pleasant and truly worth both my time and money. From the moment I arrived, he made me feel comfortable , relaxed and rest assured. His calm and reassuring approach helped me overcome any nervousness and anxiety about the whole dental procedure.\\n\\nDr. Vincent Miñano is very professional, skilled and precise in his work. He clearly cares about his patients and always strives to provide the best possible treatment whether it’s — fillings, crowns, cleaning , veneers,  root canal and other dental procedures. I left the clinic feeling ultimately happy, confident, and satisfied.\\n\\nIf you plan to find the best and friendly dentist and dental clinic in town , Dr. Vincent @ Lumina Dental Clinic is sure to attend to your dental needs with exceptional care and precision. Highly recommended and 💯 satisfaction guaranteed! ☺️\",\"Images\":null,\"When\":\"3 months ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT21rNVZIaE1ZV3BUWXpseWNVVTFiMDlxTTJjMFlrRRAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/116667864554781381630/reviews?hl=en-US\",\"posted_at_unix_micros\":1787859876462490,\"updated_at_unix_micros\":1787860101322999,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"My dental visit with Doc Vincent was very pleasant and truly worth both my time and money. From the moment I arrived, he made me feel comfortable , relaxed and rest assured. His calm and reassuring approach helped me overcome any nervousness and anxiety about the whole dental procedure.\\n\\nDr. Vincent Miñano is very professional, skilled and precise in his work. He clearly cares about his patients and always strives to provide the best possible treatment whether it’s — fillings, crowns, cleaning , veneers,  root canal and other dental procedures. I left the clinic feeling ultimately happy, confident, and satisfied.\\n\\nIf you plan to find the best and friendly dentist and dental clinic in town , Dr. Vincent @ Lumina Dental Clinic is sure to attend to your dental needs with exceptional care and precision. Highly recommended and 💯 satisfaction guaranteed! ☺️\",\"text_translated\":\"\",\"published_at\":\"2026-08-27T19:44:36.46249Z\"}]",
+      "user_reviews_extended": "null",
+      "emails": [],
+      "review_collection": "null",
+      "audit": {
+        "problems": [
+          {
+            "issue": "Relying solely on a social media profile (Facebook) instead of a dedicated business website limits brand authority, search engine visibility, and conversion tracking.",
+            "impact": "Misses potential dental patients searching Google for local services who prefer booking through professional websites with full service lists.",
+            "severity": "high"
+          },
+          {
+            "issue": "Limited information in meta descriptions and social tags (only showing 'General Dentist' and basic follower counts) fails to highlight specific treatments, operating hours, or location details.",
+            "impact": "Reduces click-through rates from search engine results pages and social shares.",
+            "severity": "medium"
+          }
+        ],
+        "opportunities": [
+          "Build a dedicated website featuring an online appointment booking system, patient testimonials, and a detailed list of dental procedures (e.g., orthodontics, whitening, surgery).",
+          "Implement local SEO strategies, including a Google Business Profile linked to the official website, to capture high-intent local traffic in Manila.",
+          "Publish educational dental health content on the website blog to drive organic search traffic and establish trust with prospective patients."
+        ],
+        "summary": "Lumina Dental Clinic currently relies on a Facebook profile as its primary digital presence, missing out on the credibility and search traffic provided by a dedicated business website and integrated booking system.",
+        "url": "https://www.facebook.com/profile.php?id=61582508733698",
+        "business_type": "business"
+      },
+      "outreach": {
+        "subject": "Quick thought for Lumina Dental Clinic",
+        "body": "Hi there,\n\nI was looking at Lumina Dental Clinic's Facebook page and noticed you're doing great work as a general dentist in your community. \n\nHowever, relying solely on social media means you're likely missing local patients searching Google for services who prefer the trust and easy booking of a dedicated website. Plus, without basic meta details, it's harder for people to quickly find your hours and location.\n\nWe actually put together a quick, live demo of what a professional site and booking system could look like for you. Would it be useful if I sent it over?\n\nBest,\nRahul\n\n---\nIf you'd prefer not to hear from me again, just reply 'unsubscribe' and I'll remove you right away.",
+        "provider": "gemini"
+      }
+    },
+    {
+      "input_id": "4f0d89dc-baca-49f7-9d84-dc4500784262",
+      "link": "https://www.google.com/maps/place/White+House+Dental+Clinic+-+SM+San+Lazaro/data=!4m7!3m6!1s0x3397b5fd0afa8d47:0xc52c10f65e5929bf!8m2!3d14.6176396!4d120.9859957!16s%2Fg%2F1td4m6_p!19sChIJR436Cv21lzMRvylZXvYQLMU?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+      "title": "White House Dental Clinic - SM San Lazaro",
+      "category": "Dental clinic",
+      "address": "Lower Ground Floor, SM San Lazaro, Felix Huertas St, Corner Lacson Ave, Santa Cruz, Manila, 1014 Metro Manila, Philippines",
+      "open_hours": "{\"Friday\":[\"10 AM–9 PM\"],\"Monday\":[\"10 AM–9 PM\"],\"Saturday\":[\"10 AM–9 PM\"],\"Sunday\":[\"10 AM–9 PM\"],\"Thursday\":[\"10 AM–9 PM\"],\"Tuesday\":[\"10 AM–9 PM\"],\"Wednesday\":[\"10 AM–9 PM\"]}",
+      "popular_times": "{}",
+      "website": "",
+      "phone": "+63 935 343 9000",
+      "plus_code": "JX9P+39 Manila, Metro Manila, Philippines",
+      "review_count": "656",
+      "review_rating": "4.900000",
+      "reviews_per_rating": "{\"1\":10,\"2\":2,\"3\":3,\"4\":38,\"5\":603}",
+      "latitude": "14.617640",
+      "longitude": "120.985996",
+      "cid": "14207749574777973183",
+      "status": "",
+      "descriptions": "",
+      "reviews_link": "",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf5hiYQx4SJNxEQ_A0iJJpkAvRELWlMbtVvHV52kdfC86Sa3ePdL6UDeXJJtjig-DO7HK635GOpK1GphmUfHUS4M8EYbIHFl4EGdxXkY0bTt2kTbv9zWDvcs9D7vPJU87sQVn6c=w427-h240-k-no",
+      "timezone": "Asia/Manila",
+      "price_range": "",
+      "data_id": "0x3397b5fd0afa8d47:0xc52c10f65e5929bf",
+      "street_view_url": "",
+      "place_id": "ChIJR436Cv21lzMRvylZXvYQLMU",
+      "images": "[]",
+      "reservations": "null",
+      "order_online": "null",
+      "menu": "{\"link\":\"\",\"source\":\"\"}",
+      "owner": "{\"id\":\"100757703022357429394\",\"name\":\"White House Dental Clinic - SM San Lazaro (Owner)\",\"link\":\"https://www.google.com/maps/contrib/100757703022357429394\"}",
+      "complete_address": "{\"borough\":\"Santa Cruz\",\"street\":\"Lower Ground Floor, SM San Lazaro, Felix Huertas St, Corner Lacson Ave\",\"city\":\"Manila\",\"postal_code\":\"1014\",\"state\":\"Metro Manila\",\"country\":\"PH\"}",
+      "credit_cards_accepted": "",
+      "about": "[{\"id\":\"accessibility\",\"name\":\"Accessibility\",\"options\":[{\"name\":\"Wheelchair accessible entrance\",\"enabled\":true},{\"name\":\"Wheelchair accessible parking lot\",\"enabled\":true},{\"name\":\"Wheelchair accessible restroom\",\"enabled\":true}]}]",
+      "user_reviews": "[{\"Name\":\"finn\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjXQsyi5WgDo6pGP-W-C-hWnk1ie6icX_rBZz-hWfWsgAK99f7rc=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"My experience was wonderful! From the desk to the surgery - I was comfortable and was well informed. Doc Mark was generous with explanations and kind with handling the surgery. Doc She also assisted and was gentle and accomodating. I hope more people visit this clinic.\",\"Images\":null,\"When\":\"4 months ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT2sxT2RHWmFNa0l4Y1hSUWIzY3lPWEZEZFVkWlNYYxAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/117019166947699054962/reviews?hl=en-US\",\"posted_at_unix_micros\":1785492863449772,\"updated_at_unix_micros\":1785492863449772,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"My experience was wonderful! From the desk to the surgery - I was comfortable and was well informed. Doc Mark was generous with explanations and kind with handling the surgery. Doc She also assisted and was gentle and accomodating. I hope more people visit this clinic.\",\"text_translated\":\"\",\"published_at\":\"2026-07-31T10:14:23.449772Z\"},{\"Name\":\"Reign Laberinto\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a/ACg8ocJjXu-AcGKVEOPG4MQ7cAje-zEpKQmBX-LdhbC4dg8gm0RZgg=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"i got my x-ray panoramic in this clinic, and it didn't take an hour, they are good at talking and explaining, the staff is nice, friendly and easy to talk too, the place is nice and clean, the sofa is comfortable and soft 💯, overall 100000/10\",\"Images\":null,\"When\":\"a month ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT2tkcWRDMWhZVkJYZDJwbmRGWmFjWEl3WjJaRU9WRRAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/106797618508508284538/reviews?hl=en-US\",\"posted_at_unix_micros\":1792592608262566,\"updated_at_unix_micros\":1792592608262566,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"i got my x-ray panoramic in this clinic, and it didn't take an hour, they are good at talking and explaining, the staff is nice, friendly and easy to talk too, the place is nice and clean, the sofa is comfortable and soft 💯, overall 100000/10\",\"text_translated\":\"\",\"published_at\":\"2026-10-21T14:23:28.262566Z\"},{\"Name\":\"EN B\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjVki8dkZXx4YjqOSIZauHvvzNMphnGhJ6Xn-NGQHNlBAbtUnkI=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"Very convenient. High quality service.\",\"Images\":[\"https://lh3.googleusercontent.com/grass-cs/AABkmLdycfm-d6_ZY94h-DY399hjOablncMuU5rGmm_flhKaJLnsqElM7-R5eMYv4LpwROqeoBv0BB-GK2XDPbEWLitdlE0tp7qo2tzptcCYWjvh47DCV2obVdWOfJDAVNf2jx3paFmSGNWnTiK3=k-no\"],\"When\":\"3 months ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT2pWc2FIWjZYekpUYWw5UVpUZ3hlVkF0VDAxeVQwRRAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/117252176059684440299/reviews?hl=en-US\",\"posted_at_unix_micros\":1785658974132911,\"updated_at_unix_micros\":1785659053470955,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"Very convenient. High quality service.\",\"text_translated\":\"\",\"published_at\":\"2026-08-02T08:22:54.132911Z\"},{\"Name\":\"Mila Guada Mae Barcelona\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjUMpjL5HYK3699xtBemclpUdLV0_Wnc5zULGQm4L26dMcspp_lz=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"Excellent service! Been having dental problems that really hit my self esteem (not able to smile and eat properly). Super tagal kong dinelay magpaayos ng teeth until one random afternoon after my duty, I stumbled into this clinic sa SM. Had my teeth fixed and dentures done in less than a week!! Super kind staff (sorry po hindi ko na nakuha yung names nila Ma'am) and super thankful to Dr. Velasco for helping me restore my confidence. 🩷 10/10 would recommend! Worth it lahat, and ang bilis ng service. Thank you very much po!\",\"Images\":null,\"When\":\"5 months ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT21WZmNtdE5ObWxQVXpkd2JqUkphVlJMVVhodGVHYxAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/102602826526045083344/reviews?hl=en-US\",\"posted_at_unix_micros\":1782285343193631,\"updated_at_unix_micros\":1782285343193631,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"Excellent service! Been having dental problems that really hit my self esteem (not able to smile and eat properly). Super tagal kong dinelay magpaayos ng teeth until one random afternoon after my duty, I stumbled into this clinic sa SM. Had my teeth fixed and dentures done in less than a week!! Super kind staff (sorry po hindi ko na nakuha yung names nila Ma'am) and super thankful to Dr. Velasco for helping me restore my confidence. 🩷 10/10 would recommend! Worth it lahat, and ang bilis ng service. Thank you very much po!\",\"text_translated\":\"\",\"published_at\":\"2026-06-24T07:15:43.193631Z\"},{\"Name\":\"Aly Vitto\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjUyN7JGd4HLJGta06gVnwm9O7RivbAiofR1uQ8nMgjXooVQePMs=s120-c-rp-mo-ba12-br100\",\"Rating\":5,\"Description\":\"⭐⭐⭐⭐⭐\\nQuick and hassle-free dental X-ray service. Super smooth experience overall. Plus, the receptionist was very kind and accommodating, which made the visit even better. Highly recommended!\",\"Images\":[\"https://lh3.googleusercontent.com/grass-cs/AABkmLcn37rOZvW8qbBKZ6OeawGjHlmkgIcK12grcC0O8a9zGIX1X0_P1eJeuZIHMAGzHZiI3RbhtwTxe6h0nM0KPpzOuYfejtuJ_ZI2iguEJhMekKC_ni9seO5CqlOZlwCGUH9gt8gHlSqmINYV=k-no\"],\"When\":\"10 months ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT21WT1JETnpObUptYjNaV1EyZDVNblJ1ZWxwZlZuYxAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/109828301605590022491/reviews?hl=en-US\",\"posted_at_unix_micros\":1769068385573824,\"updated_at_unix_micros\":1769068385573824,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"⭐⭐⭐⭐⭐\\nQuick and hassle-free dental X-ray service. Super smooth experience overall. Plus, the receptionist was very kind and accommodating, which made the visit even better. Highly recommended!\",\"text_translated\":\"\",\"published_at\":\"2026-01-22T07:53:05.573824Z\"}]",
+      "user_reviews_extended": "null",
+      "emails": [],
+      "review_collection": "null",
+      "audit": {
+        "problems": [],
+        "summary": "No website"
+      },
+      "outreach": {
+        "subject": "",
+        "body": ""
+      }
+    }
+  ],
+  "store_stats": {
+    "new": 1
+  }
+}
