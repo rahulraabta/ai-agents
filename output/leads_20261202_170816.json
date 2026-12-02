@@ -1,0 +1,127 @@
+{
+  "success": true,
+  "query": "dental clinic in Manila",
+  "started": "2026-12-02T17:07:21.533763",
+  "finished": "2026-12-02T17:08:16.310723",
+  "scraped_count": 6,
+  "skipped_known": 0,
+  "enriched_count": 2,
+  "leads": [
+    {
+      "input_id": "1fc0bef7-9b95-429a-996f-cd13a775e3f1",
+      "link": "https://www.google.com/maps/place/Medalla+Dental+Clinic+-+Intramuros,+Manila/data=!4m7!3m6!1s0x3397cb3a4b2f384d:0x35b91ad034ba5193!8m2!3d14.5881741!4d120.9778793!16s%2Fg%2F11k6628y8p!19sChIJTTgvSzrLlzMRk1G6NNAauTU?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+      "title": "Medalla Dental Clinic - Intramuros, Manila",
+      "category": "Dental clinic",
+      "address": "Rm 210, Medalla Dental Clinic - Intramuros, Manila, Intramuros Corporate Plaza, Recoletos St, Intramuros, Manila, 1002 Metro Manila, Philippines",
+      "open_hours": "{\"Friday\":[\"8 AM–5 PM\"],\"Monday\":[\"8 AM–5 PM\"],\"Saturday\":[\"Closed\"],\"Sunday\":[\"Closed\"],\"Thursday\":[\"8 AM–5 PM\"],\"Tuesday\":[\"8 AM–5 PM\"],\"Wednesday\":[\"8 AM–5 PM\"]}",
+      "popular_times": "{}",
+      "website": "",
+      "phone": "+63 977 616 1247",
+      "plus_code": "HXQH+75 Manila, Metro Manila, Philippines",
+      "review_count": "37",
+      "review_rating": "5.000000",
+      "reviews_per_rating": "{\"1\":0,\"2\":0,\"3\":0,\"4\":0,\"5\":37}",
+      "latitude": "14.588174",
+      "longitude": "120.977879",
+      "cid": "3871154836241797523",
+      "status": "",
+      "descriptions": "",
+      "reviews_link": "",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcSX3W0ojazyWXZF78tFY5lddtC3l6QLToaRjSDFr0RV2TaVigJ3oGaQ9h38kqU6NvILJoiTPUk_UKgjCUu9T6VYBmTMmdBDtnrSpkrJtiZeF37SW8BIxzdmVieyoqSPU_Q6i6h3pXT-tbX=w408-h544-k-no",
+      "timezone": "Asia/Manila",
+      "price_range": "",
+      "data_id": "0x3397cb3a4b2f384d:0x35b91ad034ba5193",
+      "street_view_url": "",
+      "place_id": "ChIJTTgvSzrLlzMRk1G6NNAauTU",
+      "images": "[]",
+      "reservations": "null",
+      "order_online": "null",
+      "menu": "{\"link\":\"\",\"source\":\"\"}",
+      "owner": "{\"id\":\"105676282299200593751\",\"name\":\"Medalla Dental Clinic - Intramuros, Manila (Owner)\",\"link\":\"https://www.google.com/maps/contrib/105676282299200593751\"}",
+      "complete_address": "{\"borough\":\"Intramuros\",\"street\":\"Rm 210, Intramuros Corporate Plaza, Recoletos St\",\"city\":\"Manila\",\"postal_code\":\"\",\"state\":\"Metro Manila\",\"country\":\"PH\"}",
+      "credit_cards_accepted": "",
+      "about": "[{\"id\":\"accessibility\",\"name\":\"Accessibility\",\"options\":[{\"name\":\"Wheelchair accessible entrance\",\"enabled\":true}]}]",
+      "user_reviews": "[{\"Name\":\"Tricia Yambao\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjWpOwNeKLgTnUwn1hg1ar0XXl38FndShsR6LyyA0lkqxN2Q8yYE=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"Doc Medalla is incredibly kind, gentle, and compassionate. She is very patient in explaining every step of the process, making sure you understand what to expect and what needs to be done. She is also thorough and generous in sharing her knowledge, taking the time to address questions and provide clear explanations. Her warmth, patience, and professionalism truly make the experience reassuring and comfortable. Highly appreciated! Thank you Doc!\",\"Images\":null,\"When\":\"a week ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT25Gc1NEbHpTRXhSVURCemQxZGpaV3hCTkVsWk1GRRAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/102022947077139938277/reviews?hl=en-US\",\"posted_at_unix_micros\":1795328583827809,\"updated_at_unix_micros\":1795328583827809,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"Doc Medalla is incredibly kind, gentle, and compassionate. She is very patient in explaining every step of the process, making sure you understand what to expect and what needs to be done. She is also thorough and generous in sharing her knowledge, taking the time to address questions and provide clear explanations. Her warmth, patience, and professionalism truly make the experience reassuring and comfortable. Highly appreciated! Thank you Doc!\",\"text_translated\":\"\",\"published_at\":\"2026-11-22T06:23:03.827809Z\"},{\"Name\":\"Renzo Miguel\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjVopZWtW_I-Fw4efpLIi3PaKmp_k-SrF7ZJnNed5z5vOtZJ8mk=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"Great dental clinic in intramuros, Such a wonderful experience! 🤍 The clinic has such a warm and welcoming atmosphere, and you can really feel the care and passion that go into everything. Doc Medalla is such a lovely person, and it’s refreshing to see someone who puts so much heart into what she does. Her kindness, dedication, and attention to detail makes the whole experience extra special. Wishing Doc Medalla and the entire team continued success and all the beautiful things ahead. You can tell that something built with this much heart is going to go a long way! 🦷🤍\",\"Images\":null,\"When\":\"a month ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT2xsTmVHTjFOek0yTmpGb1REWXdhVFZpYlROTFNXYxAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/107379766058595812788/reviews?hl=en-US\",\"posted_at_unix_micros\":1793082698188541,\"updated_at_unix_micros\":1793082698188541,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"Great dental clinic in intramuros, Such a wonderful experience! 🤍 The clinic has such a warm and welcoming atmosphere, and you can really feel the care and passion that go into everything. Doc Medalla is such a lovely person, and it’s refreshing to see someone who puts so much heart into what she does. Her kindness, dedication, and attention to detail makes the whole experience extra special. Wishing Doc Medalla and the entire team continued success and all the beautiful things ahead. You can tell that something built with this much heart is going to go a long way! 🦷🤍\",\"text_translated\":\"\",\"published_at\":\"2026-10-27T06:31:38.188541Z\"},{\"Name\":\"barnard belleza\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjWcXnn6GEIBu_5S0vD7ZysFHglGQBmASMp0NeQc3Bxd6o8IPGmAnw=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"The staff at this dental clinic is very welcoming and warm. The dentist has very gentle hands. You should try their service and you will keep on coming back for your dental needs. Good Job!\",\"Images\":null,\"When\":\"4 weeks ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT2tzMGIycFZlbVpNUmtsMExVRk1iVWxNYTBSb2RYYxAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/109912119104416090941/reviews?hl=en-US\",\"posted_at_unix_micros\":1793686235972758,\"updated_at_unix_micros\":1793686235972758,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"The staff at this dental clinic is very welcoming and warm. The dentist has very gentle hands. You should try their service and you will keep on coming back for your dental needs. Good Job!\",\"text_translated\":\"\",\"published_at\":\"2026-11-03T06:10:35.972758Z\"},{\"Name\":\"Ara Cultivo\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a/ACg8ocJRs7fn6WZu99PZQpr1jPO5hZwZpmripHXmW758dMStqNlsxw=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"Doc medalla did my tooth restoration with a light touch. Helped me improve my brushing and gave freebies as well! I will always come back here :)\",\"Images\":null,\"When\":\"a month ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT2padGFuUnlaMHB4Y1dOUFNYbFFNMnBaUVhwWlVWRRAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/100165396885760706492/reviews?hl=en-US\",\"posted_at_unix_micros\":1792486195406867,\"updated_at_unix_micros\":1792486195406867,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"Doc medalla did my tooth restoration with a light touch. Helped me improve my brushing and gave freebies as well! I will always come back here :)\",\"text_translated\":\"\",\"published_at\":\"2026-10-20T08:49:55.406867Z\"},{\"Name\":\"Myra Belleza\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjX3wUvAFLfA2LScErkrABZrZ3NqAfHdQ7T5bVPCGQx4Vsnx56r8Uw=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"Exceptional service. The dentist is very courteous and professional. Clinic is very clean\",\"Images\":null,\"When\":\"4 weeks ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT2xSc2VHTjBVbVZTVVhwdWRrOVdWMGh5YUhwRVYzYxAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/105958471327490933165/reviews?hl=en-US\",\"posted_at_unix_micros\":1793686148349013,\"updated_at_unix_micros\":1793686148349013,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"Exceptional service. The dentist is very courteous and professional. Clinic is very clean\",\"text_translated\":\"\",\"published_at\":\"2026-11-03T06:09:08.349013Z\"}]",
+      "user_reviews_extended": "null",
+      "emails": [],
+      "review_collection": "null",
+      "audit": {
+        "problems": [],
+        "summary": "No website"
+      },
+      "outreach": {
+        "subject": "",
+        "body": ""
+      }
+    },
+    {
+      "input_id": "1fc0bef7-9b95-429a-996f-cd13a775e3f1",
+      "link": "https://www.google.com/maps/place/DSDY+Dental+Clinic+Malate,+Manila+%28Official%29/data=!4m7!3m6!1s0x3397c91b7b9d5c2f:0xd6d9933cd28cc2ee!8m2!3d14.5715458!4d120.9939544!16s%2Fg%2F11p5rkdfy0!19sChIJL1ydexvJlzMR7sKM0jyT2dY?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+      "title": "DSDY Dental Clinic Malate, Manila (Official)",
+      "category": "Dental clinic",
+      "address": "2067 B Modesto St, Malate, Manila, 1004 Metro Manila, Philippines",
+      "open_hours": "{\"Friday\":[\"8 AM–5 PM\"],\"Monday\":[\"8 AM–5 PM\"],\"Saturday\":[\"8 AM–5 PM\"],\"Sunday\":[\"8 AM–5 PM\"],\"Thursday\":[\"8 AM–5 PM\"],\"Tuesday\":[\"8 AM–5 PM\"],\"Wednesday\":[\"8 AM–5 PM\"]}",
+      "popular_times": "{}",
+      "website": "https://www.facebook.com/dsdydentalofficial",
+      "phone": "+63 977 773 2875",
+      "plus_code": "HXCV+JH Manila, Metro Manila, Philippines",
+      "review_count": "27",
+      "review_rating": "5.000000",
+      "reviews_per_rating": "{\"1\":0,\"2\":0,\"3\":0,\"4\":0,\"5\":27}",
+      "latitude": "14.571546",
+      "longitude": "120.993954",
+      "cid": "15481567083502551790",
+      "status": "",
+      "descriptions": "",
+      "reviews_link": "",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeAd-2vd5k-aG2MLtsUsXY9l5SzTp-sNhRCejghzYDuOIaNDMhOTMelNbhPnAU0nB-HUKagI7T3LqdhtQRHyiQYMhnmOZFAnZG6aPys_PH8ChJj0gT3daTkTZeZYUPwTOp_muVszw=w408-h544-k-no",
+      "timezone": "Asia/Manila",
+      "price_range": "",
+      "data_id": "0x3397c91b7b9d5c2f:0xd6d9933cd28cc2ee",
+      "street_view_url": "",
+      "place_id": "ChIJL1ydexvJlzMR7sKM0jyT2dY",
+      "images": "[]",
+      "reservations": "null",
+      "order_online": "null",
+      "menu": "{\"link\":\"\",\"source\":\"\"}",
+      "owner": "{\"id\":\"113119638932474185363\",\"name\":\"DSDY Dental Clinic Malate, Manila (Official) (Owner)\",\"link\":\"https://www.google.com/maps/contrib/113119638932474185363\"}",
+      "complete_address": "{\"borough\":\"Malate\",\"street\":\"2067 B Modesto St\",\"city\":\"Manila\",\"postal_code\":\"1004\",\"state\":\"Metro Manila\",\"country\":\"PH\"}",
+      "credit_cards_accepted": "",
+      "about": "null",
+      "user_reviews": "[{\"Name\":\"Ezekiel Geronga\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjV7DwFRUcAPvM0114JWO0t7aaKgdFvedr-u8BEZoRZi94uu7A=s120-c-rp-mo-ba12-br100\",\"Rating\":5,\"Description\":\"DSDY Dental offers affordable dental services without compromising quality. The staff are very friendly, welcoming, and make patients feel comfortable during the visit. It’s a great place if you’re looking for budget-friendly dental care with good service and a pleasant experience. Highly recommended!\",\"Images\":[\"https://lh3.googleusercontent.com/grass-cs/AABkmLcz-dfGDgicSCTtXgd644SOisvahEOES6r50roAAOV0ziQjDti4TMXFURVltV0DiVmQzhPi7HV5Gusneu57Wsc4Bv0UECG-vqPZ86XRd1AKOB5D2g736N30Eoed07Fq86zmmlQsoB38ijI=k-no\"],\"When\":\"8 months ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT2tnNGMzRkVOamMyYW5SYVdrSnFPSE4xV0ZCYWIwRRAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/108362652504187106056/reviews?hl=en-US\",\"posted_at_unix_micros\":1772978321095223,\"updated_at_unix_micros\":1772978321095223,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"DSDY Dental offers affordable dental services without compromising quality. The staff are very friendly, welcoming, and make patients feel comfortable during the visit. It’s a great place if you’re looking for budget-friendly dental care with good service and a pleasant experience. Highly recommended!\",\"text_translated\":\"\",\"reply_text_original\":\"Thank you Sir..🦷✨️😃\",\"reply_language\":\"en\",\"reply_posted_at_unix_micros\":1773017438000000,\"reply_updated_at_unix_micros\":1773025783000000,\"published_at\":\"2026-03-08T13:58:41.095223Z\"},{\"Name\":\"Jorim Rafael\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjVvcX-IgpZHDJsfpttX1wwbHMSDt5ifgTw8hRUKPyOHEPzMEqKE=s120-c-rp-mo-ba12-br100\",\"Rating\":5,\"Description\":\"All reviews are legit.. at first i have doubt if the service is good but i try because i need to finish my medical on that day.. but it turns out great. The Doctor is kind and he assures that your tooth is in good hands.. also he has good pricing on what he is doing.. recommended dentist.. and i think i found my dentist..  i will come back here for sure.\",\"Images\":[\"https://lh3.googleusercontent.com/grass-cs/AABkmLfkqah7PqFQFGJ4fNCbQgig4gRhFFjg1X_bz4rqUW5mYbrMOzBEg0OvwodJ9qKc1tb_dW1cT0gkkYaqVP9tM5-ppg0MMmDzoIaOEjM5doHdmeVUulYtFdoiO7ksMP0qQrv0UIezLg=k-no\",\"https://lh3.googleusercontent.com/grass-cs/AABkmLdxfDHA7AK-mR_QcaS9QMXjQyVL3bDrR6iV4n9Ld_AATZM9WXR80zpFx1HrtX7gRaFCpRSzz8voTSAI1TP1jJffEc-tWTkJ4R04xLfIt9pa5Xq1RKjptM9ttOUxAn-S98t4THY5=k-no\",\"https://lh3.googleusercontent.com/grass-cs/AABkmLdO-JNHUkfvoLWuPl4IqbYXpK8oS8gC8pd2UttQiSCA5zWDRCOUaTd_30G7RNHrStG3ffvrtyBEjv3RHsW_vzcvR4skx5huxdLHGb1ZqyOPpl2MJc3dSX-Ks3SjG9Uhxe-qH98L=k-no\",\"https://lh3.googleusercontent.com/grass-cs/AABkmLefH055Ze6KKkEdYqZeY4LHDe88cmjuNdz6ffdalo750kPjhEfaEB9DoJUf3K2xUro7psfDfs09ZpPmUOlPnFlcYoUwcHd3BIj3mcr3LEHhE4wLk_Oq8x6nK46zqNj5VkE4s2M=k-no\"],\"When\":\"2 years ago\",\"review_id\":\"ChZDSUhNMG9nS0VJQ0FnSUNMb2ZxVlRnEAE\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/112749810736636089661/reviews?hl=en-US\",\"posted_at_unix_micros\":1718840150636534,\"updated_at_unix_micros\":1718840150636534,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"All reviews are legit.. at first i have doubt if the service is good but i try because i need to finish my medical on that day.. but it turns out great. The Doctor is kind and he assures that your tooth is in good hands.. also he has good pricing on what he is doing.. recommended dentist.. and i think i found my dentist..  i will come back here for sure.\",\"text_translated\":\"\",\"reply_text_original\":\"Thank you Sir Jorim. Godbless and Good luck to your work\",\"reply_language\":\"en\",\"reply_posted_at_unix_micros\":1718842832000000,\"reply_updated_at_unix_micros\":1718842832000000,\"published_at\":\"2024-06-19T23:35:50.636534Z\"},{\"Name\":\"ChristRF\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjVr8yWHLiMGibmNG-0PwQ8ttQU-JmEsIv5Ufxqc_OOZm_SmXTY=s120-c-rp-mo-ba12-br100\",\"Rating\":5,\"Description\":\"I had an excellent experience at DSDY Dental Clinic Malate. The service was fast and very affordable without compromising quality. The staff and dentist Dr. Yu, are extremely professional and, most importantly, honest about the treatments you actually need.\\nA huge plus is that they accept walk-ins, which is perfect for busy schedules. Definitely the go-to clinic in Manila for reliable and budget-friendly dental care!\",\"Images\":null,\"When\":\"8 months ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT21ONmNIY3RjbE5FZG5ab05GOVZOa3N0VUhsM1FsRRAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/114429821430161217906/reviews?hl=en-US\",\"posted_at_unix_micros\":1773825727534982,\"updated_at_unix_micros\":1773825727534982,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"I had an excellent experience at DSDY Dental Clinic Malate. The service was fast and very affordable without compromising quality. The staff and dentist Dr. Yu, are extremely professional and, most importantly, honest about the treatments you actually need.\\nA huge plus is that they accept walk-ins, which is perfect for busy schedules. Definitely the go-to clinic in Manila for reliable and budget-friendly dental care!\",\"text_translated\":\"\",\"reply_text_original\":\"Thank you Sir😃🦷✨️❤️\",\"reply_language\":\"en\",\"reply_posted_at_unix_micros\":1773845872000000,\"reply_updated_at_unix_micros\":1773845872000000,\"published_at\":\"2026-03-18T09:22:07.534982Z\"},{\"Name\":\"Ba\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjVfNoiOe0d3ycT9a2TgdEc9LHBGHXtHfJHVMaOHjrWxkvPMC8Q=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"Had 2 of my wisdom teeth extracted here. Doc Dante is the best 😊 He explained the procedure to me and answered all of my many many questions. I was very anxious beforehand which I told him a week before and through text and when I came in, he was playing calming music too. When doing the procedure, he was very quick (depending on the case— in my case it was faster than anticipated), I didn’t even realize the upper wisdom tooth was removed already as he proceeded with the second one. He also priced really reasonably which I am thankful for. Highly recommended!\",\"Images\":null,\"When\":\"9 months ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT210RldrUm5OMmhvUTJGbGNGOXdVMHBhWm00d2NsRRAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/115071960884480140216/reviews?hl=en-US\",\"posted_at_unix_micros\":1772281815367351,\"updated_at_unix_micros\":1772281815367351,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"Had 2 of my wisdom teeth extracted here. Doc Dante is the best 😊 He explained the procedure to me and answered all of my many many questions. I was very anxious beforehand which I told him a week before and through text and when I came in, he was playing calming music too. When doing the procedure, he was very quick (depending on the case— in my case it was faster than anticipated), I didn’t even realize the upper wisdom tooth was removed already as he proceeded with the second one. He also priced really reasonably which I am thankful for. Highly recommended!\",\"text_translated\":\"\",\"reply_text_original\":\"Thank you Ma'am Ba for trusting and recommending our services 😊✨️🦷❤️\",\"reply_language\":\"en\",\"reply_posted_at_unix_micros\":1772292033000000,\"reply_updated_at_unix_micros\":1772292033000000,\"published_at\":\"2026-02-28T12:30:15.367351Z\"},{\"Name\":\"Pradas James Ivan\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a/ACg8ocJ92WW5hGTczOMC3TEwfewK4f635-BounChfguyez1ckUUOnA=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"The Best Dental care I have ever experienced! Professional, courteous, affordable and friendly staff they're responsive to my inquiries during I set my appointment.Thank you Doc Yu  I would Highly Recommend to anyone.\",\"Images\":[\"https://lh3.googleusercontent.com/grass-cs/AABkmLdwV7Ms9NH_1yB8D95hKz7Iz1FJFKXXWZH494CfjSJqL_8u4n0P_SdjTZK18yrFWxVYl0H7a1TxAmjXDb-vw1tcwSVGbNpQxzVGq21YSf65tVXVv9eKDbSRKR9P3EzK4mYmaMU=k-no\"],\"When\":\"4 years ago\",\"review_id\":\"ChdDSUhNMG9nS0VJQ0FnSURPdl83Y3JnRRAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/113278640787059190062/reviews?hl=en-US\",\"posted_at_unix_micros\":1658112887405460,\"updated_at_unix_micros\":1658112887405460,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"The Best Dental care I have ever experienced! Professional, courteous, affordable and friendly staff they're responsive to my inquiries during I set my appointment.Thank you Doc Yu  I would Highly Recommend to anyone.\",\"text_translated\":\"\",\"reply_text_original\":\"Thank you, James! 😊🦷\",\"reply_language\":\"en\",\"reply_posted_at_unix_micros\":1658114901000000,\"reply_updated_at_unix_micros\":1658114901000000,\"published_at\":\"2022-07-18T02:54:47.40546Z\"}]",
+      "user_reviews_extended": "null",
+      "emails": [],
+      "review_collection": "null",
+      "audit": {
+        "problems": [
+          {
+            "issue": "Relying solely on a Facebook page instead of an independent business website",
+            "impact": "Limits brand credibility, search engine optimization (SEO) potential, and full control over the user experience and booking flow.",
+            "severity": "high"
+          },
+          {
+            "issue": "Lack of structured schema markup for local business and medical/dental services on the public-facing meta tags",
+            "impact": "Reduces visibility in local search engine results and Google Maps for patients searching for dental services in Malate, Manila.",
+            "severity": "medium"
+          }
+        ],
+        "opportunities": [
+          "Develop a dedicated, mobile-responsive dental clinic website integrated with an online appointment booking system.",
+          "Implement local SEO strategies targeting dental keywords specific to Malate and Manila.",
+          "Showcase patient testimonials, before-and-after galleries, and detailed service descriptions to increase conversion rates."
+        ],
+        "summary": "The dental clinic currently depends on a social media presence rather than a dedicated business website, which restricts search engine visibility, professional branding, and automated patient booking capabilities.",
+        "url": "https://www.facebook.com/dsdydentalofficial",
+        "business_type": "business"
+      },
+      "outreach": {
+        "subject": "Quick thought on DSDY Dental Clinic's booking and online presence",
+        "body": "Hi there,\n\nI was looking at DSDY Dental Clinic's Facebook page while researching Malate practices, and it's clear patients appreciate your care. \n\nHowever, relying entirely on social media without a dedicated website can make it harder for locals to find you on Google Maps, and limits smooth online booking. Without local search schema, you might be missing out on patients actively searching nearby.\n\nWe put together a quick live demo showing what a dedicated site and local SEO setup could look like for your clinic.\n\nWould it be useful if I sent it over?\n\nBest,\nRahul\n\n---\nIf you'd prefer not to hear from me again, just reply 'unsubscribe' and I'll remove you right away.",
+        "provider": "gemini"
+      }
+    }
+  ],
+  "store_stats": {
+    "new": 1
+  }
+}
