@@ -1,0 +1,132 @@
+{
+  "success": true,
+  "query": "dental clinic in Manila",
+  "started": "2026-12-04T10:52:20.958465",
+  "finished": "2026-12-04T10:52:56.846730",
+  "scraped_count": 6,
+  "skipped_known": 0,
+  "enriched_count": 2,
+  "leads": [
+    {
+      "input_id": "9b907d35-76fc-48a1-b76b-e2de401e0ab1",
+      "link": "https://www.google.com/maps/place/Samson-Sy+Dental+Clinic/data=!4m7!3m6!1s0x3397c9b81a34a3cd:0x3dbc7a5dbfac0f68!8m2!3d14.5739871!4d120.9904226!16s%2Fg%2F11jn5n5t0k!19sChIJzaM0GrjJlzMRaA-sv116vD0?authuser=0&hl=en&g_ep=EgoyMDI2MTIwMS4wIJJjKgBIAVAD&rclk=1",
+      "title": "Samson-Sy Dental Clinic",
+      "category": "Dental clinic",
+      "address": "1807 Leon Guinto St. cor. J Nakpil, Sampaloc, Manila, Malate, Manila, 1004, Metro Manila, Philippines",
+      "open_hours": "{}",
+      "popular_times": "{}",
+      "website": "",
+      "phone": "+63 927 877 4439",
+      "plus_code": "HXFR+H5 Manila, Metro Manila, Philippines",
+      "review_count": "50",
+      "review_rating": "5.000000",
+      "reviews_per_rating": "{\"1\":0,\"2\":0,\"3\":0,\"4\":0,\"5\":50}",
+      "latitude": "14.573987",
+      "longitude": "120.990423",
+      "cid": "4448565075001479016",
+      "status": "",
+      "descriptions": "",
+      "reviews_link": "",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdwDyxPNdncBja8-xRHbTxK_D_P6JWqyH1_eWIwSJndhIgoe6P25V_Za4Ay-3lCSFpsjOBCkMFWQAQbQ8BoXJTtw8NafFvce6IoCWX36lIQbbMTx1t0F-QiTcpY0zsf8_FLA833AR-HwumZ=w408-h544-k-no",
+      "timezone": "Asia/Manila",
+      "price_range": "",
+      "data_id": "0x3397c9b81a34a3cd:0x3dbc7a5dbfac0f68",
+      "street_view_url": "",
+      "place_id": "ChIJzaM0GrjJlzMRaA-sv116vD0",
+      "images": "[]",
+      "reservations": "null",
+      "order_online": "null",
+      "menu": "{\"link\":\"\",\"source\":\"\"}",
+      "owner": "{\"id\":\"\",\"name\":\"Samson-Sy Dental Clinic (Owner)\",\"link\":\"\"}",
+      "complete_address": "{\"borough\":\"Malate\",\"street\":\"1807 Leon Guinto St. cor. J Nakpil, Sampaloc, Manila, Malate, Manila, 1004\",\"city\":\"Manila\",\"postal_code\":\"\",\"state\":\"Metro Manila\",\"country\":\"PH\"}",
+      "credit_cards_accepted": "",
+      "about": "null",
+      "user_reviews": "[{\"Name\":\"Moriente, Arvex P.\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjWJYes9l67BM59D8gUMiBOnjUmAcO3EqfPdyVOxEf1wVMF-lwA=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"The dentist was good and very professional when handling patient. And also the staff is very accomodating. Well recommended for seafarers. Cheaper price and affordable and painless impacted wisdom tooth removal. thanks a lot!\",\"Images\":null,\"When\":\"2 months ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT21ORGRqZFFXVFJsZUZwWFFtRXdUREZ1UlVZMWVHYxAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/101820124767682129191/reviews?hl=en-US\",\"posted_at_unix_micros\":1791074377162867,\"updated_at_unix_micros\":1791074377162867,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"The dentist was good and very professional when handling patient. And also the staff is very accomodating. Well recommended for seafarers. Cheaper price and affordable and painless impacted wisdom tooth removal. thanks a lot!\",\"text_translated\":\"\",\"published_at\":\"2026-10-04T00:39:37.162867Z\"},{\"Name\":\"Romeo\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjWzgjYgm10ucGvalca-PfsJj0Qk5W_RRmAPSgYgDpKAuxS4gSc=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"I had my wisdom tooth extracted at Samson Sy Dental Clinic, and the experience was surprisingly smooth and comfortable. I honestly didn’t feel any pain and barely even noticed when the tooth was removed because of how gentle and skilled the procedure was. I heard a lot of stuffs about wisdom tooth removal saying it is very complicated but it doesn’t feel like it at all.\\nThe dentist was very accommodating, patient, and welcoming throughout the entire process. I also had a lot of questions before and after the extraction and called multiple times, but he always answered kindly and never made me feel like I was bothering him.\\nThe clinic made me feel at ease, and everything was explained clearly, which helped lessen my anxiety. The professionalism, care, and excellent patient service really stood out.\\nHighly recommended, especially for anyone who feels nervous about dental procedures or wisdom tooth extraction. Thank you for making the experience much better than I expected!\",\"Images\":null,\"When\":\"5 months ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT2pKWGMyRkVkSE50WTJoclpVOXphRlpLYzBZeU1HYxAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/108020612207545214364/reviews?hl=en-US\",\"posted_at_unix_micros\":1781788718411605,\"updated_at_unix_micros\":1781788718411605,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"I had my wisdom tooth extracted at Samson Sy Dental Clinic, and the experience was surprisingly smooth and comfortable. I honestly didn’t feel any pain and barely even noticed when the tooth was removed because of how gentle and skilled the procedure was. I heard a lot of stuffs about wisdom tooth removal saying it is very complicated but it doesn’t feel like it at all.\\nThe dentist was very accommodating, patient, and welcoming throughout the entire process. I also had a lot of questions before and after the extraction and called multiple times, but he always answered kindly and never made me feel like I was bothering him.\\nThe clinic made me feel at ease, and everything was explained clearly, which helped lessen my anxiety. The professionalism, care, and excellent patient service really stood out.\\nHighly recommended, especially for anyone who feels nervous about dental procedures or wisdom tooth extraction. Thank you for making the experience much better than I expected!\",\"text_translated\":\"\",\"published_at\":\"2026-06-18T13:18:38.411605Z\"},{\"Name\":\"faith\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjXezHRXr8OznfpWcd-E5X85HOoTK6v9yGeppam29oEMC4w7bPm8=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"I was inquiring about having my partner’s wisdom tooth extracted, and the experience with the clinic was already excellent even before the procedure. They were very responsive and patient despite my many questions and inquiries. I called multiple times to ask for details and clarifications, and they consistently answered warmly and never made me feel like I was a bother.\\nThe doctor and staff were very accommodating, welcoming, and reassuring throughout the process. Their professionalism and genuine care made us feel comfortable and confident. Highly recommended for anyone looking for a dental clinic that truly values and takes care of their patients.\",\"Images\":null,\"When\":\"5 months ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT2tFMVRHTnVhSGcyYWpoVmFIRlBVWGh3U2tORFZFRRAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/100447247255599263233/reviews?hl=en-US\",\"posted_at_unix_micros\":1781788830949445,\"updated_at_unix_micros\":1781788830949445,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"I was inquiring about having my partner’s wisdom tooth extracted, and the experience with the clinic was already excellent even before the procedure. They were very responsive and patient despite my many questions and inquiries. I called multiple times to ask for details and clarifications, and they consistently answered warmly and never made me feel like I was a bother.\\nThe doctor and staff were very accommodating, welcoming, and reassuring throughout the process. Their professionalism and genuine care made us feel comfortable and confident. Highly recommended for anyone looking for a dental clinic that truly values and takes care of their patients.\",\"text_translated\":\"\",\"published_at\":\"2026-06-18T13:20:30.949445Z\"},{\"Name\":\"aubrey leongson\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjVedjVbWqQmXFR1cEbZ035smueqjpwI4ikPuNVa7kMiZMqXnBtP=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"Had my two wisdom teeth and one molar extracted here. Doc Samson was very patient and professional. Magaan ang kamay nya and made sure na controlled na ang bleeding before sending me home. 24hrs later, little to no pain. No fever. Slight swelling lang. Thanks, doc!\",\"Images\":[\"https://lh3.googleusercontent.com/grass-cs/AABkmLdE26Y4Xp9A125xJOU6PwRBRvZQuArU_6WRS57B3at_keUcfeJ_GxDXN22eTTtKxAlW6tySmIpHaD61TmP39u3DuRVRKRV177oSoji2KCMBr5_cg_I0a4CV4BZ3_KCMp_7CdPb7jg2U2a6N=k-no\"],\"When\":\"8 months ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT25KSU4wMVVTRlpGVG1kdE5URklUbWxpWDFZMlJXYxAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/104457868353619003735/reviews?hl=en-US\",\"posted_at_unix_micros\":1774420641360047,\"updated_at_unix_micros\":1774420641360047,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"Had my two wisdom teeth and one molar extracted here. Doc Samson was very patient and professional. Magaan ang kamay nya and made sure na controlled na ang bleeding before sending me home. 24hrs later, little to no pain. No fever. Slight swelling lang. Thanks, doc!\",\"text_translated\":\"\",\"published_at\":\"2026-03-25T06:37:21.360047Z\"},{\"Name\":\"Rey Abon\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjWY1cTBHZHqRdEaOdrGhVhWfdWHdtimyepK0IAMOxGGYlUdr7s=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"Recommended dental clinic for dental operation. Two impacted wisdom extraction done in a smooth operation. No pain experience during the session, kaunting ngilo lang during grinding. Highly recommended tong clinic especially to seafarers because they have discounts more than 50% price to the other clinics.\",\"Images\":null,\"When\":\"5 months ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT25sNVJGaGxkak5SVWsxWVRFcGhlbVpqVFMwNFkxRRAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/101327935869841723212/reviews?hl=en-US\",\"posted_at_unix_micros\":1780652023807690,\"updated_at_unix_micros\":1780652023807690,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"Recommended dental clinic for dental operation. Two impacted wisdom extraction done in a smooth operation. No pain experience during the session, kaunting ngilo lang during grinding. Highly recommended tong clinic especially to seafarers because they have discounts more than 50% price to the other clinics.\",\"text_translated\":\"\",\"published_at\":\"2026-06-05T09:33:43.80769Z\"}]",
+      "user_reviews_extended": "null",
+      "emails": [],
+      "review_collection": "null",
+      "audit": {
+        "problems": [],
+        "summary": "No website"
+      },
+      "outreach": {
+        "subject": "",
+        "body": ""
+      }
+    },
+    {
+      "input_id": "9b907d35-76fc-48a1-b76b-e2de401e0ab1",
+      "link": "https://www.google.com/maps/place/Manila+Dental+Care+Center/data=!4m7!3m6!1s0x3397cbc5e45a7fa5:0x65213b00e0339424!8m2!3d14.5899872!4d120.9775551!16s%2Fg%2F11kj6pg9kh!19sChIJpX9a5MXLlzMRJJQz4AA7IWU?authuser=0&hl=en&g_ep=EgoyMDI2MTIwMS4wIJJjKgBIAVAD&rclk=1",
+      "title": "Manila Dental Care Center",
+      "category": "Dental clinic",
+      "address": "Unit 2, Manila Dental Care Center, 613 Solana St, Barangay 658, Intramuros, Manila, 1002 Metro Manila, Philippines",
+      "open_hours": "{\"Friday\":[\"9 AM–7 PM\"],\"Monday\":[\"9 AM–7 PM\"],\"Saturday\":[\"9 AM–7 PM\"],\"Sunday\":[\"12–6 PM\"],\"Thursday\":[\"9 AM–7 PM\"],\"Tuesday\":[\"9 AM–7 PM\"],\"Wednesday\":[\"9 AM–7 PM\"]}",
+      "popular_times": "{}",
+      "website": "https://facebook.com/ManilaDentalCareCenter",
+      "phone": "+63 906 569 5786",
+      "plus_code": "HXQH+X2 Manila, Metro Manila, Philippines",
+      "review_count": "16",
+      "review_rating": "4.000000",
+      "reviews_per_rating": "{\"1\":4,\"2\":0,\"3\":0,\"4\":0,\"5\":12}",
+      "latitude": "14.589987",
+      "longitude": "120.977555",
+      "cid": "7287170547009688612",
+      "status": "",
+      "descriptions": "",
+      "reviews_link": "",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfQm4N0nze59MwAbv6_AD5wJXvs44Dg0iLta2h_-Cv-mQEEPSchklGcyyjCqYXFp_Bz3fLspUFXsGpJtsznLTFeCqcGWPG32UPhDvNxU-yTlZlUMUiayZ75zcOK_k09mKg0MVQIRVmCNCg=w408-h544-k-no",
+      "timezone": "Asia/Manila",
+      "price_range": "",
+      "data_id": "0x3397cbc5e45a7fa5:0x65213b00e0339424",
+      "street_view_url": "",
+      "place_id": "ChIJpX9a5MXLlzMRJJQz4AA7IWU",
+      "images": "[]",
+      "reservations": "null",
+      "order_online": "null",
+      "menu": "{\"link\":\"\",\"source\":\"\"}",
+      "owner": "{\"id\":\"117219901928819954223\",\"name\":\"Manila Dental Care Center (Owner)\",\"link\":\"https://www.google.com/maps/contrib/117219901928819954223\"}",
+      "complete_address": "{\"borough\":\"Barangay 658, Intramuros\",\"street\":\"Unit 2, 613 Solana St\",\"city\":\"Manila\",\"postal_code\":\"1002\",\"state\":\"Metro Manila\",\"country\":\"PH\"}",
+      "credit_cards_accepted": "",
+      "about": "null",
+      "user_reviews": "[{\"Name\":\"Alejandra Miranda\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a/ACg8ocJaCn3ndRI4By6_1CWixHeeqeNqGUVldeOjPDe8JcXJ_6VZPQ=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"I highly recommend this clinic. The staff and dentist are kind. The price is very affordable. I will definitely back for my next cleaning.\",\"Images\":null,\"When\":\"2 months ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT25aNE5saHVjMEZuYm0xWWNHaHBORVZrWVZsVk5XYxAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/113213491636597719737/reviews?hl=en-US\",\"posted_at_unix_micros\":1791096069098806,\"updated_at_unix_micros\":1791096069098806,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"I highly recommend this clinic. The staff and dentist are kind. The price is very affordable. I will definitely back for my next cleaning.\",\"text_translated\":\"\",\"published_at\":\"2026-10-04T06:41:09.098806Z\"},{\"Name\":\"Lakas Lakasan\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a/ACg8ocJzdPjrRCDLIhJG5bkYT4vRcdXt_6saCjIsoPgjJfd6o92GrA=s120-c-rp-mo-br100\",\"Rating\":1,\"Description\":\"I am deeply disappointed with the unprofessional care I received at this practice. During my treatment, the dentist caused severe, lasting trauma to both my gums and my jaw. Instead of addressing the issues or practicing proper technique, the procedure was handled carelessly, leaving me in severe pain and requiring corrective care from another specialist.\",\"Images\":null,\"When\":\"2 months ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT21SQlZHcG1RbkV4VERkSmVsQmFMWHBJUzNkclZIYxAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":1,\"author_url\":\"https://www.google.com/maps/contrib/117988226078354587960/reviews?hl=en-US\",\"posted_at_unix_micros\":1790339636823533,\"updated_at_unix_micros\":1790339636823533,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"I am deeply disappointed with the unprofessional care I received at this practice. During my treatment, the dentist caused severe, lasting trauma to both my gums and my jaw. Instead of addressing the issues or practicing proper technique, the procedure was handled carelessly, leaving me in severe pain and requiring corrective care from another specialist.\",\"text_translated\":\"\",\"published_at\":\"2026-09-25T12:33:56.823533Z\"},{\"Name\":\"k Fm\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjUXqJ5TGE8lrzKWmztqNbFUyk54sSHS-nkeua-fSEXZu_w4RZ1a2g=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"I had a really great experience here. The dentist incredibly professional and friendly.  I highly recommended for family and friends.\",\"Images\":null,\"When\":\"2 months ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT21aV1oxSkZkbmRsYjFaMGJ6RkJOamhQVUdsWGJHYxAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/107587681910639531165/reviews?hl=en-US\",\"posted_at_unix_micros\":1791097026155910,\"updated_at_unix_micros\":1791097026155910,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"I had a really great experience here. The dentist incredibly professional and friendly.  I highly recommended for family and friends.\",\"text_translated\":\"\",\"published_at\":\"2026-10-04T06:57:06.15591Z\"},{\"Name\":\"winter\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a/ACg8ocJglGu736W_vVL5MkrJazxtGsMG09HghQD2bJ71u4EbllnMkA=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"Quality dental service so far yet so affordable. Dentists and staff are so accommodating and very approachable 🫶 will visit againn\",\"Images\":null,\"When\":\"2 months ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT2pscVozZHRkVGR4UXpoa1lsbGtUVzFRUkRWYVVFRRAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/114206021225762555950/reviews?hl=en-US\",\"posted_at_unix_micros\":1790923692194858,\"updated_at_unix_micros\":1790923692194858,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"Quality dental service so far yet so affordable. Dentists and staff are so accommodating and very approachable 🫶 will visit againn\",\"text_translated\":\"\",\"published_at\":\"2026-10-02T06:48:12.194858Z\"},{\"Name\":\"Acas Nanding (akclams77)\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjUgDf07_EG7UNFVJGlT8tsKt4CZT5kmqDv7zsSTonOOGIy_U-o=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"\\\"I highly recommend  DOC JASON.. The entire team is professional, the care is exceptionally gentle, and their services are very affordable. I had a great experience!\\\"\",\"Images\":null,\"When\":\"3 months ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT2twZmRHZFNjbFZyVDJkdk1EZHNURzFpTkRRNU1VRRAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/101893733654571369647/reviews?hl=en-US\",\"posted_at_unix_micros\":1786788001085397,\"updated_at_unix_micros\":1786788001085397,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"\\\"I highly recommend  DOC JASON.. The entire team is professional, the care is exceptionally gentle, and their services are very affordable. I had a great experience!\\\"\",\"text_translated\":\"\",\"published_at\":\"2026-08-15T10:00:01.085397Z\"}]",
+      "user_reviews_extended": "null",
+      "emails": [],
+      "review_collection": "null",
+      "audit": {
+        "problems": [
+          {
+            "issue": "Relying solely on a Facebook page instead of an independent, dedicated business website",
+            "impact": "Limits professional credibility, search engine visibility (SEO), and advanced booking capabilities.",
+            "severity": "high"
+          },
+          {
+            "issue": "Low follower count (365 followers) and minimal public engagement visible on the profile",
+            "impact": "Reduces brand trust and social proof for potential dental patients looking for reliable care.",
+            "severity": "medium"
+          },
+          {
+            "issue": "Lack of clear calls-to-action (like direct appointment booking links) in the meta description",
+            "impact": "Fails to convert profile visitors into actual patient consultations efficiently.",
+            "severity": "medium"
+          }
+        ],
+        "opportunities": [
+          "Develop a dedicated website with online appointment scheduling and patient intake forms.",
+          "Optimize local SEO with Google Business Profile to capture high-intent 'dentist in Manila' searches.",
+          "Run targeted social media ad campaigns highlighting specific dental services like whitening or orthodontics."
+        ],
+        "summary": "While Manila Dental Care Center has a social media presence, relying strictly on Facebook limits its professional reach, SEO potential, and patient conversion capabilities. Establishing an official website and strengthening local digital marketing will greatly improve patient acquisition and credibility.",
+        "url": "https://facebook.com/ManilaDentalCareCenter",
+        "business_type": "business"
+      },
+      "outreach": {
+        "subject": "Quick thought on Manila Dental Care Center's online booking",
+        "body": "Hi there,\n\nI was looking at the Manila Dental Care Center Facebook page and noticed you're relying entirely on social media rather than a dedicated website. Because of that, local patients searching on Google might be having a hard time finding you or booking appointments directly.\n\nWe actually put together a quick, live demo of what a clean, professional website with instant booking could look like for your clinic.\n\nWould it be useful if I sent it over?\n\nBest,\nRahul\n\n---\nIf you'd prefer not to hear from me again, just reply 'unsubscribe' and I'll remove you right away.",
+        "provider": "gemini"
+      }
+    }
+  ],
+  "store_stats": {
+    "new": 1
+  }
+}
