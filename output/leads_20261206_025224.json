@@ -1,0 +1,133 @@
+{
+  "success": true,
+  "query": "dental clinic in Manila",
+  "started": "2026-12-06T02:51:37.106472",
+  "finished": "2026-12-06T02:52:24.729478",
+  "scraped_count": 6,
+  "skipped_known": 0,
+  "enriched_count": 2,
+  "leads": [
+    {
+      "input_id": "2837738f-69c2-4091-b5a6-352c7fb587b7",
+      "link": "https://www.google.com/maps/place/SFP+Dental+Clinic/data=!4m7!3m6!1s0x3397b603b3da6d11:0x60096d1208f74fb2!8m2!3d14.6112495!4d120.9954507!16s%2Fg%2F11bc7pf698!19sChIJEW3aswO2lzMRsk_3CBJtCWA?authuser=0&hl=en&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+      "title": "SFP Dental Clinic",
+      "category": "Dental clinic",
+      "address": "Zone 45, SFP Dental Clinic, 861-A Vicente Cruz St, Sampaloc, Manila, 1008 Metro Manila, Philippines",
+      "open_hours": "{\"Friday\":[\"9 AM–8 PM\"],\"Monday\":[\"9 AM–8 PM\"],\"Saturday\":[\"9 AM–8 PM\"],\"Sunday\":[\"8 AM–4 PM\"],\"Thursday\":[\"9 AM–8 PM\"],\"Tuesday\":[\"9 AM–8 PM\"],\"Wednesday\":[\"9 AM–8 PM\"]}",
+      "popular_times": "{}",
+      "website": "https://cebudentalimplants.com/content/sfp-dental-clinic-sonia-fiedalan-pare%C3%B1o",
+      "phone": "+63 2 3493 4331",
+      "plus_code": "JX6W+F5 Manila, Metro Manila, Philippines",
+      "review_count": "42",
+      "review_rating": "4.900000",
+      "reviews_per_rating": "{\"1\":1,\"2\":0,\"3\":0,\"4\":2,\"5\":39}",
+      "latitude": "14.611249",
+      "longitude": "120.995451",
+      "cid": "6920182226658742194",
+      "status": "",
+      "descriptions": "",
+      "reviews_link": "",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfWcT_foPlsYoiyiN6uWgdL1SnJVY1S0rHHm0O3vCAZj8vS8kPRcc4fZ3zyRQy1ktjYH2bmiD4UIblIix6jFp0Efdr9sXNOmLm8TYE5bS1Ve163UGSdU3PXBuYwuI8Y76V_JoH_FA=w408-h306-k-no",
+      "timezone": "Asia/Manila",
+      "price_range": "",
+      "data_id": "0x3397b603b3da6d11:0x60096d1208f74fb2",
+      "street_view_url": "",
+      "place_id": "ChIJEW3aswO2lzMRsk_3CBJtCWA",
+      "images": "[]",
+      "reservations": "null",
+      "order_online": "null",
+      "menu": "{\"link\":\"\",\"source\":\"\"}",
+      "owner": "{\"id\":\"\",\"name\":\"SFP Dental Clinic (Owner)\",\"link\":\"\"}",
+      "complete_address": "{\"borough\":\"Sampaloc\",\"street\":\"Zone 45, 861-A Vicente Cruz St\",\"city\":\"Manila\",\"postal_code\":\"1008\",\"state\":\"Metro Manila\",\"country\":\"PH\"}",
+      "credit_cards_accepted": "",
+      "about": "null",
+      "user_reviews": "[{\"Name\":\"Melody Valdepeña\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjX3-GjC9Kb74GX_joJh4sSTEjA3wQiWh3ZnD7qrr35PN4KcQBvb=s120-c-rp-mo-ba12-br100\",\"Rating\":5,\"Description\":\"Wow. No wonder why there are so many patients willing to wait. They offer high quality dental services for affordable price. I just walk-in today. Choose this clinic based off google reviews and oh boy they did not lie. I got my 2 lower molars restored here (pasta filling) for only P1,300 in total. Their pasta restoration starts from P500. I was surprised how affordable it was considering they did a really great job in my case.\\n\\nI hope they never change in terms of quality of service. The only downside is you have to wait for a longggg time. This clinic looks like its always jam packed. Its worth the wait though. Thank you!\",\"Images\":[\"https://lh3.googleusercontent.com/grass-cs/AABkmLd0W83eYywyDthn3Kb_UTNiBIG5jM4lonmTzCgpMchU27RiBIDZPUDX_O8hzm2FSuqrb0XgO4KwGVIhCL4gQcgN5YNr_vl-7gy0S6yAJkaIeoI5NfEczTJNnNRLZhrPlafzWnhQ3uC9dZc0=k-no\",\"https://lh3.googleusercontent.com/grass-cs/AABkmLduVQ66vx46pjYYhJbZzOHEZm-qLR3D5GerKZy3ry-hFMiOydrwIZquphbCm7SiymDYmAXPwZbFpo_JDLpLnV4BG2duqjqqpZDU-syVZy0y-28JsJ1KmkSeGyvGt1PvCNbNl3a6UN2WB-Q=k-no\"],\"When\":\"8 months ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT21jd1YxSmFSbkZxWDFkQmExRTVOME5oZUdsb1QwRRAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/102999992560129677659/reviews?hl=en-US\",\"posted_at_unix_micros\":1774159638930804,\"updated_at_unix_micros\":1774159638930804,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"Wow. No wonder why there are so many patients willing to wait. They offer high quality dental services for affordable price. I just walk-in today. Choose this clinic based off google reviews and oh boy they did not lie. I got my 2 lower molars restored here (pasta filling) for only P1,300 in total. Their pasta restoration starts from P500. I was surprised how affordable it was considering they did a really great job in my case.\\n\\nI hope they never change in terms of quality of service. The only downside is you have to wait for a longggg time. This clinic looks like its always jam packed. Its worth the wait though. Thank you!\",\"text_translated\":\"\",\"published_at\":\"2026-03-22T06:07:18.930804Z\"},{\"Name\":\"ELY JUDILLA\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjVVC7XXXYwWz7-VJRVjyr-9X52CqDEaZZTQHKjAApWZStOe3e4=s120-c-rp-mo-ba12-br100\",\"Rating\":5,\"Description\":\"Very comfortable and highly accommodating service. The prices are reasonable and well worth the quality of care they provide. Their staff is skilled, professional, and friendly. That's why whenever I need dental treatment in Manila, SFP Dental Clinic is always one of my top choices.\",\"Images\":null,\"When\":\"4 months ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT21waGFFc3hWVkptWWtOVGNtSlFjRXRVVlhSMldVRRAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/110914195439539974187/reviews?hl=en-US\",\"posted_at_unix_micros\":1783828626594344,\"updated_at_unix_micros\":1783828626594344,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"Very comfortable and highly accommodating service. The prices are reasonable and well worth the quality of care they provide. Their staff is skilled, professional, and friendly. That's why whenever I need dental treatment in Manila, SFP Dental Clinic is always one of my top choices.\",\"text_translated\":\"\",\"published_at\":\"2026-07-12T03:57:06.594344Z\"},{\"Name\":\"Caibio, Joselito Ceasar F.\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjXeGbBqdBQWa-EW_ketmTUNUwq7Qz4GTvRCQytofewwlNf3oZc=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"Very friendly and approachable clinic. I don't feel any pain during my surgery. The after service is also good. Very affordable and budget friendly clinic ❤️ 8 tooth restoration and 2 extraction for only 4k ❤️  they will take a picture first of your damage tooth and after the process they will take a picture again for you to compare and see the difference 👏 HIGHLY RECOMMENDED!\",\"Images\":null,\"When\":\"Edited 9 months ago\",\"review_id\":\"ChdDSUhNMG9nS0VJQ0FnSUNudzV1aHJBRRAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/114668269444207892754/reviews?hl=en-US\",\"posted_at_unix_micros\":1727596231758869,\"updated_at_unix_micros\":1771444879863894,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"Very friendly and approachable clinic. I don't feel any pain during my surgery. The after service is also good. Very affordable and budget friendly clinic ❤️ 8 tooth restoration and 2 extraction for only 4k ❤️  they will take a picture first of your damage tooth and after the process they will take a picture again for you to compare and see the difference 👏 HIGHLY RECOMMENDED!\",\"text_translated\":\"\",\"published_at\":\"2024-09-29T07:50:31.758869Z\"},{\"Name\":\"Reyth DG\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjVFINBeOLJaXlR4anpJpbzXcPV2uRxiUnM9JApIORlNnKWXzFvk=s120-c-rp-mo-ba12-br100\",\"Rating\":5,\"Description\":\"Highly recommended! Got tooth extraction in no time and no pain, Doctors are all friendly and will give the details before any recommended procedures. Machines are modern and it will show the whole view of your teeth. This is our family dental clinic.\",\"Images\":null,\"When\":\"Edited 2 years ago\",\"review_id\":\"ChdDSUhNMG9nS0VJQ0FnSUN6MUtDSXF3RRAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/117957629337465659305/reviews?hl=en-US\",\"posted_at_unix_micros\":1717133163502649,\"updated_at_unix_micros\":1724746556967037,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"Highly recommended! Got tooth extraction in no time and no pain, Doctors are all friendly and will give the details before any recommended procedures. Machines are modern and it will show the whole view of your teeth. This is our family dental clinic.\",\"text_translated\":\"\",\"published_at\":\"2024-05-31T05:26:03.502649Z\"},{\"Name\":\"Theresa Adora\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjW9sr6T74W6oWfcx1kYvRhrosfI7wy23hiXESncz2S6KrWxstg=s120-c-rp-mo-ba12-br100\",\"Rating\":5,\"Description\":\"Cleaning here is very affordable. But they are not welcoming, since I booked 6pm, maybe they are already tired for the day. Understandable\",\"Images\":null,\"When\":\"2 years ago\",\"review_id\":\"ChZDSUhNMG9nS0VJQ0FnSUN6MHQ2WlFBEAE\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/116916016404565489714/reviews?hl=en-US\",\"posted_at_unix_micros\":1717202774848859,\"updated_at_unix_micros\":1717202842598257,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"Cleaning here is very affordable. But they are not welcoming, since I booked 6pm, maybe they are already tired for the day. Understandable\",\"text_translated\":\"\",\"published_at\":\"2024-06-01T00:46:14.848859Z\"}]",
+      "user_reviews_extended": "null",
+      "emails": [
+        "kale53@yahoo.com",
+        "marcnmark2@yahoo.com",
+        "vicoyfranklin@gmail.com"
+      ],
+      "review_collection": "null",
+      "audit": {
+        "problems": [
+          {
+            "issue": "Truncated HTML and CSS response indicating potential server rendering issues or improper content truncation.",
+            "impact": "Can lead to broken page layouts, missing content for users, and incomplete DOM parsing by search engine crawlers.",
+            "severity": "high"
+          },
+          {
+            "issue": "Reliance on Drupal 7, which has reached end-of-life and lacks ongoing security updates.",
+            "impact": "Exposes the clinic's website to severe security vulnerabilities, potential data breaches, and outdated performance standards.",
+            "severity": "high"
+          },
+          {
+            "issue": "Sub-optimal SEO keyword usage in meta tags focusing on a very specific practitioner name and location without structured local schema markup visible.",
+            "impact": "Limits local search visibility for broader high-intent keywords like 'dental implants Cebu' beyond this exact article URL.",
+            "severity": "medium"
+          }
+        ],
+        "opportunities": [
+          "Upgrade the CMS from Drupal 7 to a modern, secure platform or Drupal 10 to improve site speed, mobile responsiveness, and security.",
+          "Implement comprehensive Local Business and Dentist Schema.org structured data to enhance Google Maps and local pack visibility.",
+          "Add prominent conversion elements such as online booking widgets and direct click-to-call phone buttons to increase patient acquisition."
+        ],
+        "summary": "The SFP Dental Clinic page is built on an outdated Drupal 7 platform with truncated HTML output, presenting security risks and suboptimal search engine optimization. Modernizing the tech stack and adding local SEO structured data will improve patient trust, security, and conversion rates.",
+        "url": "https://cebudentalimplants.com/content/sfp-dental-clinic-sonia-fiedalan-pare%C3%B1o",
+        "business_type": "business"
+      },
+      "outreach": {
+        "subject": "Quick thought on the SFP Dental Clinic site",
+        "body": "Hi there,\n\nI was looking into the SFP Dental Clinic site while researching local practices in Cebu, and noticed a few things on the backend that might be worth a quick look.\n\nBecause the site is running on an older version of Drupal, some page content is getting cut off mid-render—which makes it tricky for new patients browsing on their phones and prevents search engines from properly indexing your pages.\n\nWe put together a quick, modern demo showing how a streamlined setup would fix those layout glitches and bring in more local traffic.\n\nWould it be useful if I sent it over?\n\nBest,\nRahul\n\n---\nIf you'd prefer not to hear from me again, just reply 'unsubscribe' and I'll remove you right away.",
+        "provider": "gemini"
+      }
+    },
+    {
+      "input_id": "2837738f-69c2-4091-b5a6-352c7fb587b7",
+      "link": "https://www.google.com/maps/place/Delia+Dental+Clinic/data=!4m7!3m6!1s0x3397c997ecbd31a5:0xe7bc83f196f5049a!8m2!3d14.5805212!4d121.0083345!16s%2Fg%2F11x15_rljm!19sChIJpTG97JfJlzMRmgT1lvGDvOc?authuser=0&hl=en&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+      "title": "Delia Dental Clinic",
+      "category": "Dental clinic",
+      "address": "2091 Pedro Gil St, Santa Ana, Manila, 1009 Metro Manila, Philippines",
+      "open_hours": "{\"Friday\":[\"9 AM–8 PM\"],\"Monday\":[\"9 AM–8 PM\"],\"Saturday\":[\"9 AM–8 PM\"],\"Sunday\":[\"9 AM–8 PM\"],\"Thursday\":[\"9 AM–8 PM\"],\"Tuesday\":[\"9 AM–8 PM\"],\"Wednesday\":[\"9 AM–8 PM\"]}",
+      "popular_times": "{}",
+      "website": "https://deliadentalclinic.com/",
+      "phone": "+63 928 517 1947",
+      "plus_code": "H2J5+68 Manila, Metro Manila, Philippines",
+      "review_count": "440",
+      "review_rating": "4.800000",
+      "reviews_per_rating": "{\"1\":13,\"2\":1,\"3\":2,\"4\":10,\"5\":414}",
+      "latitude": "14.580521",
+      "longitude": "121.008334",
+      "cid": "16698366592025953434",
+      "status": "",
+      "descriptions": "",
+      "reviews_link": "",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeBuLrmlxDq1kIRd-aRUMcEAxpjNdOt-Bq6fTgeiOT8cZvkNnxaw2eAMurbKloqhHAAm2gH2uwjP_KsJ_oP16zFlSocyQWaEkLmX-Rii-rusWIBUQ93S32NR1yDaPV2JQWBMGjnSgMcQkPU=w408-h560-k-no",
+      "timezone": "Asia/Manila",
+      "price_range": "",
+      "data_id": "0x3397c997ecbd31a5:0xe7bc83f196f5049a",
+      "street_view_url": "",
+      "place_id": "ChIJpTG97JfJlzMRmgT1lvGDvOc",
+      "images": "[]",
+      "reservations": "null",
+      "order_online": "null",
+      "menu": "{\"link\":\"\",\"source\":\"\"}",
+      "owner": "{\"id\":\"101898695840313427305\",\"name\":\"Delia Dental Clinic (Owner)\",\"link\":\"https://www.google.com/maps/contrib/101898695840313427305\"}",
+      "complete_address": "{\"borough\":\"Santa Ana\",\"street\":\"2091 Pedro Gil St\",\"city\":\"Manila\",\"postal_code\":\"1009\",\"state\":\"Metro Manila\",\"country\":\"PH\"}",
+      "credit_cards_accepted": "",
+      "about": "null",
+      "user_reviews": "[{\"Name\":\"Quincy Montiza\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjU2uP9E2QZ1TvgRb0FwpjIvejjsJoFF15ysIqrha87H0cnoxYI=s120-c-rp-mo-ba12-br100\",\"Rating\":5,\"Description\":\"I had a great experience at Delia Dental Clinic! From the moment I arrived, the staff were welcoming, accommodating, and professional. Shoutout to Ma’am Esther, Ms. Cath and Sir Sonrey 💛\\n\\nThe clinic is clean, comfortable, and has a pleasant atmosphere, which made me feel at ease throughout my visit.\\n\\nMy hands on dentist, Doc Jo (hello po and Kudos to you) you were very patient and thorough and a bit OC (which is commendable ☺️) explaining the procedure clearly and making sure I was comfortable every step of the way. I really appreciated the care and attention given.\\nOverall, I’m very happy with the service and the quality of care I received. You can really feel that they value their patients and take their work seriously. Highly recommended for anyone looking for a reliable, professional, and caring dental clinic!\",\"Images\":[\"https://lh3.googleusercontent.com/grass-cs/AABkmLcWMId0KlDfWjP8vFiN9wQsyk1P-WxUUHRkZi3k07eIeznasMA3ET_YZRPf7KZmciI3fEkHM28MA_1J5mu2YEibHxqCj1OiP1N_lFu0wlMMZaK3IZfMjSxCXK3phG0K0D3UpIBV_EeD_i80=k-no\",\"https://lh3.googleusercontent.com/grass-cs/AABkmLcpIqqN4zE2JalGrwaAneDQLjCrxaHnxI5NnGIGhJIUDfuS9ySjGRdLZlCxIIlCR5qd1ZlgvTGvjie8GRU0al8cWPPg8oytI-jv2WeQl9gdlsvWRh51QE2BlLT0wesnyhS7AX1NiHSFS48=k-no\",\"https://lh3.googleusercontent.com/grass-cs/AABkmLcI7YLX8ubaJSLMgFnDbUkQMwEWAOLPpNo9QUpWRu0i4upUFBF3yuUzkzpL5pCnQlwpd3299eOSahJOI1LWvHjvKwAsxsxh18i5pIOrIsxujwldmJ0Ia_xQD9dv4RBtYrTxp_SQOLHo_EW7=k-no\",\"https://lh3.googleusercontent.com/grass-cs/AABkmLdUjKgHD2qXPFcZCNZM95UAO9ub7Sfcp6leBhzELxIU1fe2OJvvlUbBPhYHeJWwYOoMj0bh_G7ivLpu5yQLsyV2ME2vTfxnTcEen2tap-wf01yHcDnZuCbcOeG_6b2VIkJeSL_eLXDbToAg=k-no\",\"https://lh3.googleusercontent.com/grass-cs/AABkmLdpENh1AN97xOnXkqAeinuMCyYeHqbnTdv74b2FuOgk7pIu-zFTSwT6HrFxoqMTTTYMM6Kh-fIFaT-jhi4STKIyqRUGbMHbii2dyn47OD0jHMN3mLd7YruuFgkH--063rtAt3fcJfhCCJk=k-no\",\"https://lh3.googleusercontent.com/grass-cs/AABkmLfOTj2NGBSNvs1Ce5-kp7mWTxbpYzgOtXfX-BVf7U9sn_06cQ__31ERlcqSE-jhNiRasA7cKnbaW77zwHFXpI4xkWLG5PJn-AQ593HZctKsWtiyx-qQCMkQ9wSbhM0NcV_S4H1HCoHrI7QO=k-no\",\"https://lh3.googleusercontent.com/grass-cs/AABkmLfxdJx7zxPl0LE4_6zQY1v6gV9JAeG9uDHAnocZNihbcuQ4FivEqlmODTvtph8DEWTnW0hMEC3pcoWfcUdsCI3cGeJiBUeUmFH6lTpKQGGDpnWxldzprXmTVUQC1bXaqLDnsMyOYZnI6R7u=k-no\"],\"When\":\"2 months ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT2pkek4zRXhMVUZqT0doUGJGRm5OQzFFVEZsRFgzYxAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/102905885187708871452/reviews?hl=en-US\",\"posted_at_unix_micros\":1790045686867396,\"updated_at_unix_micros\":1790045686867396,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"I had a great experience at Delia Dental Clinic! From the moment I arrived, the staff were welcoming, accommodating, and professional. Shoutout to Ma’am Esther, Ms. Cath and Sir Sonrey 💛\\n\\nThe clinic is clean, comfortable, and has a pleasant atmosphere, which made me feel at ease throughout my visit.\\n\\nMy hands on dentist, Doc Jo (hello po and Kudos to you) you were very patient and thorough and a bit OC (which is commendable ☺️) explaining the procedure clearly and making sure I was comfortable every step of the way. I really appreciated the care and attention given.\\nOverall, I’m very happy with the service and the quality of care I received. You can really feel that they value their patients and take their work seriously. Highly recommended for anyone looking for a reliable, professional, and caring dental clinic!\",\"text_translated\":\"\",\"published_at\":\"2026-09-22T02:54:46.867396Z\"},{\"Name\":\"Kitchie J Mojas\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a/ACg8ocIc7XLaTxuWwMiq6L-ijiwujVZkd3e1LwbPES4d-43Z5vQRQg=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"I had my upper left wisdom tooth extracted and my destist was Doc. Jennifer Aguilar Mabilis pero painless. Accommodating ang staff and mabait yung doctors. The place is cozy. Affordable din yung dental procedures nila. I recommend this Clinic to those na need ng Dental services.\",\"Images\":[\"https://lh3.googleusercontent.com/grass-cs/AABkmLeMZ2BvvrYCIrWIDDTx-VDaJasFfVcDLavwFSpr3O5E18z2NQnfSw-RXAABzmJXa1FA61I-hqmtFmuGnyzbKCckwKQlS5edZcPluIZYsH-amQujUITcyGBqQmi07GiwKQAPQvhMCAInI6QA=k-no\"],\"When\":\"a month ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT2w4NFZUbGtVak5RWnpVMVR6UnJiRUZKYlc1UmNHYxAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/102902781268486092260/reviews?hl=en-US\",\"posted_at_unix_micros\":1793610711160233,\"updated_at_unix_micros\":1793611161843432,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"I had my upper left wisdom tooth extracted and my destist was Doc. Jennifer Aguilar Mabilis pero painless. Accommodating ang staff and mabait yung doctors. The place is cozy. Affordable din yung dental procedures nila. I recommend this Clinic to those na need ng Dental services.\",\"text_translated\":\"\",\"published_at\":\"2026-11-02T09:11:51.160233Z\"},{\"Name\":\"romeo umerez\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a/ACg8ocIT69ZxUIbvT-ZV338Jmvl0HQSFS3c_Ub0Z5GMiKmLacNnyK7M=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"My first impression with delias dental clinic was.. why I decided to go here which I just saw it on Facebook. But I tried anyway and implanted 4 . Look at my teeth now, sulit na sulit ang ginastos ko although it's not the expensive. I  am glad that I went here. Thank you very much dra. V for the wonderful work you done to me and to the whole staff.\",\"Images\":[\"https://lh3.googleusercontent.com/grass-cs/AABkmLduBCS77_1EZPvHQmZq_FNq_JoEz71aN5BJ6ox3CiCZRBRFiZ4ovatM1GgqDk4Gdj_nqX_Y-qMs2RdrA0K1buHsFm92PA1qOeuiO3st9uzO97iLcnEJsFJmO0emL_BWpQ0AhAL8DSaye0ac=k-no\"],\"When\":\"2 months ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT25ZeU5FNDRjMFpWTmpaTmEyTjZRbkYwUkhSaFFYYxAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/107595816539215043105/reviews?hl=en-US\",\"posted_at_unix_micros\":1790652354612959,\"updated_at_unix_micros\":1790652354612959,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"My first impression with delias dental clinic was.. why I decided to go here which I just saw it on Facebook. But I tried anyway and implanted 4 . Look at my teeth now, sulit na sulit ang ginastos ko although it's not the expensive. I  am glad that I went here. Thank you very much dra. V for the wonderful work you done to me and to the whole staff.\",\"text_translated\":\"\",\"published_at\":\"2026-09-29T03:25:54.612959Z\"},{\"Name\":\"Ma Chan\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjXr6w4xhqHXkGOuCTZFozH1v8fbbQSxyF096YT6rYCfcVVodUU=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"My root canal and wisdom tooth extraction was done smoothly. Dr. Gozum was very careful and professional, he explained all the procedures very well. I didn't have any issues with the process. The root canal has 3 procedures for me, first they will do the root canal to kill the tooth, next it will be prepared for the fitting of zirconia crown and last the crown will be installed. Dr. Hero was also very nice and accomodating he cleaned my tooth first before he installed my crown. Overall i had an amazing experience with Delia dental clinic. Will definitely be back for my other tooth issues. 😊\",\"Images\":null,\"When\":\"4 weeks ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT2pRemVYaG5SbWRWTFVseVQxbHFVMHRqWWpWRWFIYxAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/117887826582556122206/reviews?hl=en-US\",\"posted_at_unix_micros\":1794027317035533,\"updated_at_unix_micros\":1794027317035533,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"My root canal and wisdom tooth extraction was done smoothly. Dr. Gozum was very careful and professional, he explained all the procedures very well. I didn't have any issues with the process. The root canal has 3 procedures for me, first they will do the root canal to kill the tooth, next it will be prepared for the fitting of zirconia crown and last the crown will be installed. Dr. Hero was also very nice and accomodating he cleaned my tooth first before he installed my crown. Overall i had an amazing experience with Delia dental clinic. Will definitely be back for my other tooth issues. 😊\",\"text_translated\":\"\",\"published_at\":\"2026-11-07T04:55:17.035533Z\"},{\"Name\":\"Jiyu\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjV6WyD_I6a4rEraO7XmYLFgSSARwbc9hpIAmeDem3vfUZmI7A17=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"I am extremely satisfied with the care I received from Dr. Heiro. He is thorough, knowledgeable, and very patient. He takes time to explain procedures and options, making sure I felt safe and informed. The treatment was painless and well done. Truly a wonderful dentist!\",\"Images\":[\"https://lh3.googleusercontent.com/grass-cs/AABkmLe6RtLEZlkB_slYACfbOzB7auUQ6ZuIdS8b4DZ1kuexxI-TrG5emcs0nlnyWNUKIuqHUqJMIMKM-qe0zaB5AkPEQLKCH2JCCNwV_sKkztgr0YQb45YhXyDpJDbqjd147WMacBkGGyU000Q=k-no\"],\"When\":\"5 months ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT2pnME1WWXhSMjltV2xOSVJHZEtlRlZFZEZBeGVsRRAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/100052737644505023686/reviews?hl=en-US\",\"posted_at_unix_micros\":1782643399727732,\"updated_at_unix_micros\":1782643399727732,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"I am extremely satisfied with the care I received from Dr. Heiro. He is thorough, knowledgeable, and very patient. He takes time to explain procedures and options, making sure I felt safe and informed. The treatment was painless and well done. Truly a wonderful dentist!\",\"text_translated\":\"\",\"published_at\":\"2026-06-28T10:43:19.727732Z\"}]",
+      "user_reviews_extended": "null",
+      "emails": [],
+      "review_collection": "null",
+      "audit": {},
+      "outreach": {
+        "subject": "",
+        "body": ""
+      }
+    }
+  ],
+  "store_stats": {
+    "new": 2
+  }
+}
