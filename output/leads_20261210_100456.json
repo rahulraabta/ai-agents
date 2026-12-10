@@ -1,0 +1,131 @@
+{
+  "success": true,
+  "query": "dental clinic in Manila",
+  "started": "2026-12-10T10:04:10.352129",
+  "finished": "2026-12-10T10:04:56.929209",
+  "scraped_count": 6,
+  "skipped_known": 0,
+  "enriched_count": 2,
+  "leads": [
+    {
+      "input_id": "bee7a8f2-114c-451b-8bde-908ac4a9076a",
+      "link": "https://www.google.com/maps/place/MaxSmile+Dental+Clinic+-+Manila+Main/data=!4m7!3m6!1s0x3397c9b93a9b5a3b:0x281be1309a897b1f!8m2!3d14.5618091!4d120.9968415!16s%2Fg%2F11nwwpyxfd!19sChIJO1qbOrnJlzMRH3uJmjDhGyg?authuser=0&hl=en&g_ep=EgoyMDI2MTIwNy4wIJJjKgBIAVAD&rclk=1",
+      "title": "MaxSmile Dental Clinic - Manila Main",
+      "category": "Dental clinic",
+      "address": "Dolores Corner, 2670 Dominga Street, Malate, Manila, 1004 Metro Manila, Philippines",
+      "open_hours": "{\"Friday\":[\"10 AM–6 PM\"],\"Monday\":[\"10 AM–6 PM\"],\"Saturday\":[\"10 AM–6 PM\"],\"Sunday\":[\"10 AM–6 PM\"],\"Thursday\":[\"10 AM–5 PM\"],\"Tuesday\":[\"Closed\"],\"Wednesday\":[\"10 AM–6 PM\"]}",
+      "popular_times": "{}",
+      "website": "https://www.facebook.com/JCOrtega.fbpage/",
+      "phone": "+63 956 895 4726",
+      "plus_code": "HX6W+PP Manila, Metro Manila, Philippines",
+      "review_count": "51",
+      "review_rating": "4.500000",
+      "reviews_per_rating": "{\"1\":6,\"2\":0,\"3\":1,\"4\":1,\"5\":43}",
+      "latitude": "14.561809",
+      "longitude": "120.996841",
+      "cid": "2890151184755686175",
+      "status": "",
+      "descriptions": "",
+      "reviews_link": "",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfJjh8g0_ru1maonwDCoCADtDrh9m9dilu9DvTVosKBssy8UhgpvzrvCsaJVog5H-eonc377GVg7u14FoQn_7zRQ6PbXHpAxlg0MC0P5jqyoMZmPQg7YPDTVhSaYQ0zYJUPLzo=w408-h544-k-no",
+      "timezone": "Asia/Manila",
+      "price_range": "",
+      "data_id": "0x3397c9b93a9b5a3b:0x281be1309a897b1f",
+      "street_view_url": "",
+      "place_id": "ChIJO1qbOrnJlzMRH3uJmjDhGyg",
+      "images": "[]",
+      "reservations": "null",
+      "order_online": "null",
+      "menu": "{\"link\":\"\",\"source\":\"\"}",
+      "owner": "{\"id\":\"116955390006534636387\",\"name\":\"MaxSmile Dental Clinic - Manila Main (Owner)\",\"link\":\"https://www.google.com/maps/contrib/116955390006534636387\"}",
+      "complete_address": "{\"borough\":\"Malate\",\"street\":\"Dolores Corner, 2670 Dominga Street\",\"city\":\"Manila\",\"postal_code\":\"1004\",\"state\":\"Metro Manila\",\"country\":\"PH\"}",
+      "credit_cards_accepted": "",
+      "about": "null",
+      "user_reviews": "[{\"Name\":\"Lady Brigette Martin\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjXQ4kirVGVxABGxuZQE2a8u031tgMd0FT8lbkoA7aDNLek2nXI=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"I had such a great experience with MaxSmile! The clinic is clean, organized, and well-maintained, and the entire team is very accommodating, kind, and welcoming. They made me feel comfortable and at ease throughout the whole process.\\n\\nI'm especially happy and grateful with how my zirconia crown turned out. The result exceeded my expectations, and I truly appreciate the dentist's excellent work and gentle hands throughout the procedure. Everything was handled with care and professionalism.\\n\\nWhat I love most is how my new smile has boosted my confidence. I can now smile more freely without feeling self-conscious, and that means so much to me!\\n\\nThank you, MaxSmile, for the wonderful experience and for giving me a smile I can confidently show off. Excellent service, quality work, and genuinely caring staff. Highly recommended! 😊❤️\",\"Images\":[\"https://lh3.googleusercontent.com/grass-cs/AABkmLdQtaFf9_ShVhHFCzSFRaLM_EnDYkYS2JrEwm0sqDDTtI_5AdCSldnROTYt7dt1rjNDCUVHLv5GAjew_wiAUD8qtNGhD7m9Ju23SmuESTKtE96wQKN2ndgr640FOfhzTKEZNG4yHCOdkktQ=k-no\"],\"When\":\"Edited 3 weeks ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT2kxdmNVOUpjV2hNVUU4M1NrMUNRMjVEZFVOU09VRRAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/110661762712666544484/reviews?hl=en-US\",\"posted_at_unix_micros\":1794630627469984,\"updated_at_unix_micros\":1794806004787803,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"I had such a great experience with MaxSmile! The clinic is clean, organized, and well-maintained, and the entire team is very accommodating, kind, and welcoming. They made me feel comfortable and at ease throughout the whole process.\\n\\nI'm especially happy and grateful with how my zirconia crown turned out. The result exceeded my expectations, and I truly appreciate the dentist's excellent work and gentle hands throughout the procedure. Everything was handled with care and professionalism.\\n\\nWhat I love most is how my new smile has boosted my confidence. I can now smile more freely without feeling self-conscious, and that means so much to me!\\n\\nThank you, MaxSmile, for the wonderful experience and for giving me a smile I can confidently show off. Excellent service, quality work, and genuinely caring staff. Highly recommended! 😊❤️\",\"text_translated\":\"\",\"published_at\":\"2026-11-14T04:30:27.469984Z\"},{\"Name\":\"Fiona Nicdao\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a/ACg8ocLXQEvQiEym6gFf4pV6vfoHGoBFRPd52Xtbkq4A3StdOeC_smg=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"I usually get super anxious about going to the dentist, but Max Smile changed that completely. The staff is so reassuring, and Dentist has a incredibly gentle touch. They took the time to answer all my questions and made sure I was completely comfortable throughout the whole appointment. Excellent service!\",\"Images\":null,\"When\":\"4 months ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT2tneFVtNUtSREJsWjBKbWVFMUxiV3BEY0dWTE9XYxAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/117883263718425358559/reviews?hl=en-US\",\"posted_at_unix_micros\":1785713785400672,\"updated_at_unix_micros\":1785713785400672,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"I usually get super anxious about going to the dentist, but Max Smile changed that completely. The staff is so reassuring, and Dentist has a incredibly gentle touch. They took the time to answer all my questions and made sure I was completely comfortable throughout the whole appointment. Excellent service!\",\"text_translated\":\"\",\"published_at\":\"2026-08-02T23:36:25.400672Z\"},{\"Name\":\"Dennie John Beso\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjVSk7_V0zyCbG3SovGHKFQOE110QNMZcORoQo21sbefXFOzX_8=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"I had an excellent experience at this dental clinic. The staff were welcoming and professional from the moment I walked in. The dentist was very gentle, explained everything clearly, and made sure I was comfortable throughout the procedure. The clinic is clean, modern, and well-organized. I highly recommend this place to anyone looking for quality dental care!\",\"Images\":[\"https://lh3.googleusercontent.com/grass-cs/AABkmLfQd58pSQ8o5VTzuawTY_6Ep4YewHAC4Z3_m1yMgwO-MarySSyo8iepqtePYYv0h3Yz6IM2rkyfO-T-8lqwDah47313a3elDA-898YVMqHuFmct802ntYERaSoU5RBhPaNGbcKNg7-C2f9u=k-no\"],\"When\":\"9 months ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT21waVYzRnNaSGhDTFZaWVYyRlNkbTQxTVhKTVZYYxAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/117851640122354664337/reviews?hl=en-US\",\"posted_at_unix_micros\":1772245889556398,\"updated_at_unix_micros\":1772245889556398,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"I had an excellent experience at this dental clinic. The staff were welcoming and professional from the moment I walked in. The dentist was very gentle, explained everything clearly, and made sure I was comfortable throughout the procedure. The clinic is clean, modern, and well-organized. I highly recommend this place to anyone looking for quality dental care!\",\"text_translated\":\"\",\"published_at\":\"2026-02-28T02:31:29.556398Z\"},{\"Name\":\"Jean Rose Diego\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a/ACg8ocKEXE2DhmBE_zx8m3bVfdVIZYXL1Xp8wklL88mDbrdvrWCUJc8f=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"This dental clinic was recommended with my co-worker. The root canal procedure was done and good for now, cause I have follow check up soon. Doc was so helpful and knowledgeable with my concerns.\",\"Images\":[\"https://lh3.googleusercontent.com/grass-cs/AABkmLfNWSf0VeHuUDNUgrjEsM8zXoFkcmO3WEPLkzBaYLStfvmicwo5WZHXKmmBoUw_yqv1odeKp2Oxsg_HWglMCR4fwwFPm9l7Ix3qe3HpyUZMjuSZ8NySag9NP-FGNIg6jhLXtHbg3k16PRBC=k-no\"],\"When\":\"11 months ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT205QmVDMW9lbHBPTkc5RWVFMXFkVTk1VFRsMlptYxAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/102699305476152763321/reviews?hl=en-US\",\"posted_at_unix_micros\":1766153550119121,\"updated_at_unix_micros\":1766153550119121,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"This dental clinic was recommended with my co-worker. The root canal procedure was done and good for now, cause I have follow check up soon. Doc was so helpful and knowledgeable with my concerns.\",\"text_translated\":\"\",\"published_at\":\"2025-12-19T14:12:30.119121Z\"},{\"Name\":\"Jessa Alvarez\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjUOapjs9vgjVV37c6x4jxCg-QJe4t7SDs7iaUNqEYcbzIM63Sk=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"MaxSmile Dental Clinic is clean and ensures proper sanitation before accepting clients. The space is a bit small and can only accommodate a few patients at a time, but the quality of service more than makes up for it. The receptionist is also very friendly and easy to talk to.\\n\\nAs for the service, I had an excellent experience. I underwent an RCT and had veneers done, and I can now smile with confidence without hiding it. Special thanks to Dr. Janelle for her skillful and careful work, everything was done neatly and professionally.\\n\\nHighly recommended!\",\"Images\":null,\"When\":\"8 months ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT2toTWVqWnZaRWxJY2psUExXeGFWVEF5YW5KbFlVRRAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/112461957861177811958/reviews?hl=en-US\",\"posted_at_unix_micros\":1775691105394128,\"updated_at_unix_micros\":1775691105394128,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"MaxSmile Dental Clinic is clean and ensures proper sanitation before accepting clients. The space is a bit small and can only accommodate a few patients at a time, but the quality of service more than makes up for it. The receptionist is also very friendly and easy to talk to.\\n\\nAs for the service, I had an excellent experience. I underwent an RCT and had veneers done, and I can now smile with confidence without hiding it. Special thanks to Dr. Janelle for her skillful and careful work, everything was done neatly and professionally.\\n\\nHighly recommended!\",\"text_translated\":\"\",\"published_at\":\"2026-04-08T23:31:45.394128Z\"}]",
+      "user_reviews_extended": "null",
+      "emails": [],
+      "review_collection": "null",
+      "audit": {
+        "problems": [
+          {
+            "issue": "Relying solely on a social media profile (Facebook) as a primary web presence rather than an independent business website.",
+            "impact": "Limits brand credibility, custom functionality, and control over user experience and data.",
+            "severity": "high"
+          },
+          {
+            "issue": "Forcing users to log into Facebook to view the page content due to platform login walls.",
+            "impact": "Creates massive friction for potential customers, resulting in high bounce rates and lost leads.",
+            "severity": "high"
+          },
+          {
+            "issue": "Lack of search engine optimization (SEO) control and structured business data on a walled-garden social platform.",
+            "impact": "Reduces organic discoverability on Google and other search engines, missing valuable local or niche search traffic.",
+            "severity": "medium"
+          }
+        ],
+        "opportunities": [
+          "Develop a dedicated, mobile-responsive business website to serve as the central hub for products, services, and conversions.",
+          "Integrate clear calls-to-action (CTAs) and lead generation forms directly on an owned domain to capture customer inquiries effectively.",
+          "Utilize social media channels like Facebook properly as traffic drivers back to the main business website rather than hosting the sole web presence there."
+        ],
+        "summary": "The business is currently depending entirely on a Facebook page, which creates significant visitor friction through login walls and lacks the professionalism, SEO benefits, and conversion optimization of a dedicated website.",
+        "url": "https://www.facebook.com/JCOrtega.fbpage/",
+        "business_type": "business"
+      },
+      "outreach": {
+        "subject": "Quick thought on MaxSmile Dental Clinic's Facebook page",
+        "body": "Hi there,\n\nI was looking up MaxSmile Dental Clinic's Manila Main location and noticed you're currently relying entirely on a Facebook page as your main web presence.\n\nWhile social media is great, the recent login walls mean potential patients often hit a roadblock just trying to view your practice info or hours. It also makes it tough for locals to find you naturally via Google.\n\nWe put together a quick, clean draft of what a dedicated site could look like for you.\n\nWould it be useful if I sent it over?\n\nBest,\nRahul\n\n---\nIf you'd prefer not to hear from me again, just reply 'unsubscribe' and I'll remove you right away.",
+        "provider": "gemini"
+      }
+    },
+    {
+      "input_id": "bee7a8f2-114c-451b-8bde-908ac4a9076a",
+      "link": "https://www.google.com/maps/place/Uy+Dental+Clinic+group+%28UDC%29+-+SM+Manila/data=!4m7!3m6!1s0x3397cbaf36e23939:0x9e6710d7698b3f23!8m2!3d14.5899579!4d120.9825727!16s%2Fg%2F11vbh_4ydm!19sChIJOTniNq_LlzMRIz-LadcQZ54?authuser=0&hl=en&g_ep=EgoyMDI2MTIwNy4wIJJjKgBIAVAD&rclk=1",
+      "title": "Uy Dental Clinic group (UDC) - SM Manila",
+      "category": "Dental clinic",
+      "address": "5th Floor, Uy Dental Clinic group (UDC) - SM Manila, SM City Manila, Natividad Lopez St, Ermita, Manila, 1000 Metro Manila, Philippines",
+      "open_hours": "{\"Friday\":[\"10 AM–8 PM\"],\"Monday\":[\"10 AM–8 PM\"],\"Saturday\":[\"10 AM–8 PM\"],\"Sunday\":[\"10 AM–8 PM\"],\"Thursday\":[\"10 AM–8 PM\"],\"Tuesday\":[\"10 AM–8 PM\"],\"Wednesday\":[\"10 AM–8 PM\"]}",
+      "popular_times": "{}",
+      "website": "http://www.uydental.com/",
+      "phone": "+63 917 146 8530",
+      "plus_code": "HXQM+X2 Manila, Metro Manila, Philippines",
+      "review_count": "38",
+      "review_rating": "4.900000",
+      "reviews_per_rating": "{\"1\":0,\"2\":0,\"3\":2,\"4\":1,\"5\":35}",
+      "latitude": "14.589958",
+      "longitude": "120.982573",
+      "cid": "11414110297968557859",
+      "status": "",
+      "descriptions": "",
+      "reviews_link": "",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcDFdP0ZwDJlNWKt6bD9qS8xaKCI7CYYrXEahg8PtQf9VZQObXcmSJ5c3FjRe17NZfFa0PTCUb2vse1P0OYnPgj1Ls2YE0Eds28sE72Xnqa2cP9TkCrfRVnEBK6q1ERxMHKMAI-=w408-h544-k-no",
+      "timezone": "Asia/Manila",
+      "price_range": "",
+      "data_id": "0x3397cbaf36e23939:0x9e6710d7698b3f23",
+      "street_view_url": "",
+      "place_id": "ChIJOTniNq_LlzMRIz-LadcQZ54",
+      "images": "[]",
+      "reservations": "null",
+      "order_online": "null",
+      "menu": "{\"link\":\"\",\"source\":\"\"}",
+      "owner": "{\"id\":\"106523422157639832012\",\"name\":\"Uy Dental Clinic group (UDC) - SM Manila (Owner)\",\"link\":\"https://www.google.com/maps/contrib/106523422157639832012\"}",
+      "complete_address": "{\"borough\":\"Ermita\",\"street\":\"5th Floor, SM City Manila, Natividad Lopez St\",\"city\":\"Manila\",\"postal_code\":\"1000\",\"state\":\"Metro Manila\",\"country\":\"PH\"}",
+      "credit_cards_accepted": "",
+      "about": "null",
+      "user_reviews": "[{\"Name\":\"Kelly\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjW406yIVXvcYWzG0II0f3W3SiTnzakKWcUdjBNqpVgXmS9ughI=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"After a horrible experience at another dental clinic, I came here and had an amazing experience. Very knowledgeable dentist who runs an honest practice. Will be coming back for sure!\",\"Images\":null,\"When\":\"a month ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT2tWWVVGTm9NVGR0WTAxdWNIVm5PRGhyZUdGRmVuYxAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/112952813772997919650/reviews?hl=en-US\",\"posted_at_unix_micros\":1792068037686747,\"updated_at_unix_micros\":1792068037686747,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"After a horrible experience at another dental clinic, I came here and had an amazing experience. Very knowledgeable dentist who runs an honest practice. Will be coming back for sure!\",\"text_translated\":\"\",\"published_at\":\"2026-10-15T12:40:37.686747Z\"},{\"Name\":\"Tiffany\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjWkp3RHYVLn9Bhuk1OKVxMZhna4hthft_nE7lQq__Ct5kUWczbK=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"This one of the clinic na magiging comfortable ka! The team is super hands-on and genuinely caring, not just doing their job, but really making sure you feel okay the whole time. They are very loght and good vibes lang. Feels like you’re in good hands. Highly recommend!\",\"Images\":null,\"When\":\"8 months ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT2xoc2NVOUxUVVV5WW5CbVpUTkliRmhhZUVadllVRRAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/102856303313726894798/reviews?hl=en-US\",\"posted_at_unix_micros\":1774419017412721,\"updated_at_unix_micros\":1774419143076115,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"This one of the clinic na magiging comfortable ka! The team is super hands-on and genuinely caring, not just doing their job, but really making sure you feel okay the whole time. They are very loght and good vibes lang. Feels like you’re in good hands. Highly recommend!\",\"text_translated\":\"\",\"reply_text_original\":\"Thank you so much for taking the time to leave us a review! We're thrilled to hear that you had a great experience at Uy Dental Clinic! Our team works hard to provide the best care possible, and it means a lot to us that you appreciated our efforts. Thank you again, and we hope to\\nsee you soon!\",\"reply_language\":\"en\",\"reply_posted_at_unix_micros\":1774855377000000,\"reply_updated_at_unix_micros\":1774855377000000,\"published_at\":\"2026-03-25T06:10:17.412721Z\"},{\"Name\":\"rodalyn delabajan\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjUIgxhw3DAYrDP6ICHWUhqn_ggcRp35SDHmw31yCswlxZgYXs65=s120-c-rp-mo-br100\",\"Rating\":4,\"Description\":\"So far excellent especially to doc hope super bait and accomodating ❤️\",\"Images\":null,\"When\":\"Edited 2 months ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT21GaVJERkJSMmhVWVUweFF6WklOVUZHV21wYVEzYxAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":4,\"author_url\":\"https://www.google.com/maps/contrib/107505884762880752499/reviews?hl=en-US\",\"posted_at_unix_micros\":1768207952911105,\"updated_at_unix_micros\":1789971555241319,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"So far excellent especially to doc hope super bait and accomodating ❤️\",\"text_translated\":\"\",\"published_at\":\"2026-01-12T08:52:32.911105Z\"},{\"Name\":\"Jessica Llagas\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjUpuOwPdlq-QPkUo8E3LoYI_xYhYrPDQ44sd1W41MaaBU8bm2Q=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"The services are good. And also the staffs are very accomodating\",\"Images\":null,\"When\":\"Edited a month ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT2xOaVVEZHRSVWxxWjNKMVVuVktVbE5tYlhsM0xYYxAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/115191167370505172981/reviews?hl=en-US\",\"posted_at_unix_micros\":1774417144903661,\"updated_at_unix_micros\":1793330253172245,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"The services are good. And also the staffs are very accomodating\",\"text_translated\":\"\",\"reply_text_original\":\"Thank you so much for taking the time to leave us a review! We're thrilled to hear that you had a great experience at Uy Dental Clinic! Our team works hard to provide the best care possible, and it means a lot to us that you appreciated our efforts. Thank you again, and we hope to\\nsee you soon!\",\"reply_language\":\"en\",\"reply_posted_at_unix_micros\":1774855382000000,\"reply_updated_at_unix_micros\":1774855382000000,\"published_at\":\"2026-03-25T05:39:04.903661Z\"},{\"Name\":\"Miriam Barotil\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a/ACg8ocIPiDNqQgPOrrVYA2zGwh89CjTdWE8jikoPvnrr_A5vnUQb3Q=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"Very accommodating and all the staff here is so kind.\",\"Images\":null,\"When\":\"2 years ago\",\"review_id\":\"ChZDSUhNMG9nS0VJQ0FnSUQzM0pMaFZnEAE\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/111878160641021554159/reviews?hl=en-US\",\"posted_at_unix_micros\":1731473456560497,\"updated_at_unix_micros\":1731473456560497,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"Very accommodating and all the staff here is so kind.\",\"text_translated\":\"\",\"published_at\":\"2024-11-13T04:50:56.560497Z\"}]",
+      "user_reviews_extended": "null",
+      "emails": [
+        "office@yourwebsite.com"
+      ],
+      "review_collection": "null",
+      "audit": {},
+      "outreach": {
+        "subject": "",
+        "body": ""
+      }
+    }
+  ],
+  "store_stats": {
+    "new": 2
+  }
+}
