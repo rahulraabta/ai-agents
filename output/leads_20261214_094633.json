@@ -1,0 +1,167 @@
+{
+  "success": true,
+  "query": "dental clinic in Manila",
+  "started": "2026-12-14T09:45:25.776142",
+  "finished": "2026-12-14T09:46:33.670938",
+  "scraped_count": 6,
+  "skipped_known": 0,
+  "enriched_count": 2,
+  "leads": [
+    {
+      "input_id": "065b3950-a672-4f45-bc82-744d8eedcb6c",
+      "link": "https://www.google.com/maps/place/Premium+Smile+Dental+Clinic/data=!4m7!3m6!1s0x3397cb00691e7c8d:0x136a265ef8df873a!8m2!3d14.6006104!4d120.9852816!16s%2Fg%2F11yc5606qn!19sChIJjXweaQDLlzMROoff-F4mahM?authuser=0&hl=en&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "title": "Premium Smile Dental Clinic",
+      "category": "Dental clinic",
+      "address": "826 Gonzalo Puyat St, Quiapo, Manila, 1001 Metro Manila, Philippines",
+      "open_hours": "{\"Friday\":[\"9 AM–5 PM\"],\"Monday\":[\"9 AM–5 PM\"],\"Saturday\":[\"9 AM–5 PM\"],\"Sunday\":[\"9 AM–5 PM\"],\"Thursday\":[\"9 AM–5 PM\"],\"Tuesday\":[\"9 AM–5 PM\"],\"Wednesday\":[\"9 AM–5 PM\"]}",
+      "popular_times": "{}",
+      "website": "https://www.facebook.com/share/1BAXv8qV47/?mibextid=wwXIfr",
+      "phone": "+63 993 813 8523",
+      "plus_code": "JX2P+64 Manila, Metro Manila, Philippines",
+      "review_count": "54",
+      "review_rating": "4.600000",
+      "reviews_per_rating": "{\"1\":3,\"2\":0,\"3\":3,\"4\":3,\"5\":45}",
+      "latitude": "14.600610",
+      "longitude": "120.985282",
+      "cid": "1398972823596140346",
+      "status": "",
+      "descriptions": "",
+      "reviews_link": "",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcbMeg1XdRp905PW8BZsx6HZsBC1W4OCGY4oxgqEIrKwl940RmOVnYJyxKdBRh0XKHcdIcDnfEijNiPKsxiT5TyIpq0OKmiVDC4WwOYzvIzBGTqbKfnmqGes0gyC1VuYrRrcbOa=w408-h725-k-no",
+      "timezone": "Asia/Manila",
+      "price_range": "",
+      "data_id": "0x3397cb00691e7c8d:0x136a265ef8df873a",
+      "street_view_url": "",
+      "place_id": "ChIJjXweaQDLlzMROoff-F4mahM",
+      "images": "[]",
+      "reservations": "null",
+      "order_online": "null",
+      "menu": "{\"link\":\"\",\"source\":\"\"}",
+      "owner": "{\"id\":\"107502933753192052834\",\"name\":\"Premium Smile Dental Clinic (Owner)\",\"link\":\"https://www.google.com/maps/contrib/107502933753192052834\"}",
+      "complete_address": "{\"borough\":\"Quiapo\",\"street\":\"826 Gonzalo Puyat St\",\"city\":\"Manila\",\"postal_code\":\"\",\"state\":\"Metro Manila\",\"country\":\"PH\"}",
+      "credit_cards_accepted": "",
+      "about": "null",
+      "user_reviews": "[{\"Name\":\"Mark Lapada\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a/ACg8ocL9fIqRDLqP1T3sZIK6x-bN7VSxXUXOQTdr5jlL5GJ0eo5YMXSx=s120-c-rp-mo-br100\",\"Rating\":1,\"Description\":\"I would strongly discourage anyone considering this clinic.\\n\\nMy girlfriend recently underwent her first root canal procedure at this clinic, and unfortunately, the experience was extremely disappointing.\\n\\nFrom the beginning, the dentist's attitude came across as unwelcoming. Even while explaining the procedure, her tone made my girlfriend feel as though she was inconveniencing her or that she wasn't particularly interested in treating her. What made matters worse was how she responded when my girlfriend experienced pain during the procedure. Instead of reassuring her, the dentist appeared irritated and remarked, \\\"Ma'am, tatagal tayo dito.\\\" This is someone's first root canal experience. A little patience and reassurance should be the bare minimum, not something a patient has to ask for.\\n\\nMy girlfriend also got the impression that she was being judged based on her appearance and perceived financial capability. Whether intentional or not, the way she was treated made her feel as though the dentist assumed she couldn't afford their services. A patient's appearance or financial background should never determine the level of respect and professionalism they receive.\\n\\nWhat disappointed us further was the complete lack of proper aftercare instructions. My girlfriend was left confused about what she should and shouldn't do after the procedure. When everything was finished, the dentist simply said, \\\"Tapos na po, ma'am.\\\" No meaningful explanation of what to expect during recovery, no proper aftercare reminders, and no clear guidance on the next steps. It felt as though the dentist's responsibility ended the moment the procedure was completed.\\n\\nWe understand that dental procedures can be challenging and that dentists have demanding schedules. However, that does not excuse making patients feel like a burden for experiencing pain or asking questions. Patients deserve compassion, clear communication, and basic courtesy, especially when undergoing an unfamiliar and potentially intimidating procedure.\\n\\nA dental clinic should provide more than just the technical completion of a procedure. It should also provide an environment where patients feel safe, respected, and properly informed. Unfortunately, my girlfriend left this clinic feeling confused, uncomfortable, and disappointed rather than reassured.\",\"Images\":null,\"When\":\"2 weeks ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT25Fek4xUXhaREJMU2pKdGJVWnhhelpQYkhSWFkyYxAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":1,\"author_url\":\"https://www.google.com/maps/contrib/117431596686021821329/reviews?hl=en-US\",\"posted_at_unix_micros\":1795933529860716,\"updated_at_unix_micros\":1795933529860716,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"I would strongly discourage anyone considering this clinic.\\n\\nMy girlfriend recently underwent her first root canal procedure at this clinic, and unfortunately, the experience was extremely disappointing.\\n\\nFrom the beginning, the dentist's attitude came across as unwelcoming. Even while explaining the procedure, her tone made my girlfriend feel as though she was inconveniencing her or that she wasn't particularly interested in treating her. What made matters worse was how she responded when my girlfriend experienced pain during the procedure. Instead of reassuring her, the dentist appeared irritated and remarked, \\\"Ma'am, tatagal tayo dito.\\\" This is someone's first root canal experience. A little patience and reassurance should be the bare minimum, not something a patient has to ask for.\\n\\nMy girlfriend also got the impression that she was being judged based on her appearance and perceived financial capability. Whether intentional or not, the way she was treated made her feel as though the dentist assumed she couldn't afford their services. A patient's appearance or financial background should never determine the level of respect and professionalism they receive.\\n\\nWhat disappointed us further was the complete lack of proper aftercare instructions. My girlfriend was left confused about what she should and shouldn't do after the procedure. When everything was finished, the dentist simply said, \\\"Tapos na po, ma'am.\\\" No meaningful explanation of what to expect during recovery, no proper aftercare reminders, and no clear guidance on the next steps. It felt as though the dentist's responsibility ended the moment the procedure was completed.\\n\\nWe understand that dental procedures can be challenging and that dentists have demanding schedules. However, that does not excuse making patients feel like a burden for experiencing pain or asking questions. Patients deserve compassion, clear communication, and basic courtesy, especially when undergoing an unfamiliar and potentially intimidating procedure.\\n\\nA dental clinic should provide more than just the technical completion of a procedure. It should also provide an environment where patients feel safe, respected, and properly informed. Unfortunately, my girlfriend left this clinic feeling confused, uncomfortable, and disappointed rather than reassured.\",\"text_translated\":\"\",\"reply_text_original\":\"Thank you for bringing this to our attention. We’re concerned to hear that your girlfriend felt judged and unsupported when she was in pain, and that she left unsure about her aftercare. Every patient deserves to be treated with respect, have their pain taken seriously, and receive clear guidance before they leave.\\n\\nWe’d like to review what happened and follow up with her directly. Could you ask her to send us a private message through our clinic page so we can look into her concerns and help with any aftercare questions?\",\"reply_language\":\"en\",\"reply_posted_at_unix_micros\":1796065693000000,\"reply_updated_at_unix_micros\":1796065693000000,\"published_at\":\"2026-11-29T06:25:29.860716Z\"},{\"Name\":\"Ortega, Carl Lester D.\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjXUKxVCyKHIm5YDe6foQV1FBZziU1PezULQWwVOpfsIJxR3_LM=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"All of the staff is very comfortable and easy to talk with all of the concerns and questions that I’ve been asked.\\n\\nI’ve been experiencing insecurities for the past years of my life, and I must say that premium smile helped me accomplish this achievement.\\n\\nEsp Doc Terrence is very accommodating and professional, friendly, and bubbly.\\n\\nI highly recommended this dental clinic.\",\"Images\":null,\"When\":\"8 months ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT2xFeFRuVXhRbXMxU3pST2EwMWFWVVZIV2tORlNtYxAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/112030367609259143337/reviews?hl=en-US\",\"posted_at_unix_micros\":1774856593123795,\"updated_at_unix_micros\":1774856593123795,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"All of the staff is very comfortable and easy to talk with all of the concerns and questions that I’ve been asked.\\n\\nI’ve been experiencing insecurities for the past years of my life, and I must say that premium smile helped me accomplish this achievement.\\n\\nEsp Doc Terrence is very accommodating and professional, friendly, and bubbly.\\n\\nI highly recommended this dental clinic.\",\"text_translated\":\"\",\"published_at\":\"2026-03-30T07:43:13.123795Z\"},{\"Name\":\"Xy Alejandro\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a/ACg8ocJwFWPwVr53-YZsb9fxCiUhfq5KJi1dx2rt-FZ63kInfjgGAN0=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"I’m very satisfied with my teeth and the overall service. At nung naiask konsila na need ko only till 30th due to my flight at nasunod naman and all the staff and si doc ay very approachable and they give us good service. 😁\",\"Images\":null,\"When\":\"8 months ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT2xOeFduUXdkRXRPU1dSVVYyOU5jbm8zYWtsVWVXYxAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/106941213642898426539/reviews?hl=en-US\",\"posted_at_unix_micros\":1774693186484129,\"updated_at_unix_micros\":1774693186484129,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"I’m very satisfied with my teeth and the overall service. At nung naiask konsila na need ko only till 30th due to my flight at nasunod naman and all the staff and si doc ay very approachable and they give us good service. 😁\",\"text_translated\":\"\",\"published_at\":\"2026-03-28T10:19:46.484129Z\"},{\"Name\":\"Fudalan, Mike Vincent R.\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjXzvxQkOJxJOkRBKuI_wbbhp9hOlEoC10qg-jxPaFoKT5Oi2QzF=s120-c-rp-mo-br100\",\"Rating\":3,\"Description\":\"Is it normal to be charged 2k for 1 tooth removal? I was confused after the check up the doctor didn't discuss price or anything i felt like i was left in the dark on purpose. Other than that the procedure was ok.\",\"Images\":null,\"When\":\"6 months ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT2pkVllXeHROM1JDTVZKME1tSm1OWEZwVG5FMlRsRRAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":3,\"author_url\":\"https://www.google.com/maps/contrib/107874111884097430287/reviews?hl=en-US\",\"posted_at_unix_micros\":1781271968200521,\"updated_at_unix_micros\":1781271968200521,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"Is it normal to be charged 2k for 1 tooth removal? I was confused after the check up the doctor didn't discuss price or anything i felt like i was left in the dark on purpose. Other than that the procedure was ok.\",\"text_translated\":\"\",\"published_at\":\"2026-06-12T13:46:08.200521Z\"},{\"Name\":\"Azenith Molas\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjWt-9e2RdUHyJgHrxgi4tUN7LjwocgZ9iLBD2RDboZVbh_bTFWR=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"Doc wilson is very great! Wish i could return for the next zirconia crown plan. Bery satisfied. Thanks 😊\",\"Images\":null,\"When\":\"6 months ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT2sxSmRFRnJkVWhtVHpVNWFIVjFNV1kwYlVGcGFtYxAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/116429769899144414323/reviews?hl=en-US\",\"posted_at_unix_micros\":1780394180760475,\"updated_at_unix_micros\":1780394180760475,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"Doc wilson is very great! Wish i could return for the next zirconia crown plan. Bery satisfied. Thanks 😊\",\"text_translated\":\"\",\"published_at\":\"2026-06-02T09:56:20.760475Z\"}]",
+      "user_reviews_extended": "null",
+      "emails": [],
+      "review_collection": "null",
+      "audit": {
+        "problems": [
+          {
+            "issue": "Relying solely on a social media page (Facebook) instead of a dedicated, standalone business website.",
+            "impact": "Limits brand credibility, professional perception, and advanced local SEO capabilities compared to competitors with official websites.",
+            "severity": "high"
+          },
+          {
+            "issue": "Contact details and address are buried inside the social media meta description rather than structured via local business schema markup.",
+            "impact": "Reduces visibility in local search engine results pages (SERPs) and map packs for potential patients searching for dental services in Manila.",
+            "severity": "medium"
+          },
+          {
+            "issue": "Absence of direct online booking integration or dedicated appointment scheduling tools within the accessible metadata.",
+            "impact": "Creates friction for prospective patients trying to schedule visits, potentially leading to lost appointments.",
+            "severity": "medium"
+          }
+        ],
+        "opportunities": [
+          "Launch a dedicated, mobile-responsive website featuring clear service lists, pricing transparency, and an integrated appointment booking system.",
+          "Implement Local Business (Dentist) Schema Markup to dramatically improve local search visibility and map rankings in Manila.",
+          "Embed patient testimonials and before-and-after case galleries on a branded domain to build stronger trust and conversion rates."
+        ],
+        "summary": "While Premium Smile Dental Clinic maintains an active social media presence on Facebook with local engagement, relying exclusively on a social platform restricts their search engine reach, professional branding, and patient conversion efficiency. Transitioning to a dedicated business website with local SEO optimization will capture higher-intent search traffic in Manila.",
+        "url": "https://www.facebook.com/share/1BAXv8qV47/?mibextid=wwXIfr",
+        "business_type": "business"
+      },
+      "outreach": {
+        "subject": "Quick thought on Premium Smile Dental Clinic's online setup",
+        "body": "Hi there,\n\nI was looking at your Facebook page for Premium Smile Dental Clinic and noticed you've built a really active community there. \n\nHowever, because everything lives on social media right now, local patients searching in Manila might miss you since you don't have a standalone site, and scheduling visits currently takes a bit of extra back-and-forth messaging.\n\nWe put together a quick, live demo of what a dedicated site with direct booking could look like for you. Would it be useful if I sent it over?\n\nBest,\nRahul\n\n---\nIf you'd prefer not to hear from me again, just reply 'unsubscribe' and I'll remove you right away.",
+        "provider": "gemini"
+      }
+    },
+    {
+      "input_id": "065b3950-a672-4f45-bc82-744d8eedcb6c",
+      "link": "https://www.google.com/maps/place/Novodental+Robinsons+Manila+%7C+Affordable+Premium+Dental+Clinic+in+the+Philippines/data=!4m7!3m6!1s0x3397cbb2537643e7:0x7dce9d275a611ad1!8m2!3d14.5749909!4d120.9840414!16s%2Fg%2F11gm9gqqy9!19sChIJ50N2U7LLlzMR0RphWiedzn0?authuser=0&hl=en&g_ep=EgoyMDI2MTIwOS4wIJJjKgBIAVAD&rclk=1",
+      "title": "Novodental Robinsons Manila | Affordable Premium Dental Clinic in the Philippines",
+      "category": "Dental clinic",
+      "address": "Philippines, Metro Manila, Manila, Ermita, Level 4, Midtown Wing, Robinsons Place Manila, Pedro Gil Novodental Robinsons Manila | Affordable Premium Dental Clinic in the Philippines",
+      "open_hours": "{\"Friday\":[\"10 AM–8 PM\"],\"Monday\":[\"10 AM–7 PM\"],\"Saturday\":[\"10 AM–8 PM\"],\"Sunday\":[\"10 AM–7 PM\"],\"Thursday\":[\"10 AM–7 PM\"],\"Tuesday\":[\"10 AM–7 PM\"],\"Wednesday\":[\"10 AM–7 PM\"]}",
+      "popular_times": "{}",
+      "website": "https://novodental.com.ph/",
+      "phone": "+63 917 158 6686",
+      "plus_code": "HXFM+XJ Manila, Metro Manila, Philippines",
+      "review_count": "77",
+      "review_rating": "4.000000",
+      "reviews_per_rating": "{\"1\":16,\"2\":2,\"3\":1,\"4\":2,\"5\":56}",
+      "latitude": "14.574991",
+      "longitude": "120.984041",
+      "cid": "9065355892288985809",
+      "status": "",
+      "descriptions": "",
+      "reviews_link": "",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLd1_2EJA7OgL58hPm7wWdkJK58pevR0mfqd8SlT3qGJ4ic7jk5IQKduqpwtN1A6N3lhhweHkbwwbv84z3ZmOoq1PbESgQzPzlSrdi8ZOHwAD4P4M8ougjOOWgomF_sN9MCUBJcT=w630-h240-k-no",
+      "timezone": "Asia/Manila",
+      "price_range": "",
+      "data_id": "0x3397cbb2537643e7:0x7dce9d275a611ad1",
+      "street_view_url": "",
+      "place_id": "ChIJ50N2U7LLlzMR0RphWiedzn0",
+      "images": "[]",
+      "reservations": "null",
+      "order_online": "null",
+      "menu": "{\"link\":\"\",\"source\":\"\"}",
+      "owner": "{\"id\":\"105958834508383338485\",\"name\":\"Novodental Robinsons Manila | Affordable Premium Dental Clinic in the Philippines (Owner)\",\"link\":\"https://www.google.com/maps/contrib/105958834508383338485\"}",
+      "complete_address": "{\"borough\":\"Ermita\",\"street\":\"Level 4, Midtown Wing, Robinsons Place Manila, Pedro Gil\",\"city\":\"Manila\",\"postal_code\":\"\",\"state\":\"Metro Manila\",\"country\":\"PH\"}",
+      "credit_cards_accepted": "",
+      "about": "[{\"id\":\"accessibility\",\"name\":\"Accessibility\",\"options\":[{\"name\":\"Wheelchair accessible entrance\",\"enabled\":true},{\"name\":\"Wheelchair accessible restroom\",\"enabled\":true}]}]",
+      "user_reviews": "[{\"Name\":\"Rhian Santua\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a/ACg8ocLjweXEYZZRaFA1Tvav5RxFGxSjV1TTKiG5GAk8XG_GbqjD3rk=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"I had such a great experience at NovoDental Robinsons Manila! The staff were incredibly accommodating, friendly, and professional. They made sure I felt comfortable throughout the entire visit and explained everything clearly. The service was excellent, and you can really tell that they genuinely care about their patients. The clinic was also clean, organized, and welcoming. I’m very satisfied with the overall experience, and I highly recommend NovoDental Robinsons Manila to anyone looking for quality dental care. Definitely one of the best dental clinic experiences I’ve had!\",\"Images\":null,\"When\":\"a month ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT2xWVVkxWnhha3R4ZG5WSmNYRXdlazl0TVVnNGQxRRAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/107094750865274937943/reviews?hl=en-US\",\"posted_at_unix_micros\":1794388652989167,\"updated_at_unix_micros\":1794388652989167,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"I had such a great experience at NovoDental Robinsons Manila! The staff were incredibly accommodating, friendly, and professional. They made sure I felt comfortable throughout the entire visit and explained everything clearly. The service was excellent, and you can really tell that they genuinely care about their patients. The clinic was also clean, organized, and welcoming. I’m very satisfied with the overall experience, and I highly recommend NovoDental Robinsons Manila to anyone looking for quality dental care. Definitely one of the best dental clinic experiences I’ve had!\",\"text_translated\":\"\",\"published_at\":\"2026-11-11T09:17:32.989167Z\"},{\"Name\":\"Kryztle Lim (KLim14)\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjVrdjTrPcjB1i7LbltALp-xINmHF3zmkhK3qsRIJuGh9u99_scU=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"Had a great experience at NovoDental Clinic! The staff are friendly, accommodating, and professional. The dentist is knowledgeable, gentle, and takes time to explain the procedures. The clinic is also clean and comfortable. Highly recommended for anyone looking for quality dental care! ♥️\",\"Images\":null,\"When\":\"a month ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT2pSVFV6STRNWEJyWTFSSVlURm9VRkl6WVdjMllsRRAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/113336431875068168210/reviews?hl=en-US\",\"posted_at_unix_micros\":1794390366381589,\"updated_at_unix_micros\":1794390366381589,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"Had a great experience at NovoDental Clinic! The staff are friendly, accommodating, and professional. The dentist is knowledgeable, gentle, and takes time to explain the procedures. The clinic is also clean and comfortable. Highly recommended for anyone looking for quality dental care! ♥️\",\"text_translated\":\"\",\"published_at\":\"2026-11-11T09:46:06.381589Z\"},{\"Name\":\"Emma Taylor\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjV2KszL748oH_dunEAmrvH_3OXxHLp19neCYMyuQgItbff8sZk=s120-c-rp-mo-ba12-br100\",\"Rating\":5,\"Description\":\"I had a great experience at Novodental Robinsons Manila | Affordable Premium Dental Clinic in the Philippines. The clinic is clean, modern, and very well maintained, which made me feel comfortable right away. The staff were friendly and accommodating, and they assisted me smoothly from the reception to the treatment. The dentist was professional and took the time to explain the procedure clearly before starting, which helped ease my concerns. I also appreciated how gentle and careful the treatment was throughout the session. Overall, the service was efficient, professional, and very satisfying. I would definitely recommend Novodental Robinsons Manila to anyone looking for quality and affordable dental care.\",\"Images\":[\"https://lh3.googleusercontent.com/grass-cs/AABkmLe7Zdq-bIPVOsY42LS_I4kpRU0LoB1TpngnTqyI_OnDl8bclzJX2cDKN7QVAd_7aO48gp6CKTmFsiKX95xxtca8vMaG-IqU8vhLj5O-UKRzsRiKlIS2p1K5FtAUJpE5jSSuZjJ33Ffmywo=k-no\",\"https://lh3.googleusercontent.com/grass-cs/AABkmLcdLg7eNhG1N5t7KKZxFmDaj0rN1fnGmP-bqP7TBDtTgxZS_e73zoT_wzkbWVzqpuZR2qHbRWZBcoOJ7QVrUan20TbgCqDLHBrc71VWFJGhkP0i3o7Y9y1oJziK-LY8c7MXSowaV5dDSEU=k-no\",\"https://lh3.googleusercontent.com/grass-cs/AABkmLeGCltPxWcKs3CPW8PnKoVFieDcOdwzkMTFb2e76Lg-fcMFMJiQz3ltOpzAYjOlhwXr_HeG9R6IwgPhxl7VXZ2YivLdmp1a_ssS7jdmFBPT_SRwVyk9QNBd11PgHygn6Nq7tDA6SapUk8PT=k-no\"],\"When\":\"9 months ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT2tGdFdHOHRTMHhZUzFZd1NESTBWWE41UkZCcE5HYxAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/114422214805448076136/reviews?hl=en-US\",\"posted_at_unix_micros\":1773196989602417,\"updated_at_unix_micros\":1773196989602417,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"I had a great experience at Novodental Robinsons Manila | Affordable Premium Dental Clinic in the Philippines. The clinic is clean, modern, and very well maintained, which made me feel comfortable right away. The staff were friendly and accommodating, and they assisted me smoothly from the reception to the treatment. The dentist was professional and took the time to explain the procedure clearly before starting, which helped ease my concerns. I also appreciated how gentle and careful the treatment was throughout the session. Overall, the service was efficient, professional, and very satisfying. I would definitely recommend Novodental Robinsons Manila to anyone looking for quality and affordable dental care.\",\"text_translated\":\"\",\"published_at\":\"2026-03-11T02:43:09.602417Z\"},{\"Name\":\"Rafael Serapio\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjWrOudnfxAeKcVZ_IEPRPp9JuGUmrqEsManU5aBN9vq54rJuxg1uQ=s120-c-rp-mo-br100\",\"Rating\":1,\"Description\":\"⚠️OVERPRICED TEMPORARY FIXES are all they have to offer. You pay for fancy equipment instead of medical expertise/advice. You’ll find yourself in another clinic just days after your treatment here. They split bills and charge you for unnecessary procedures, giving you no option. NOT recommended❗️\",\"Images\":null,\"When\":\"2 weeks ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT2w5V2FtZzNPWGxmTW1KUlVtNWtVMVppYm5jNFpIYxAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":1,\"author_url\":\"https://www.google.com/maps/contrib/111792959121976112656/reviews?hl=en-US\",\"posted_at_unix_micros\":1795520101377256,\"updated_at_unix_micros\":1795520101377256,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"⚠️OVERPRICED TEMPORARY FIXES are all they have to offer. You pay for fancy equipment instead of medical expertise/advice. You’ll find yourself in another clinic just days after your treatment here. They split bills and charge you for unnecessary procedures, giving you no option. NOT recommended❗️\",\"text_translated\":\"\",\"published_at\":\"2026-11-24T11:35:01.377256Z\"},{\"Name\":\"Reuel Mark Sarmiento\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjXH6aa5klblg5n2oQsqoRvC6UIuDDTeMlpO6hTgMhha9BHYMflx=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"Great service, friendly staff, and excellent dental care! Highly recommended to anyone looking for a reliable dental clinic.\\n\\nThanks Dr. Karl and to your front desk Ms. Princess!\",\"Images\":null,\"When\":\"a month ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT2pRNFdUTTBkazV3TUVOamRVVlZjM1pLWjJKWlZXYxAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/114552936808842940913/reviews?hl=en-US\",\"posted_at_unix_micros\":1794388728939090,\"updated_at_unix_micros\":1794388728939090,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"Great service, friendly staff, and excellent dental care! Highly recommended to anyone looking for a reliable dental clinic.\\n\\nThanks Dr. Karl and to your front desk Ms. Princess!\",\"text_translated\":\"\",\"published_at\":\"2026-11-11T09:18:48.93909Z\"}]",
+      "user_reviews_extended": "null",
+      "emails": [
+        "adriatico@novodental.com.ph",
+        "circuit@novodental.com.ph",
+        "info@novodental.com.ph",
+        "robmanila@novodental.com.ph",
+        "smair@novodental.com.ph",
+        "smnorthedsa@novodental.com.ph",
+        "the30th@novodental.com.ph",
+        "trinoma@novodental.com.ph",
+        "u.p.town@novodental.com.ph",
+        "uptownbgc@novodental.com.ph"
+      ],
+      "review_collection": "null",
+      "audit": {
+        "problems": [
+          {
+            "issue": "Missing meta description and page title optimization in the HTML head.",
+            "impact": "Lowers search engine ranking potential and click-through rates from search engine results pages (SERPs).",
+            "severity": "high"
+          },
+          {
+            "issue": "Use of older CDN versions for libraries like Bootstrap 4.1.3 and jQuery 3.3.1.",
+            "impact": "May introduce security vulnerabilities and lack performance improvements found in modern releases.",
+            "severity": "medium"
+          },
+          {
+            "issue": "Lack of explicit width and height attributes on the header logo image.",
+            "impact": "Can cause Cumulative Layout Shift (CLS), resulting in a poor user experience during page load.",
+            "severity": "low"
+          }
+        ],
+        "opportunities": [
+          "Implement structured data (Schema.org for Dentist) to enhance local SEO visibility and enable rich snippets in search results.",
+          "Upgrade front-end frameworks and libraries to their latest stable versions to improve page load speed and security.",
+          "Add a clear, prominent Call-to-Action (CTA) button in the navigation bar (e.g., 'Book Appointment') to drive user conversion."
+        ],
+        "summary": "The website for Novodental has a clean layout with essential tracking tools like Google Tag Manager and Facebook Pixel installed. However, it suffers from foundational SEO and performance oversights such as missing meta tags, outdated libraries, and the absence of clear conversion paths in the header navigation.",
+        "url": "https://novodental.com.ph/",
+        "business_type": "business"
+      },
+      "outreach": {
+        "subject": "Quick thought on novodental.com.ph",
+        "body": "Hi there,\n\nI was looking over the Novodental site while searching for clinics around Robinsons Manila and really like your clean layout.\n\nThat said, I noticed the page is currently missing meta titles and descriptions in the HTML head, which makes it harder for locals searching for premium dental care to find you on Google. I also noticed some older libraries running under the hood that could slow things down on mobile.\n\nWe put together a quick, live demo of the site with these fixed up. Would it be useful if I sent it over?\n\nBest,\nRahul\n\n---\nIf you'd prefer not to hear from me again, just reply 'unsubscribe' and I'll remove you right away.",
+        "provider": "gemini"
+      }
+    }
+  ],
+  "store_stats": {
+    "new": 2
+  }
+}
