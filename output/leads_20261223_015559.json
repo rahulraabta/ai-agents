@@ -1,0 +1,131 @@
+{
+  "success": true,
+  "query": "dental clinic in Manila",
+  "started": "2026-12-23T01:52:21.923013",
+  "finished": "2026-12-23T01:55:59.610599",
+  "scraped_count": 6,
+  "skipped_known": 0,
+  "enriched_count": 2,
+  "leads": [
+    {
+      "input_id": "280e52e3-6f71-48b6-9fc4-77a60705c86f",
+      "link": "https://www.google.com/maps/place/Uy+Dental+Clinic+group+%28UDC%29+-+SM+Manila/data=!4m7!3m6!1s0x3397cbaf36e23939:0x9e6710d7698b3f23!8m2!3d14.5899579!4d120.9825727!16s%2Fg%2F11vbh_4ydm!19sChIJOTniNq_LlzMRIz-LadcQZ54?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+      "title": "Uy Dental Clinic group (UDC) - SM Manila",
+      "category": "Dental clinic",
+      "address": "5th Floor, Uy Dental Clinic group (UDC) - SM Manila, SM City Manila, Natividad Lopez St, Ermita, Manila, 1000 Metro Manila, Philippines",
+      "open_hours": "{\"Friday\":[\"10 AM–8 PM\"],\"Monday\":[\"10 AM–8 PM\"],\"Saturday\":[\"10 AM–8 PM\"],\"Sunday\":[\"10 AM–8 PM\"],\"Thursday\":[\"10 AM–8 PM\"],\"Tuesday\":[\"10 AM–8 PM\"],\"Wednesday\":[\"10 AM–8 PM\"]}",
+      "popular_times": "{}",
+      "website": "http://www.uydental.com/",
+      "phone": "+63 917 146 8530",
+      "plus_code": "HXQM+X2 Manila, Metro Manila, Philippines",
+      "review_count": "38",
+      "review_rating": "4.900000",
+      "reviews_per_rating": "{\"1\":0,\"2\":0,\"3\":2,\"4\":1,\"5\":35}",
+      "latitude": "14.589958",
+      "longitude": "120.982573",
+      "cid": "11414110297968557859",
+      "status": "",
+      "descriptions": "",
+      "reviews_link": "",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiVRh0UnErKzhY3isiEaZqr-C9bNc4hbkF6LKJcuHFAHKACrEIcgD9EZNEdu-nQPsIJIl0KV66JoKZjXsH6uXQ9qsICBkIzkf6pc84VVd-0sTqZDSMR2j2qYThxHJmJoisYbc2i=w408-h544-k-no",
+      "timezone": "Asia/Manila",
+      "price_range": "",
+      "data_id": "0x3397cbaf36e23939:0x9e6710d7698b3f23",
+      "street_view_url": "",
+      "place_id": "ChIJOTniNq_LlzMRIz-LadcQZ54",
+      "images": "[]",
+      "reservations": "null",
+      "order_online": "null",
+      "menu": "{\"link\":\"\",\"source\":\"\"}",
+      "owner": "{\"id\":\"106523422157639832012\",\"name\":\"Uy Dental Clinic group (UDC) - SM Manila (Owner)\",\"link\":\"https://www.google.com/maps/contrib/106523422157639832012\"}",
+      "complete_address": "{\"borough\":\"Ermita\",\"street\":\"5th Floor, SM City Manila, Natividad Lopez St\",\"city\":\"Manila\",\"postal_code\":\"1000\",\"state\":\"Metro Manila\",\"country\":\"PH\"}",
+      "credit_cards_accepted": "",
+      "about": "null",
+      "user_reviews": "[{\"Name\":\"Kelly\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjW406yIVXvcYWzG0II0f3W3SiTnzakKWcUdjBNqpVgXmS9ughI=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"After a horrible experience at another dental clinic, I came here and had an amazing experience. Very knowledgeable dentist who runs an honest practice. Will be coming back for sure!\",\"Images\":null,\"When\":\"2 months ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT2tWWVVGTm9NVGR0WTAxdWNIVm5PRGhyZUdGRmVuYxAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/112952813772997919650/reviews?hl=en-US\",\"posted_at_unix_micros\":1792068037686747,\"updated_at_unix_micros\":1792068037686747,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"After a horrible experience at another dental clinic, I came here and had an amazing experience. Very knowledgeable dentist who runs an honest practice. Will be coming back for sure!\",\"text_translated\":\"\",\"published_at\":\"2026-10-15T12:40:37.686747Z\"},{\"Name\":\"Tiffany\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjWkp3RHYVLn9Bhuk1OKVxMZhna4hthft_nE7lQq__Ct5kUWczbK=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"This one of the clinic na magiging comfortable ka! The team is super hands-on and genuinely caring, not just doing their job, but really making sure you feel okay the whole time. They are very loght and good vibes lang. Feels like you’re in good hands. Highly recommend!\",\"Images\":null,\"When\":\"8 months ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT2xoc2NVOUxUVVV5WW5CbVpUTkliRmhhZUVadllVRRAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/102856303313726894798/reviews?hl=en-US\",\"posted_at_unix_micros\":1774419017412721,\"updated_at_unix_micros\":1774419143076115,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"This one of the clinic na magiging comfortable ka! The team is super hands-on and genuinely caring, not just doing their job, but really making sure you feel okay the whole time. They are very loght and good vibes lang. Feels like you’re in good hands. Highly recommend!\",\"text_translated\":\"\",\"reply_text_original\":\"Thank you so much for taking the time to leave us a review! We're thrilled to hear that you had a great experience at Uy Dental Clinic! Our team works hard to provide the best care possible, and it means a lot to us that you appreciated our efforts. Thank you again, and we hope to\\nsee you soon!\",\"reply_language\":\"en\",\"reply_posted_at_unix_micros\":1774855377000000,\"reply_updated_at_unix_micros\":1774855377000000,\"published_at\":\"2026-03-25T06:10:17.412721Z\"},{\"Name\":\"Jessica Llagas\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjUpuOwPdlq-QPkUo8E3LoYI_xYhYrPDQ44sd1W41MaaBU8bm2Q=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"The services are good. And also the staffs are very accomodating\",\"Images\":null,\"When\":\"Edited a month ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT2xOaVVEZHRSVWxxWjNKMVVuVktVbE5tYlhsM0xYYxAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/115191167370505172981/reviews?hl=en-US\",\"posted_at_unix_micros\":1774417144903661,\"updated_at_unix_micros\":1793330253172245,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"The services are good. And also the staffs are very accomodating\",\"text_translated\":\"\",\"reply_text_original\":\"Thank you so much for taking the time to leave us a review! We're thrilled to hear that you had a great experience at Uy Dental Clinic! Our team works hard to provide the best care possible, and it means a lot to us that you appreciated our efforts. Thank you again, and we hope to\\nsee you soon!\",\"reply_language\":\"en\",\"reply_posted_at_unix_micros\":1774855382000000,\"reply_updated_at_unix_micros\":1774855382000000,\"published_at\":\"2026-03-25T05:39:04.903661Z\"},{\"Name\":\"rodalyn delabajan\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjUIgxhw3DAYrDP6ICHWUhqn_ggcRp35SDHmw31yCswlxZgYXs65=s120-c-rp-mo-br100\",\"Rating\":4,\"Description\":\"So far excellent especially to doc hope super bait and accomodating ❤️\",\"Images\":null,\"When\":\"Edited 3 months ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT21GaVJERkJSMmhVWVUweFF6WklOVUZHV21wYVEzYxAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":4,\"author_url\":\"https://www.google.com/maps/contrib/107505884762880752499/reviews?hl=en-US\",\"posted_at_unix_micros\":1768207952911105,\"updated_at_unix_micros\":1789971555241319,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"So far excellent especially to doc hope super bait and accomodating ❤️\",\"text_translated\":\"\",\"published_at\":\"2026-01-12T08:52:32.911105Z\"},{\"Name\":\"Miriam Barotil\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a/ACg8ocIPiDNqQgPOrrVYA2zGwh89CjTdWE8jikoPvnrr_A5vnUQb3Q=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"Very accommodating and all the staff here is so kind.\",\"Images\":null,\"When\":\"2 years ago\",\"review_id\":\"ChZDSUhNMG9nS0VJQ0FnSUQzM0pMaFZnEAE\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/111878160641021554159/reviews?hl=en-US\",\"posted_at_unix_micros\":1731473456560497,\"updated_at_unix_micros\":1731473456560497,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"Very accommodating and all the staff here is so kind.\",\"text_translated\":\"\",\"published_at\":\"2024-11-13T04:50:56.560497Z\"}]",
+      "user_reviews_extended": "null",
+      "emails": [],
+      "review_collection": "null",
+      "social_links": "",
+      "audit": {
+        "problems": [
+          {
+            "issue": "Anti-bot verification wall (CAPTCHA/WAF challenge) is blocking visitors and search engine crawlers from accessing the website.",
+            "impact": "Legitimate patients and potential customers cannot access the dental practice's services, leading to immediate loss of leads and appointments.",
+            "severity": "high"
+          },
+          {
+            "issue": "Meta refresh tag forces the page to reload every 5 seconds, creating a poor user experience and potential infinite reload loops.",
+            "impact": "Frustrates users attempting to view the site and prevents proper indexing by search engine bots.",
+            "severity": "high"
+          },
+          {
+            "issue": "Lack of accessible fallback content or standard HTML landing page for users without JavaScript enabled.",
+            "impact": "Users with strict privacy settings or disabled JavaScript see only a blank or perpetually loading verification screen.",
+            "severity": "medium"
+          }
+        ],
+        "opportunities": [
+          "Review and tune Web Application Firewall (WAF) or DDoS protection settings to prevent false positives blocking legitimate local traffic.",
+          "Ensure search engine user-agents are whitelisted so SEO indexing is not hindered by security challenges.",
+          "Implement a user-friendly error or verification page with clear contact details (phone, address) so blocked users can still reach the dental office."
+        ],
+        "summary": "The website http://www.uydental.com/ is currently inaccessible due to an aggressive security challenge and automated reload loop, preventing both prospective patients and search engines from viewing business content.",
+        "url": "http://www.uydental.com/",
+        "business_type": "business"
+      },
+      "outreach": {
+        "subject": "Quick note about uydental.com",
+        "body": "Hi there,\n\nI was looking up dental services around Manila and came across the UDC site at uydental.com. \n\nRight now, an aggressive security block and an automatic reload loop are stopping visitors and Google from actually seeing your practice's pages. Prospective patients trying to book an appointment are likely hitting a wall instead of your schedule.\n\nWe went ahead and put together a quick live demo showing how to clear that up so your site loads smoothly for everyone. \n\nWould it be useful if I sent it over?\n\nBest,\nRahul\n\n---\nIf you'd prefer not to hear from me again, just reply 'unsubscribe' and I'll remove you right away.",
+        "provider": "gemini"
+      }
+    },
+    {
+      "input_id": "280e52e3-6f71-48b6-9fc4-77a60705c86f",
+      "link": "https://www.google.com/maps/place/SFP+Dental+Clinic/data=!4m7!3m6!1s0x3397b603b3da6d11:0x60096d1208f74fb2!8m2!3d14.6112495!4d120.9954507!16s%2Fg%2F11bc7pf698!19sChIJEW3aswO2lzMRsk_3CBJtCWA?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+      "title": "SFP Dental Clinic",
+      "category": "Dental clinic",
+      "address": "Zone 45, SFP Dental Clinic, 861-A Vicente Cruz St, Sampaloc, Manila, 1008 Metro Manila, Philippines",
+      "open_hours": "{\"Friday\":[\"9 AM–8 PM\"],\"Monday\":[\"9 AM–8 PM\"],\"Saturday\":[\"9 AM–8 PM\"],\"Sunday\":[\"8 AM–4 PM\"],\"Thursday\":[\"9 AM–8 PM\"],\"Tuesday\":[\"9 AM–8 PM\"],\"Wednesday\":[\"9 AM–8 PM\"]}",
+      "popular_times": "{}",
+      "website": "https://cebudentalimplants.com/content/sfp-dental-clinic-sonia-fiedalan-pare%C3%B1o",
+      "phone": "+63 2 3493 4331",
+      "plus_code": "JX6W+F5 Manila, Metro Manila, Philippines",
+      "review_count": "42",
+      "review_rating": "4.900000",
+      "reviews_per_rating": "{\"1\":1,\"2\":0,\"3\":0,\"4\":2,\"5\":39}",
+      "latitude": "14.611249",
+      "longitude": "120.995451",
+      "cid": "6920182226658742194",
+      "status": "",
+      "descriptions": "",
+      "reviews_link": "",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh_6lSJ23HlvXlH5akkAQY1I6Yr0GizJm9G-EixJeKKlsLQn-wIfn9HLK3TwJbEvDNwbAZ_FQnKit2TSG-Ul86hjeKOQmuERE9j_HgthqBui8XyJtwumXmcxA7U47H9pPxBo7c6Rw=w408-h306-k-no",
+      "timezone": "Asia/Manila",
+      "price_range": "",
+      "data_id": "0x3397b603b3da6d11:0x60096d1208f74fb2",
+      "street_view_url": "",
+      "place_id": "ChIJEW3aswO2lzMRsk_3CBJtCWA",
+      "images": "[]",
+      "reservations": "null",
+      "order_online": "null",
+      "menu": "{\"link\":\"\",\"source\":\"\"}",
+      "owner": "{\"id\":\"\",\"name\":\"SFP Dental Clinic (Owner)\",\"link\":\"\"}",
+      "complete_address": "{\"borough\":\"Sampaloc\",\"street\":\"Zone 45, 861-A Vicente Cruz St\",\"city\":\"Manila\",\"postal_code\":\"1008\",\"state\":\"Metro Manila\",\"country\":\"PH\"}",
+      "credit_cards_accepted": "",
+      "about": "null",
+      "user_reviews": "[{\"Name\":\"Melody Valdepeña\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjX3-GjC9Kb74GX_joJh4sSTEjA3wQiWh3ZnD7qrr35PN4KcQBvb=s120-c-rp-mo-ba12-br100\",\"Rating\":5,\"Description\":\"Wow. No wonder why there are so many patients willing to wait. They offer high quality dental services for affordable price. I just walk-in today. Choose this clinic based off google reviews and oh boy they did not lie. I got my 2 lower molars restored here (pasta filling) for only P1,300 in total. Their pasta restoration starts from P500. I was surprised how affordable it was considering they did a really great job in my case.\\n\\nI hope they never change in terms of quality of service. The only downside is you have to wait for a longggg time. This clinic looks like its always jam packed. Its worth the wait though. Thank you!\",\"Images\":[\"https://lh3.googleusercontent.com/grass-cs/AL4_8Wg3fpP254hmVVzthmrn7mALM2c5C2_J59s8kYDSIL1Nw2OEjj95bsJQ1xACaZoJ5rc4GZPfmkALo7sG20uy6votJvUtChUvfsvNo1NhwKPJyVBMl70lYITvwC1djb25MWbEK79LUPCfLcFg=k-no\",\"https://lh3.googleusercontent.com/grass-cs/AL4_8WjaW_uzxr48X1W5XZTIbvfJ8F1w4DKZgfec8nhoq6U2fluiOWwqsEpzpHu8VBw9_fIkAWV1HJvd75bMY8_E2TuxpqMT10kW3RZnrCHy29DdcUCq6g91q-fHfzBJ0kwKUACenk9OGXSMm6w=k-no\"],\"When\":\"9 months ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT21jd1YxSmFSbkZxWDFkQmExRTVOME5oZUdsb1QwRRAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/102999992560129677659/reviews?hl=en-US\",\"posted_at_unix_micros\":1774159638930804,\"updated_at_unix_micros\":1774159638930804,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"Wow. No wonder why there are so many patients willing to wait. They offer high quality dental services for affordable price. I just walk-in today. Choose this clinic based off google reviews and oh boy they did not lie. I got my 2 lower molars restored here (pasta filling) for only P1,300 in total. Their pasta restoration starts from P500. I was surprised how affordable it was considering they did a really great job in my case.\\n\\nI hope they never change in terms of quality of service. The only downside is you have to wait for a longggg time. This clinic looks like its always jam packed. Its worth the wait though. Thank you!\",\"text_translated\":\"\",\"published_at\":\"2026-03-22T06:07:18.930804Z\"},{\"Name\":\"ELY JUDILLA\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjVVC7XXXYwWz7-VJRVjyr-9X52CqDEaZZTQHKjAApWZStOe3e4=s120-c-rp-mo-ba12-br100\",\"Rating\":5,\"Description\":\"Very comfortable and highly accommodating service. The prices are reasonable and well worth the quality of care they provide. Their staff is skilled, professional, and friendly. That's why whenever I need dental treatment in Manila, SFP Dental Clinic is always one of my top choices.\",\"Images\":null,\"When\":\"5 months ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT21waGFFc3hWVkptWWtOVGNtSlFjRXRVVlhSMldVRRAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/110914195439539974187/reviews?hl=en-US\",\"posted_at_unix_micros\":1783828626594344,\"updated_at_unix_micros\":1783828626594344,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"Very comfortable and highly accommodating service. The prices are reasonable and well worth the quality of care they provide. Their staff is skilled, professional, and friendly. That's why whenever I need dental treatment in Manila, SFP Dental Clinic is always one of my top choices.\",\"text_translated\":\"\",\"published_at\":\"2026-07-12T03:57:06.594344Z\"},{\"Name\":\"Caibio, Joselito Ceasar F.\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjXeGbBqdBQWa-EW_ketmTUNUwq7Qz4GTvRCQytofewwlNf3oZc=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"Very friendly and approachable clinic. I don't feel any pain during my surgery. The after service is also good. Very affordable and budget friendly clinic ❤️ 8 tooth restoration and 2 extraction for only 4k ❤️  they will take a picture first of your damage tooth and after the process they will take a picture again for you to compare and see the difference 👏 HIGHLY RECOMMENDED!\",\"Images\":null,\"When\":\"Edited 10 months ago\",\"review_id\":\"ChdDSUhNMG9nS0VJQ0FnSUNudzV1aHJBRRAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/114668269444207892754/reviews?hl=en-US\",\"posted_at_unix_micros\":1727596231758869,\"updated_at_unix_micros\":1771444879863894,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"Very friendly and approachable clinic. I don't feel any pain during my surgery. The after service is also good. Very affordable and budget friendly clinic ❤️ 8 tooth restoration and 2 extraction for only 4k ❤️  they will take a picture first of your damage tooth and after the process they will take a picture again for you to compare and see the difference 👏 HIGHLY RECOMMENDED!\",\"text_translated\":\"\",\"published_at\":\"2024-09-29T07:50:31.758869Z\"},{\"Name\":\"Reyth DG\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjVFINBeOLJaXlR4anpJpbzXcPV2uRxiUnM9JApIORlNnKWXzFvk=s120-c-rp-mo-ba12-br100\",\"Rating\":5,\"Description\":\"Highly recommended! Got tooth extraction in no time and no pain, Doctors are all friendly and will give the details before any recommended procedures. Machines are modern and it will show the whole view of your teeth. This is our family dental clinic.\",\"Images\":null,\"When\":\"Edited 2 years ago\",\"review_id\":\"ChdDSUhNMG9nS0VJQ0FnSUN6MUtDSXF3RRAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/117957629337465659305/reviews?hl=en-US\",\"posted_at_unix_micros\":1717133163502649,\"updated_at_unix_micros\":1724746556967037,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"Highly recommended! Got tooth extraction in no time and no pain, Doctors are all friendly and will give the details before any recommended procedures. Machines are modern and it will show the whole view of your teeth. This is our family dental clinic.\",\"text_translated\":\"\",\"published_at\":\"2024-05-31T05:26:03.502649Z\"},{\"Name\":\"Theresa Adora\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjW9sr6T74W6oWfcx1kYvRhrosfI7wy23hiXESncz2S6KrWxstg=s120-c-rp-mo-ba12-br100\",\"Rating\":5,\"Description\":\"Cleaning here is very affordable. But they are not welcoming, since I booked 6pm, maybe they are already tired for the day. Understandable\",\"Images\":null,\"When\":\"2 years ago\",\"review_id\":\"ChZDSUhNMG9nS0VJQ0FnSUN6MHQ2WlFBEAE\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/116916016404565489714/reviews?hl=en-US\",\"posted_at_unix_micros\":1717202774848859,\"updated_at_unix_micros\":1717202842598257,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"Cleaning here is very affordable. But they are not welcoming, since I booked 6pm, maybe they are already tired for the day. Understandable\",\"text_translated\":\"\",\"published_at\":\"2024-06-01T00:46:14.848859Z\"}]",
+      "user_reviews_extended": "null",
+      "emails": [],
+      "review_collection": "null",
+      "social_links": "",
+      "audit": {},
+      "outreach": {
+        "subject": "",
+        "body": ""
+      }
+    }
+  ],
+  "store_stats": {
+    "new": 2
+  }
+}
