@@ -1,0 +1,134 @@
+{
+  "success": true,
+  "query": "dental clinic in Manila",
+  "started": "2026-12-27T01:06:01.605224",
+  "finished": "2026-12-27T01:06:36.768246",
+  "scraped_count": 6,
+  "skipped_known": 0,
+  "enriched_count": 2,
+  "leads": [
+    {
+      "input_id": "89e332e1-cf0a-4f1b-8d67-69e299061a63",
+      "link": "https://www.google.com/maps/place/Dental+Clinic+Near+Me,+Tejeron+Sta+Ana+Manila/data=!4m7!3m6!1s0x3397c9183c1af447:0xd9e2ed3a67e5eca9!8m2!3d14.5768563!4d121.0110555!16s%2Fg%2F11w2kg89hw!19sChIJR_QaPBjJlzMRqezlZzrt4tk?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+      "title": "Dental Clinic Near Me, Tejeron Sta Ana Manila",
+      "category": "Dental clinic",
+      "address": "2451 Tejeron St, Santa Ana, Manila, 1009 Metro Manila, Philippines",
+      "open_hours": "{\"Friday\":[\"9 AM–7 PM\"],\"Monday\":[\"9 AM–7 PM\"],\"Saturday\":[\"9 AM–7 PM\"],\"Sunday\":[\"9 AM–7 PM\"],\"Thursday\":[\"9 AM–7 PM\"],\"Tuesday\":[\"Closed\"],\"Wednesday\":[\"9 AM–7 PM\"]}",
+      "popular_times": "{}",
+      "website": "https://www.facebook.com/profile.php?id=61561942043672&mibextid=LQQJ4d",
+      "phone": "+63 917 165 7467",
+      "plus_code": "H2G6+PC Manila, Metro Manila, Philippines",
+      "review_count": "9",
+      "review_rating": "5.000000",
+      "reviews_per_rating": "{\"1\":0,\"2\":0,\"3\":0,\"4\":0,\"5\":9}",
+      "latitude": "14.576856",
+      "longitude": "121.011055",
+      "cid": "15700372086073978025",
+      "status": "",
+      "descriptions": "",
+      "reviews_link": "",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wit0id1bM1OW5KEIYmjBOcBYtbmLlgyLFTHOZiO2DdHbA9v1zc-RMpYkL_FdJSEuKDiYniiyOcQBJgr_XTVCRNVloffdopApykn_NFmRzNB1ucEI_I_dyvL5G2AGYjBCLsmXvxnIA=w408-h640-k-no",
+      "timezone": "Asia/Manila",
+      "price_range": "",
+      "data_id": "0x3397c9183c1af447:0xd9e2ed3a67e5eca9",
+      "street_view_url": "",
+      "place_id": "ChIJR_QaPBjJlzMRqezlZzrt4tk",
+      "images": "[]",
+      "reservations": "null",
+      "order_online": "null",
+      "menu": "{\"link\":\"\",\"source\":\"\"}",
+      "owner": "{\"id\":\"110460151215772034377\",\"name\":\"Dental Clinic Near Me, Tejeron Sta Ana Manila (Owner)\",\"link\":\"https://www.google.com/maps/contrib/110460151215772034377\"}",
+      "complete_address": "{\"borough\":\"Santa Ana\",\"street\":\"2451 Tejeron St\",\"city\":\"Manila\",\"postal_code\":\"1009\",\"state\":\"Metro Manila\",\"country\":\"PH\"}",
+      "credit_cards_accepted": "",
+      "about": "[{\"id\":\"accessibility\",\"name\":\"Accessibility\",\"options\":[{\"name\":\"Wheelchair accessible entrance\",\"enabled\":true},{\"name\":\"Wheelchair accessible parking lot\",\"enabled\":true}]}]",
+      "user_reviews": "[{\"Name\":\"EVEREST 2017\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjWKZa6W8R8l_1Y3vera1jTA9BBBOaAYZcMWVU9pHZpZ59KTr0LS=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"Great dental service.\\nPrices are reasonable\",\"Images\":null,\"When\":\"a year ago\",\"review_id\":\"ChdDSUhNMG9nS0VJQ0FnTUNJLXFHdmdRRRAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/112603038306839025884/reviews?hl=en-US\",\"posted_at_unix_micros\":1743506455982309,\"updated_at_unix_micros\":1743506499925580,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"Great dental service.\\nPrices are reasonable\",\"text_translated\":\"\",\"published_at\":\"2025-04-01T11:20:55.982309Z\"},{\"Name\":\"MONTERO, MARK B.\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjUKDHBRdYvasKWxfWQh594gepM9sNyFFQVRf9gKZxpcmGvBtkpA=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"Excellent service.\",\"Images\":null,\"When\":\"a year ago\",\"review_id\":\"ChdDSUhNMG9nS0VJS2xtcV9fZ0pIYW5RRRAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/100804860760467904650/reviews?hl=en-US\",\"posted_at_unix_micros\":1747448509620315,\"updated_at_unix_micros\":1747448509620315,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"Excellent service.\",\"text_translated\":\"\",\"published_at\":\"2025-05-17T02:21:49.620315Z\"},{\"Name\":\"Jie Valdez\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjUs2NeZTMe4uc8shHtRt0bF4bnMFeGaXFrEDO70jTIx0-PVe6Aa=s120-c-rp-mo-ba12-br100\",\"Rating\":5,\"Description\":\"Maasikaso.\",\"Images\":null,\"When\":\"a year ago\",\"review_id\":\"ChdDSUhNMG9nS0VQVHoxNk92eGJPUWx3RRAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/116335485142069580010/reviews?hl=en-US\",\"posted_at_unix_micros\":1750044114598664,\"updated_at_unix_micros\":1750044114598664,\"language\":\"fil\",\"translated_lang\":\"en\",\"text_original\":\"Maasikaso.\",\"text_translated\":\"Be attentive.\",\"published_at\":\"2025-06-16T03:21:54.598664Z\"},{\"Name\":\"Eli Pasamante\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjX883SKccFxpepgPAimATGupRNZGRcEnrXfaGtV9DVPNXv1y_7S=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"\",\"Images\":null,\"When\":\"a year ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT2tsdVRIcFBlbEZaWDJWaVdXMVZUa3hHVjNkTlltYxAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/117513509277323455457/reviews?hl=en-US\",\"posted_at_unix_micros\":1754806169971423,\"updated_at_unix_micros\":1754806169971423,\"language\":\"\",\"translated_lang\":\"\",\"text_original\":\"\",\"text_translated\":\"\",\"published_at\":\"2025-08-10T06:09:29.971423Z\"},{\"Name\":\"Mitch Cadag\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjVzz0Wjw_7lkATBLDSEeDgMn35pdcYeNyHh2EERWTaWWwUOa4dD=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"\",\"Images\":null,\"When\":\"a year ago\",\"review_id\":\"ChdDSUhNMG9nS0VJQ0FnTUNJcHJqZ3pBRRAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/107191172202238886139/reviews?hl=en-US\",\"posted_at_unix_micros\":1743514174928808,\"updated_at_unix_micros\":1743514174928808,\"language\":\"\",\"translated_lang\":\"\",\"text_original\":\"\",\"text_translated\":\"\",\"published_at\":\"2025-04-01T13:29:34.928808Z\"}]",
+      "user_reviews_extended": "null",
+      "emails": [],
+      "review_collection": "null",
+      "social_links": "",
+      "audit": {
+        "problems": [
+          {
+            "issue": "Relying solely on a social media profile (Facebook) instead of a dedicated professional business website.",
+            "impact": "Limits brand credibility, search engine visibility, and control over user experience and booking funnels.",
+            "severity": "high"
+          },
+          {
+            "issue": "Lack of structured local business schema markup and clear contact/location details visible in the snippet.",
+            "impact": "Reduces local SEO performance and makes it harder for potential patients in Manila to find specific clinic details quickly.",
+            "severity": "medium"
+          },
+          {
+            "issue": "Minimal descriptive metadata beyond a basic tagline ('smile within reach').",
+            "impact": "Fails to communicate specific dental services, opening hours, or unique value propositions to prospective patients.",
+            "severity": "medium"
+          }
+        ],
+        "opportunities": [
+          "Develop a dedicated, mobile-optimized business website featuring online appointment booking and service catalogs.",
+          "Implement local SEO strategies, including Google Business Profile integration and optimized on-page SEO targeting Manila dental patients.",
+          "Add clear calls-to-action (CTAs), patient testimonials, and pricing or insurance information to convert social media traffic into booked appointments."
+        ],
+        "summary": "The business relies entirely on a Facebook page with minimal optimization, missing out on the credibility, advanced lead capture, and local search traffic that a dedicated dental clinic website provides.",
+        "url": "https://www.facebook.com/profile.php?id=61561942043672&mibextid=LQQJ4d",
+        "business_type": "business"
+      },
+      "outreach": {
+        "subject": "Quick thought on Dental Clinic Near Me in Sta. Ana",
+        "body": "Hi there,\n\nI came across your Facebook page for Dental Clinic Near Me in Tejeron. It's great to see your 'smile within reach' motto helping patients in Sta. Ana, but relying strictly on social media makes it tough for locals to find your exact services or hours on Google.\n\nWithout a dedicated website or local search optimization, you're likely missing out on nearby patients actively searching for dental care.\n\nWe actually put together a quick, live demo of what a professional site and setup could look like for you. Would it be useful if I sent it over?\n\nBest,\nRahul\n\n---\nIf you'd prefer not to hear from me again, just reply 'unsubscribe' and I'll remove you right away.",
+        "provider": "gemini"
+      }
+    },
+    {
+      "input_id": "89e332e1-cf0a-4f1b-8d67-69e299061a63",
+      "link": "https://www.google.com/maps/place/DentiSmiles+Dental+Clinic/data=!4m7!3m6!1s0x3397c9b43cc9cad3:0xeb068ca5ed6edb58!8m2!3d14.5784298!4d120.9933645!16s%2Fg%2F11ldvkgkq4!19sChIJ08rJPLTJlzMRWNtu7aWMBus?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+      "title": "DentiSmiles Dental Clinic",
+      "category": "Dental clinic",
+      "address": "Zone 73 2nd Floor, DentiSmiles Dental Clinic, Paco Mall, Pedro Gil St, Barangay 673, Paco, Manila, 1007 Metro Manila, Philippines",
+      "open_hours": "{\"Friday\":[\"9 AM–7 PM\"],\"Monday\":[\"9 AM–7 PM\"],\"Saturday\":[\"9 AM–7 PM\"],\"Sunday\":[\"9 AM–7 PM\"],\"Thursday\":[\"9 AM–7 PM\"],\"Tuesday\":[\"9 AM–7 PM\"],\"Wednesday\":[\"9 AM–7 PM\"]}",
+      "popular_times": "{}",
+      "website": "",
+      "phone": "+63 915 756 6041",
+      "plus_code": "HXHV+98 Paco, Manila, Metro Manila, Philippines",
+      "review_count": "89",
+      "review_rating": "5.000000",
+      "reviews_per_rating": "{\"1\":1,\"2\":0,\"3\":0,\"4\":0,\"5\":88}",
+      "latitude": "14.578430",
+      "longitude": "120.993364",
+      "cid": "16935378093054286680",
+      "status": "",
+      "descriptions": "",
+      "reviews_link": "",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjZiGRe8iu_FqUFV_9k8jmqDFJ4Ci-c9X1dJRPKjV4empNjJLXlEfd_uQyPfVlm3da7Ib_xE7d_7qmOhSNgDiq1fhNZs3u1ILPH-fggQ5Q9DnuDoPGOqkoa8rsHPkUhDqVvdCdi2A=w408-h544-k-no",
+      "timezone": "Asia/Manila",
+      "price_range": "",
+      "data_id": "0x3397c9b43cc9cad3:0xeb068ca5ed6edb58",
+      "street_view_url": "",
+      "place_id": "ChIJ08rJPLTJlzMRWNtu7aWMBus",
+      "images": "[]",
+      "reservations": "null",
+      "order_online": "null",
+      "menu": "{\"link\":\"\",\"source\":\"\"}",
+      "owner": "{\"id\":\"113218511280580965424\",\"name\":\"DentiSmiles Dental Clinic (Owner)\",\"link\":\"https://www.google.com/maps/contrib/113218511280580965424\"}",
+      "complete_address": "{\"borough\":\"Barangay 673, Paco\",\"street\":\"Zone 73 2nd Floor, Paco Mall, Pedro Gil St\",\"city\":\"Manila\",\"postal_code\":\"1007\",\"state\":\"Metro Manila\",\"country\":\"PH\"}",
+      "credit_cards_accepted": "",
+      "about": "null",
+      "user_reviews": "[{\"Name\":\"Dom\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjVOz6mj-hzK-ttV8qRqE6bPOP5N7_nnotqSBCLnznoqJvcj8iA=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"This clinic helped me a lot when I was having an emergency tooth problem. Very thankful to Dr. Karla for being so nice and reassuring. Sobrang galing niya and always prinaprioritize ang comfort ko during the procedure. Maam Ren at the front desk also was very accommodating and efficient, especially sa pagarrange ng appointment and papers ko. They also asked updates about the pain and swelling during the recovery period which I greatly appreciated. Highly recommend this clinic!\",\"Images\":[\"https://lh3.googleusercontent.com/grass-cs/AL4_8Whgwmb_ZuhMyPu5QUmAMtf1JvtSsyKMpkk-OTsiyp7RRJurak8s5qVeJFtlx785UgFNrdkLV6n4EwvQabfd8p4AlJHCupzrnlbQxMEqi-_JKzZf5BqstQ9_LF1WDWUzhlAcpv5qNKS9I7RU=k-no\"],\"When\":\"3 months ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT25WUVRsUkNYM0F6UkRGRk1WWkhSbEE1ZUY4M1gwRRAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/118005481543748834998/reviews?hl=en-US\",\"posted_at_unix_micros\":1790040647014860,\"updated_at_unix_micros\":1790040647014860,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"This clinic helped me a lot when I was having an emergency tooth problem. Very thankful to Dr. Karla for being so nice and reassuring. Sobrang galing niya and always prinaprioritize ang comfort ko during the procedure. Maam Ren at the front desk also was very accommodating and efficient, especially sa pagarrange ng appointment and papers ko. They also asked updates about the pain and swelling during the recovery period which I greatly appreciated. Highly recommend this clinic!\",\"text_translated\":\"\",\"published_at\":\"2026-09-22T01:30:47.01486Z\"},{\"Name\":\"Rino Tiu\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a/ACg8ocIcVd8kH9LMvOXVL7WTYkkJX-pHhqOxvQo27DYweYYsm-OX0w=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"Excellent experience with the dentist and her assistant! Both were very professional, friendly, and accommodating. They made me feel comfortable throughout the consultation and explained everything clearly regarding my second opinion on both teeth. Truly appreciate their kindness and excellent service. Highly recommended!\",\"Images\":null,\"When\":\"a week ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT2t0clRtcHFVbG8zTW1oV1FrbGtPVW8zT0ZSRFdVRRAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/113443837778029591430/reviews?hl=en-US\",\"posted_at_unix_micros\":1797553030205635,\"updated_at_unix_micros\":1797553030205635,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"Excellent experience with the dentist and her assistant! Both were very professional, friendly, and accommodating. They made me feel comfortable throughout the consultation and explained everything clearly regarding my second opinion on both teeth. Truly appreciate their kindness and excellent service. Highly recommended!\",\"text_translated\":\"\",\"published_at\":\"2026-12-18T00:17:10.205635Z\"},{\"Name\":\"Akie Yap\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjU4unYVNCnA58uMnz8l7nxxot7l7Urx7cXWH-zRlDgD7KI_nWU=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"I had a tooth filling done, and the whole process was smooth and comfortable. The dentist and assistant were both very gentle and caring. I really appreciated the way they spoke to me in such a soft and reassuring manner, which made me feel at ease throughout the procedure.\\n\\nThey also told me to just message them if I experience any problems with the tooth filling, which I really appreciated. Thank you so much for assisting me and for the excellent service! Highly recommended. 😊\",\"Images\":[\"https://lh3.googleusercontent.com/grass-cs/AL4_8Wjc3eHp1DrAVK4b1Ar-uoqTwd3ryikTlK7l6BWalqc2-e-W9Sp4t_GBvDENk1l9boiMRVVlSRmc9qoMBA4NCZWARROmSpxdfulZvkTtfJln733WOuL2LeBvY0CNR8a7EpC2JGKWE8UYgIO1=k-no\"],\"When\":\"3 months ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT2s1aFJsSmFibkpTZVVoNlgwSlhVV3AyWXpoWFFsRRAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/101432930857435401801/reviews?hl=en-US\",\"posted_at_unix_micros\":1789036232985365,\"updated_at_unix_micros\":1789036232985365,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"I had a tooth filling done, and the whole process was smooth and comfortable. The dentist and assistant were both very gentle and caring. I really appreciated the way they spoke to me in such a soft and reassuring manner, which made me feel at ease throughout the procedure.\\n\\nThey also told me to just message them if I experience any problems with the tooth filling, which I really appreciated. Thank you so much for assisting me and for the excellent service! Highly recommended. 😊\",\"text_translated\":\"\",\"published_at\":\"2026-09-10T10:30:32.985365Z\"},{\"Name\":\"arnel uri\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjX79PkVB6NjqoGGMGmjoMOOMh5WqXfwfTH0k_OcWuM2_5QtTdI5jw=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"Had an amazing experience at DentiSmiles Dental Clinic - Paco! The clinic is super clean and modern, and the staff are extremely accommodating and welcoming. They made me feel completely at ease throughout my visit, and I left feeling confident and thoroughly satisfied with their service. Highly recommend DentiSmiles Paco to anyone looking for top-notch dental care!\",\"Images\":null,\"When\":\"4 months ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT21Gak5ISkNkR0Z6VVZoTFkxaDRUV2xNZWtzdFdHYxAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/105466657894921579772/reviews?hl=en-US\",\"posted_at_unix_micros\":1787556086662798,\"updated_at_unix_micros\":1787556086662798,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"Had an amazing experience at DentiSmiles Dental Clinic - Paco! The clinic is super clean and modern, and the staff are extremely accommodating and welcoming. They made me feel completely at ease throughout my visit, and I left feeling confident and thoroughly satisfied with their service. Highly recommend DentiSmiles Paco to anyone looking for top-notch dental care!\",\"text_translated\":\"\",\"published_at\":\"2026-08-24T07:21:26.662798Z\"},{\"Name\":\"Veronica Raquepo\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjWniEQpzpDU8OeSOPq1PLEAVI3O09wIxZWpKtNDvhCtG8Onqyc=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"I recently had an appointment at this clinic (my second time here 😊), and I couldn't be more pleased with my experience. The dentist is incredibly professional and considerate. Magaan yung kamay ni Doc and she asks from time to time how I'm feeling, which made the appointment comfortable. The dental assistant is equally impressive. She is friendly, professional, and made sure to keep everything clean and dry. Both of them are very accommodating 🥹\\n\\nI really had a great time here even if I do feel a bit of anxiety when it comes to dental appointments. But here, mej nakakatulog pa ko because nawala na yung kaba ko as the procedure goes on. I highly recommend this clinic to anyone looking for a skilled and caring dental team! 💖💖\",\"Images\":[\"https://lh3.googleusercontent.com/grass-cs/AL4_8Wju5W15JLU4nms4PkuW_QV7G_EtA3GSpBcu_wf7cuNKO9s8nzl6yeHYcJgSf6C94o8dB5onSYRo9KqidWMWcfj4WYTFrv2VZI5C4ZS-VooVXV9dZmMgF7zmIG5LOZwj7qnOx--wnl01Jmk=k-no\"],\"When\":\"11 months ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT2xrMVpuSm5WREJWTVUxdExUaDFWbkJOWTNFMlVrRRAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/104857224354352660647/reviews?hl=en-US\",\"posted_at_unix_micros\":1769226384554611,\"updated_at_unix_micros\":1769226384554611,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"I recently had an appointment at this clinic (my second time here 😊), and I couldn't be more pleased with my experience. The dentist is incredibly professional and considerate. Magaan yung kamay ni Doc and she asks from time to time how I'm feeling, which made the appointment comfortable. The dental assistant is equally impressive. She is friendly, professional, and made sure to keep everything clean and dry. Both of them are very accommodating 🥹\\n\\nI really had a great time here even if I do feel a bit of anxiety when it comes to dental appointments. But here, mej nakakatulog pa ko because nawala na yung kaba ko as the procedure goes on. I highly recommend this clinic to anyone looking for a skilled and caring dental team! 💖💖\",\"text_translated\":\"\",\"published_at\":\"2026-01-24T03:46:24.554611Z\"}]",
+      "user_reviews_extended": "null",
+      "emails": [],
+      "review_collection": "null",
+      "social_links": "",
+      "audit": {
+        "problems": [],
+        "summary": "No website"
+      },
+      "outreach": {
+        "subject": "",
+        "body": ""
+      }
+    }
+  ],
+  "store_stats": {
+    "new": 1
+  }
+}
