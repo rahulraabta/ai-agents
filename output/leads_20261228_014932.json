@@ -1,0 +1,158 @@
+{
+  "success": true,
+  "query": "dental clinic in Manila",
+  "started": "2026-12-28T01:48:40.703122",
+  "finished": "2026-12-28T01:49:32.490912",
+  "scraped_count": 6,
+  "skipped_known": 0,
+  "enriched_count": 2,
+  "leads": [
+    {
+      "input_id": "9c537220-863f-4f46-91eb-c6a9a79428f0",
+      "link": "https://www.google.com/maps/place/Aivien+Dental+and+Laboratory+Clinic/data=!4m7!3m6!1s0x3397c98b9d5ebe6b:0x70c326fb929ccf8d!8m2!3d14.6001806!4d120.9879726!16s%2Fg%2F11l5qhz50t!19sChIJa75enYvJlzMRjc-ckvsmw3A?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+      "title": "Aivien Dental and Laboratory Clinic",
+      "category": "Dental clinic",
+      "address": "1025 Bilibid Viejo St, Quiapo, Manila, 1001 Metro Manila, Philippines",
+      "open_hours": "{\"Friday\":[\"9 AM–6 PM\"],\"Monday\":[\"9 AM–6 PM\"],\"Saturday\":[\"9 AM–6 PM\"],\"Sunday\":[\"9 AM–6 PM\"],\"Thursday\":[\"9 AM–6 PM\"],\"Tuesday\":[\"9 AM–6 PM\"],\"Wednesday\":[\"9 AM–6 PM\"]}",
+      "popular_times": "{}",
+      "website": "https://www.facebook.com/bovicdentalclinicandlab",
+      "phone": "+63 926 691 5201",
+      "plus_code": "JX2Q+35 Manila, Metro Manila, Philippines",
+      "review_count": "12",
+      "review_rating": "4.800000",
+      "reviews_per_rating": "{\"1\":0,\"2\":0,\"3\":1,\"4\":0,\"5\":11}",
+      "latitude": "14.600181",
+      "longitude": "120.987973",
+      "cid": "8125381014644903821",
+      "status": "",
+      "descriptions": "",
+      "reviews_link": "",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgUAZGdp9VamzG_uCz35IDThUu1-BukkTymZ6YyLG_HjS6fcaKFVdKgErc4WBxgrT-GsW_W-1oBMT9pGz4Y_fZq7aGNrbFshUDNJFoLiyYf9tZQDNM3UE6eFdiaeMdQQ3z0BTZRaA=w408-h544-k-no",
+      "timezone": "Asia/Manila",
+      "price_range": "",
+      "data_id": "0x3397c98b9d5ebe6b:0x70c326fb929ccf8d",
+      "street_view_url": "",
+      "place_id": "ChIJa75enYvJlzMRjc-ckvsmw3A",
+      "images": "[]",
+      "reservations": "null",
+      "order_online": "null",
+      "menu": "{\"link\":\"\",\"source\":\"\"}",
+      "owner": "{\"id\":\"111051737229331155207\",\"name\":\"Aivien Dental and Laboratory Clinic (Owner)\",\"link\":\"https://www.google.com/maps/contrib/111051737229331155207\"}",
+      "complete_address": "{\"borough\":\"Quiapo\",\"street\":\"1025 Bilibid Viejo St\",\"city\":\"Manila\",\"postal_code\":\"1001\",\"state\":\"Metro Manila\",\"country\":\"PH\"}",
+      "credit_cards_accepted": "",
+      "about": "null",
+      "user_reviews": "[{\"Name\":\"Khiara Montero\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjUJ_zjcCERKDvMlnveQO4ughsEM80Wh46zVdu4MFlhIIxDUH-CP3g=s120-c-rp-mo-ba12-br100\",\"Rating\":5,\"Description\":\"I would give this clinic more than 5 stars if I could! I found them on Google while searching for a clinic for my total smile restoration, and I can honestly say that their service is above and beyond expectations.\\n\\nThe front desk staff are very accommodating, kind, and helpful. They patiently answered all my questions before I booked my appointment and were honest about what would and wouldn’t be best for me.\\n\\nI was then treated by Dr. John Quivin, and he is simply the best! I have severe anxiety when it comes to dental procedures, along with a really bad case of TMJ. He was incredibly patient and understanding throughout the process. He always made sure I had enough time to rest while working on my teeth and never made me feel rushed or uncomfortable. He is genuinely kind, and words cannot express how much I appreciate him.\\n\\nAnother great thing about this clinic is that they have an on-site laboratory, which means that anything that needs to be made or adjusted can be done much faster and installed right away without having to wait days.\\n\\nI highly recommend this clinic! Everyone on the team is accommodating, kind, and genuinely helpful. I am beyond happy with the results of my smile restoration and couldn't be more grateful for the care I received.\\n\\nJust keep in mind that they can get quite busy, so I highly recommend booking your appointment in advance.\\n\\nThank you to the entire team for giving me a smile I can be confident and happy with!\",\"Images\":null,\"When\":\"a month ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT21KSlFuTXRabXg1VEdrNWVVeFdUMlp6VDBSUWNHYxAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/101095874558027498414/reviews?hl=en-US\",\"posted_at_unix_micros\":1795300552794441,\"updated_at_unix_micros\":1795300552794441,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"I would give this clinic more than 5 stars if I could! I found them on Google while searching for a clinic for my total smile restoration, and I can honestly say that their service is above and beyond expectations.\\n\\nThe front desk staff are very accommodating, kind, and helpful. They patiently answered all my questions before I booked my appointment and were honest about what would and wouldn’t be best for me.\\n\\nI was then treated by Dr. John Quivin, and he is simply the best! I have severe anxiety when it comes to dental procedures, along with a really bad case of TMJ. He was incredibly patient and understanding throughout the process. He always made sure I had enough time to rest while working on my teeth and never made me feel rushed or uncomfortable. He is genuinely kind, and words cannot express how much I appreciate him.\\n\\nAnother great thing about this clinic is that they have an on-site laboratory, which means that anything that needs to be made or adjusted can be done much faster and installed right away without having to wait days.\\n\\nI highly recommend this clinic! Everyone on the team is accommodating, kind, and genuinely helpful. I am beyond happy with the results of my smile restoration and couldn't be more grateful for the care I received.\\n\\nJust keep in mind that they can get quite busy, so I highly recommend booking your appointment in advance.\\n\\nThank you to the entire team for giving me a smile I can be confident and happy with!\",\"text_translated\":\"\",\"published_at\":\"2026-11-21T22:35:52.794441Z\"},{\"Name\":\"Triscia Nicole Paña\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjXohfbUi8S4DgVf8QJ164JYoiC0y7_xU8zcPSSZbv6uxV1nhLtmkA=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"I will definitely recommend this clinic! They have accommodating staff and nice doctors. Their prices are also affordable! 😊\",\"Images\":null,\"When\":\"a year ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT2xSWE1XcE1VR0Z3ZVZGRVgzTnlNbEpvTTJGS05GRRAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/102446832370360726269/reviews?hl=en-US\",\"posted_at_unix_micros\":1753951669174058,\"updated_at_unix_micros\":1753951669174058,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"I will definitely recommend this clinic! They have accommodating staff and nice doctors. Their prices are also affordable! 😊\",\"text_translated\":\"\",\"published_at\":\"2025-07-31T08:47:49.174058Z\"},{\"Name\":\"Millet Cruz\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjUIVkMKkFS7mHL_5B3RiybpyVsUtqTjRUWUd4flhEwM3ZedVXQ=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"Doctors and staff are accommodating and nice to patient. Affordable price on dentures.\",\"Images\":null,\"When\":\"a year ago\",\"review_id\":\"ChdDSUhNMG9nS0VJQ0FnTUR3ejlhWW93RRAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/104166777045534576745/reviews?hl=en-US\",\"posted_at_unix_micros\":1743215476545513,\"updated_at_unix_micros\":1743215476545513,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"Doctors and staff are accommodating and nice to patient. Affordable price on dentures.\",\"text_translated\":\"\",\"reply_text\":\"Thank you, ma'am! :)\",\"reply_text_original\":\"Thank you maam! :)\",\"reply_language\":\"fil\",\"reply_translated_lang\":\"en\",\"reply_posted_at_unix_micros\":1743230401000000,\"reply_updated_at_unix_micros\":1743230401000000,\"published_at\":\"2025-03-29T02:31:16.545513Z\"},{\"Name\":\"Luis Arcilla\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a/ACg8ocI6cEUH2GQhksLscaHw11ieXfql13X2cRCc4uo1vgHCzjUo4Q=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"✅️Great Service\\n✅️Great Quality Products\\n✅️ Very accommodating staff\\n✅️ With warranty\",\"Images\":null,\"When\":\"a year ago\",\"review_id\":\"ChdDSUhNMG9nS0VJQ0FnTUR3cFlLQXBnRRAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/109175823003098748264/reviews?hl=en-US\",\"posted_at_unix_micros\":1743052589192252,\"updated_at_unix_micros\":1743052589192252,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"✅️Great Service\\n✅️Great Quality Products\\n✅️ Very accommodating staff\\n✅️ With warranty\",\"text_translated\":\"\",\"published_at\":\"2025-03-27T05:16:29.192252Z\"},{\"Name\":\"Jassi Chavez\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a/ACg8ocJIUceUPUft-60MBxgGGYg9lD0s72yyeBrFMzPidkkDgF79Zg=s120-c-rp-mo-br100\",\"Rating\":3,\"Description\":\"Satisfied costumer here💓💓💓\",\"Images\":null,\"When\":\"a year ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT2twYVlsa3hhV1p0YW5CWGREUXllVEYyUzFWS2JIYxAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":3,\"author_url\":\"https://www.google.com/maps/contrib/117986726909340008866/reviews?hl=en-US\",\"posted_at_unix_micros\":1753958473444009,\"updated_at_unix_micros\":1753958601482164,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"Satisfied costumer here💓💓💓\",\"text_translated\":\"\",\"published_at\":\"2025-07-31T10:41:13.444009Z\"}]",
+      "user_reviews_extended": "null",
+      "emails": [],
+      "review_collection": "null",
+      "social_links": "",
+      "audit": {
+        "problems": [
+          {
+            "issue": "Relying solely on a third-party social media page (Facebook login wall) as the primary web presence.",
+            "impact": "Prospective patients without a Facebook account cannot view clinic information, hours, services, or contact details, leading to immediate drop-off and lost appointments.",
+            "severity": "high"
+          },
+          {
+            "issue": "Lack of an independent, SEO-optimized business website with structured schema markup for a dental clinic.",
+            "impact": "The clinic misses out on valuable local search engine traffic (e.g., 'dentist near me') from Google and other search engines.",
+            "severity": "high"
+          },
+          {
+            "issue": "Absence of integrated online booking or direct conversion pathways.",
+            "impact": "Friction in the appointment scheduling process forces potential patients to message manually or call, reducing conversion rates.",
+            "severity": "medium"
+          }
+        ],
+        "opportunities": [
+          "Develop a dedicated, mobile-responsive business website showcasing services, dentist credentials, patient reviews, and an online appointment scheduler.",
+          "Implement Local SEO strategies (Google Business Profile) pointing to the official website to capture high-intent local search traffic.",
+          "Integrate click-to-call and automated messaging widgets on a primary website to streamline patient inquiries."
+        ],
+        "summary": "The business currently relies entirely on a Facebook profile restricted by a login wall, severely limiting its digital visibility and accessibility to potential patients. Investing in a dedicated, optimized website will capture organic search traffic, establish professional credibility, and drive direct patient bookings.",
+        "url": "https://www.facebook.com/bovicdentalclinicandlab",
+        "business_type": "business"
+      },
+      "outreach": {
+        "subject": "Quick thought on Aivien Dental and Laboratory Clinic's online presence",
+        "body": "Hi there,\n\nI came across Aivien Dental and Laboratory Clinic while looking for local care, but noticed your main page sits behind a Facebook login wall. That means prospective patients without an account miss out on your hours and services entirely—and without an independent website, you're also missing out on all that local Google search traffic.\n\nWe actually put together a quick, clean demo of what a dedicated site with online booking could look like for you.\n\nWould it be useful if I sent it over?\n\nBest,\nRahul\n\n---\nIf you'd prefer not to hear from me again, just reply 'unsubscribe' and I'll remove you right away.",
+        "provider": "gemini"
+      }
+    },
+    {
+      "input_id": "9c537220-863f-4f46-91eb-c6a9a79428f0",
+      "link": "https://www.google.com/maps/place/Premium+Smile+Dental+Clinic/data=!4m7!3m6!1s0x3397cb00691e7c8d:0x136a265ef8df873a!8m2!3d14.6006104!4d120.9852816!16s%2Fg%2F11yc5606qn!19sChIJjXweaQDLlzMROoff-F4mahM?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+      "title": "Premium Smile Dental Clinic",
+      "category": "Dental clinic",
+      "address": "826 Gonzalo Puyat St, Quiapo, Manila, 1001 Metro Manila, Philippines",
+      "open_hours": "{\"Friday\":[\"9 AM–5 PM\"],\"Monday\":[\"9 AM–5 PM\"],\"Saturday\":[\"9 AM–5 PM\"],\"Sunday\":[\"9 AM–5 PM\"],\"Thursday\":[\"9 AM–5 PM\"],\"Tuesday\":[\"9 AM–5 PM\"],\"Wednesday\":[\"9 AM–5 PM\"]}",
+      "popular_times": "{}",
+      "website": "https://www.facebook.com/share/1BAXv8qV47/?mibextid=wwXIfr",
+      "phone": "+63 993 813 8523",
+      "plus_code": "JX2P+64 Manila, Metro Manila, Philippines",
+      "review_count": "55",
+      "review_rating": "4.500000",
+      "reviews_per_rating": "{\"1\":4,\"2\":0,\"3\":3,\"4\":3,\"5\":45}",
+      "latitude": "14.600610",
+      "longitude": "120.985282",
+      "cid": "1398972823596140346",
+      "status": "",
+      "descriptions": "",
+      "reviews_link": "",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgrXkhj06V_U6WZhEvLpclbYh6AaI_mpJdVOY9G-FJLpSbPlnRjPMMGIlg-htFcCT-PBfF3ky7cjym506auHIIvzqIhN2WZrk6k-A5b-oCDvu_msqWxM0No5xWMPVvUW6OKx85hAQ=w408-h725-k-no",
+      "timezone": "Asia/Manila",
+      "price_range": "",
+      "data_id": "0x3397cb00691e7c8d:0x136a265ef8df873a",
+      "street_view_url": "",
+      "place_id": "ChIJjXweaQDLlzMROoff-F4mahM",
+      "images": "[]",
+      "reservations": "null",
+      "order_online": "null",
+      "menu": "{\"link\":\"\",\"source\":\"\"}",
+      "owner": "{\"id\":\"107502933753192052834\",\"name\":\"Premium Smile Dental Clinic (Owner)\",\"link\":\"https://www.google.com/maps/contrib/107502933753192052834\"}",
+      "complete_address": "{\"borough\":\"Quiapo\",\"street\":\"826 Gonzalo Puyat St\",\"city\":\"Manila\",\"postal_code\":\"\",\"state\":\"Metro Manila\",\"country\":\"PH\"}",
+      "credit_cards_accepted": "",
+      "about": "null",
+      "user_reviews": "[{\"Name\":\"Mark Lapada\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a/ACg8ocL9fIqRDLqP1T3sZIK6x-bN7VSxXUXOQTdr5jlL5GJ0eo5YMXSx=s120-c-rp-mo-br100\",\"Rating\":1,\"Description\":\"I would strongly discourage anyone considering this clinic.\\n\\nMy girlfriend recently underwent her first root canal procedure at this clinic, and unfortunately, the experience was extremely disappointing.\\n\\nFrom the beginning, the dentist's attitude came across as unwelcoming. Even while explaining the procedure, her tone made my girlfriend feel as though she was inconveniencing her or that she wasn't particularly interested in treating her. What made matters worse was how she responded when my girlfriend experienced pain during the procedure. Instead of reassuring her, the dentist appeared irritated and remarked, \\\"Ma'am, tatagal tayo dito.\\\" This is someone's first root canal experience. A little patience and reassurance should be the bare minimum, not something a patient has to ask for.\\n\\nMy girlfriend also got the impression that she was being judged based on her appearance and perceived financial capability. Whether intentional or not, the way she was treated made her feel as though the dentist assumed she couldn't afford their services. A patient's appearance or financial background should never determine the level of respect and professionalism they receive.\\n\\nWhat disappointed us further was the complete lack of proper aftercare instructions. My girlfriend was left confused about what she should and shouldn't do after the procedure. When everything was finished, the dentist simply said, \\\"Tapos na po, ma'am.\\\" No meaningful explanation of what to expect during recovery, no proper aftercare reminders, and no clear guidance on the next steps. It felt as though the dentist's responsibility ended the moment the procedure was completed.\\n\\nWe understand that dental procedures can be challenging and that dentists have demanding schedules. However, that does not excuse making patients feel like a burden for experiencing pain or asking questions. Patients deserve compassion, clear communication, and basic courtesy, especially when undergoing an unfamiliar and potentially intimidating procedure.\\n\\nA dental clinic should provide more than just the technical completion of a procedure. It should also provide an environment where patients feel safe, respected, and properly informed. Unfortunately, my girlfriend left this clinic feeling confused, uncomfortable, and disappointed rather than reassured.\",\"Images\":null,\"When\":\"4 weeks ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT25Fek4xUXhaREJMU2pKdGJVWnhhelpQYkhSWFkyYxAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":1,\"author_url\":\"https://www.google.com/maps/contrib/117431596686021821329/reviews?hl=en-US\",\"posted_at_unix_micros\":1795933529860716,\"updated_at_unix_micros\":1795933529860716,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"I would strongly discourage anyone considering this clinic.\\n\\nMy girlfriend recently underwent her first root canal procedure at this clinic, and unfortunately, the experience was extremely disappointing.\\n\\nFrom the beginning, the dentist's attitude came across as unwelcoming. Even while explaining the procedure, her tone made my girlfriend feel as though she was inconveniencing her or that she wasn't particularly interested in treating her. What made matters worse was how she responded when my girlfriend experienced pain during the procedure. Instead of reassuring her, the dentist appeared irritated and remarked, \\\"Ma'am, tatagal tayo dito.\\\" This is someone's first root canal experience. A little patience and reassurance should be the bare minimum, not something a patient has to ask for.\\n\\nMy girlfriend also got the impression that she was being judged based on her appearance and perceived financial capability. Whether intentional or not, the way she was treated made her feel as though the dentist assumed she couldn't afford their services. A patient's appearance or financial background should never determine the level of respect and professionalism they receive.\\n\\nWhat disappointed us further was the complete lack of proper aftercare instructions. My girlfriend was left confused about what she should and shouldn't do after the procedure. When everything was finished, the dentist simply said, \\\"Tapos na po, ma'am.\\\" No meaningful explanation of what to expect during recovery, no proper aftercare reminders, and no clear guidance on the next steps. It felt as though the dentist's responsibility ended the moment the procedure was completed.\\n\\nWe understand that dental procedures can be challenging and that dentists have demanding schedules. However, that does not excuse making patients feel like a burden for experiencing pain or asking questions. Patients deserve compassion, clear communication, and basic courtesy, especially when undergoing an unfamiliar and potentially intimidating procedure.\\n\\nA dental clinic should provide more than just the technical completion of a procedure. It should also provide an environment where patients feel safe, respected, and properly informed. Unfortunately, my girlfriend left this clinic feeling confused, uncomfortable, and disappointed rather than reassured.\",\"text_translated\":\"\",\"reply_text_original\":\"Thank you for bringing this to our attention. We’re concerned to hear that your girlfriend felt judged and unsupported when she was in pain, and that she left unsure about her aftercare. Every patient deserves to be treated with respect, have their pain taken seriously, and receive clear guidance before they leave.\\n\\nWe’d like to review what happened and follow up with her directly. Could you ask her to send us a private message through our clinic page so we can look into her concerns and help with any aftercare questions?\",\"reply_language\":\"en\",\"reply_posted_at_unix_micros\":1796065693000000,\"reply_updated_at_unix_micros\":1796065693000000,\"published_at\":\"2026-11-29T06:25:29.860716Z\"},{\"Name\":\"Ortega, Carl Lester D.\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjXUKxVCyKHIm5YDe6foQV1FBZziU1PezULQWwVOpfsIJxR3_LM=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"All of the staff is very comfortable and easy to talk with all of the concerns and questions that I’ve been asked.\\n\\nI’ve been experiencing insecurities for the past years of my life, and I must say that premium smile helped me accomplish this achievement.\\n\\nEsp Doc Terrence is very accommodating and professional, friendly, and bubbly.\\n\\nI highly recommended this dental clinic.\",\"Images\":null,\"When\":\"8 months ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT2xFeFRuVXhRbXMxU3pST2EwMWFWVVZIV2tORlNtYxAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/112030367609259143337/reviews?hl=en-US\",\"posted_at_unix_micros\":1774856593123795,\"updated_at_unix_micros\":1774856593123795,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"All of the staff is very comfortable and easy to talk with all of the concerns and questions that I’ve been asked.\\n\\nI’ve been experiencing insecurities for the past years of my life, and I must say that premium smile helped me accomplish this achievement.\\n\\nEsp Doc Terrence is very accommodating and professional, friendly, and bubbly.\\n\\nI highly recommended this dental clinic.\",\"text_translated\":\"\",\"published_at\":\"2026-03-30T07:43:13.123795Z\"},{\"Name\":\"Xy Alejandro\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a/ACg8ocJwFWPwVr53-YZsb9fxCiUhfq5KJi1dx2rt-FZ63kInfjgGAN0=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"I’m very satisfied with my teeth and the overall service. At nung naiask konsila na need ko only till 30th due to my flight at nasunod naman and all the staff and si doc ay very approachable and they give us good service. 😁\",\"Images\":null,\"When\":\"8 months ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT2xOeFduUXdkRXRPU1dSVVYyOU5jbm8zYWtsVWVXYxAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/106941213642898426539/reviews?hl=en-US\",\"posted_at_unix_micros\":1774693186484129,\"updated_at_unix_micros\":1774693186484129,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"I’m very satisfied with my teeth and the overall service. At nung naiask konsila na need ko only till 30th due to my flight at nasunod naman and all the staff and si doc ay very approachable and they give us good service. 😁\",\"text_translated\":\"\",\"published_at\":\"2026-03-28T10:19:46.484129Z\"},{\"Name\":\"Fudalan, Mike Vincent R.\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjXzvxQkOJxJOkRBKuI_wbbhp9hOlEoC10qg-jxPaFoKT5Oi2QzF=s120-c-rp-mo-br100\",\"Rating\":3,\"Description\":\"Is it normal to be charged 2k for 1 tooth removal? I was confused after the check up the doctor didn't discuss price or anything i felt like i was left in the dark on purpose. Other than that the procedure was ok.\",\"Images\":null,\"When\":\"6 months ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT2pkVllXeHROM1JDTVZKME1tSm1OWEZwVG5FMlRsRRAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":3,\"author_url\":\"https://www.google.com/maps/contrib/107874111884097430287/reviews?hl=en-US\",\"posted_at_unix_micros\":1781271968200521,\"updated_at_unix_micros\":1781271968200521,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"Is it normal to be charged 2k for 1 tooth removal? I was confused after the check up the doctor didn't discuss price or anything i felt like i was left in the dark on purpose. Other than that the procedure was ok.\",\"text_translated\":\"\",\"published_at\":\"2026-06-12T13:46:08.200521Z\"},{\"Name\":\"Azenith Molas\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjWt-9e2RdUHyJgHrxgi4tUN7LjwocgZ9iLBD2RDboZVbh_bTFWR=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"Doc wilson is very great! Wish i could return for the next zirconia crown plan. Bery satisfied. Thanks 😊\",\"Images\":null,\"When\":\"6 months ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT2sxSmRFRnJkVWhtVHpVNWFIVjFNV1kwYlVGcGFtYxAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/116429769899144414323/reviews?hl=en-US\",\"posted_at_unix_micros\":1780394180760475,\"updated_at_unix_micros\":1780394180760475,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"Doc wilson is very great! Wish i could return for the next zirconia crown plan. Bery satisfied. Thanks 😊\",\"text_translated\":\"\",\"published_at\":\"2026-06-02T09:56:20.760475Z\"}]",
+      "user_reviews_extended": "null",
+      "emails": [],
+      "review_collection": "null",
+      "social_links": "",
+      "audit": {
+        "problems": [
+          {
+            "issue": "Reliance on a third-party social media page (Facebook) as the primary digital storefront instead of an independent business website.",
+            "impact": "Limits brand credibility, custom user experience, advanced service booking capabilities, and search engine optimization (SEO) control.",
+            "severity": "high"
+          },
+          {
+            "issue": "Lack of integrated online scheduling or direct appointment-booking tools within the provided digital presence.",
+            "impact": "Friction for potential patients looking to book dental services quickly, potentially leading to lost leads.",
+            "severity": "medium"
+          },
+          {
+            "issue": "Absence of structured schema markup for local healthcare providers on an independent domain.",
+            "impact": "Reduces local search visibility when prospective patients search for dental clinics in Manila or Quiapo.",
+            "severity": "medium"
+          }
+        ],
+        "opportunities": [
+          "Develop a dedicated, mobile-optimized business website featuring a direct appointment booking system and detailed service pages.",
+          "Implement local SEO strategies (Google Business Profile optimization alongside a custom site) to capture high-intent local search traffic in Manila.",
+          "Display patient testimonials, before-and-after galleries, and clear pricing or insurance information prominently to build trust."
+        ],
+        "summary": "Premium Smile Dental Clinic currently relies solely on a Facebook page for its online presence, which limits its professional credibility, lead generation capabilities, and search engine reach. Establishing a dedicated website with online booking and local SEO will help capture more patients in the Manila area.",
+        "url": "https://www.facebook.com/share/1BAXv8qV47/?mibextid=wwXIfr",
+        "business_type": "business"
+      },
+      "outreach": {
+        "subject": "Quick thought on Premium Smile's online booking",
+        "body": "Hi there,\n\nI was looking at Premium Smile Dental Clinic's Facebook page and noticed how active your community is, but relying entirely on social media makes it tough for new patients to easily book appointments or find you on Google in Manila.\n\nWithout a dedicated website and online scheduling, you might be missing out on folks trying to book after hours.\n\nWe actually put together a quick live demo of what a simple site with integrated booking could look like for you.\n\nWould it be useful if I sent it over?\n\nBest,\nRahul\n\n---\nIf you'd prefer not to hear from me again, just reply 'unsubscribe' and I'll remove you right away.",
+        "provider": "gemini"
+      }
+    }
+  ],
+  "store_stats": {
+    "new": 1
+  }
+}
