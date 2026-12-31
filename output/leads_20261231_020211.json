@@ -1,0 +1,126 @@
+{
+  "success": true,
+  "query": "dental clinic in Manila",
+  "started": "2026-12-31T02:01:26.761482",
+  "finished": "2026-12-31T02:02:11.404418",
+  "scraped_count": 6,
+  "skipped_known": 0,
+  "enriched_count": 2,
+  "leads": [
+    {
+      "input_id": "539b75c8-3ae6-454b-8a58-5fb9163ce23c",
+      "link": "https://www.google.com/maps/place/White+House+Dental+Clinic+-+SM+San+Lazaro/data=!4m7!3m6!1s0x3397b5fd0afa8d47:0xc52c10f65e5929bf!8m2!3d14.6176396!4d120.9859957!16s%2Fg%2F1td4m6_p!19sChIJR436Cv21lzMRvylZXvYQLMU?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+      "title": "White House Dental Clinic - SM San Lazaro",
+      "category": "Dental clinic",
+      "address": "Lower Ground Floor, SM San Lazaro, Felix Huertas St, Corner Lacson Ave, Santa Cruz, Manila, 1014 Metro Manila, Philippines",
+      "open_hours": "{\"Friday\":[\"10 AM–9 PM\"],\"Monday\":[\"10 AM–9 PM\"],\"Saturday\":[\"10 AM–9 PM\"],\"Sunday\":[\"10 AM–9 PM\"],\"Thursday\":[\"10 AM–9 PM\"],\"Tuesday\":[\"10 AM–9 PM\"],\"Wednesday\":[\"10 AM–9 PM\"]}",
+      "popular_times": "{}",
+      "website": "",
+      "phone": "+63 935 343 9000",
+      "plus_code": "JX9P+39 Manila, Metro Manila, Philippines",
+      "review_count": "656",
+      "review_rating": "4.900000",
+      "reviews_per_rating": "{\"1\":10,\"2\":2,\"3\":3,\"4\":38,\"5\":603}",
+      "latitude": "14.617640",
+      "longitude": "120.985996",
+      "cid": "14207749574777973183",
+      "status": "",
+      "descriptions": "",
+      "reviews_link": "",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg0Q707dpdmMvpdSqjjHJQg_Mo-luGWlh5jJaM946R7HC5R7Q7W0iEso5eFzM-odspbfXulvaSKZolDIvbNJdx27Vp7Bqp6CcmVdmLYKlpmy2bi3ejGde_Lo88jyqpGX31C2ohf=w427-h240-k-no",
+      "timezone": "Asia/Manila",
+      "price_range": "",
+      "data_id": "0x3397b5fd0afa8d47:0xc52c10f65e5929bf",
+      "street_view_url": "",
+      "place_id": "ChIJR436Cv21lzMRvylZXvYQLMU",
+      "images": "[]",
+      "reservations": "null",
+      "order_online": "null",
+      "menu": "{\"link\":\"\",\"source\":\"\"}",
+      "owner": "{\"id\":\"100757703022357429394\",\"name\":\"White House Dental Clinic - SM San Lazaro (Owner)\",\"link\":\"https://www.google.com/maps/contrib/100757703022357429394\"}",
+      "complete_address": "{\"borough\":\"Santa Cruz\",\"street\":\"Lower Ground Floor, SM San Lazaro, Felix Huertas St, Corner Lacson Ave\",\"city\":\"Manila\",\"postal_code\":\"1014\",\"state\":\"Metro Manila\",\"country\":\"PH\"}",
+      "credit_cards_accepted": "",
+      "about": "[{\"id\":\"accessibility\",\"name\":\"Accessibility\",\"options\":[{\"name\":\"Wheelchair accessible entrance\",\"enabled\":true},{\"name\":\"Wheelchair accessible parking lot\",\"enabled\":true},{\"name\":\"Wheelchair accessible restroom\",\"enabled\":true}]}]",
+      "user_reviews": "[{\"Name\":\"finn\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjXQsyi5WgDo6pGP-W-C-hWnk1ie6icX_rBZz-hWfWsgAK99f7rc=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"My experience was wonderful! From the desk to the surgery - I was comfortable and was well informed. Doc Mark was generous with explanations and kind with handling the surgery. Doc She also assisted and was gentle and accomodating. I hope more people visit this clinic.\",\"Images\":null,\"When\":\"4 months ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT2sxT2RHWmFNa0l4Y1hSUWIzY3lPWEZEZFVkWlNYYxAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/117019166947699054962/reviews?hl=en-US\",\"posted_at_unix_micros\":1785492863449772,\"updated_at_unix_micros\":1785492863449772,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"My experience was wonderful! From the desk to the surgery - I was comfortable and was well informed. Doc Mark was generous with explanations and kind with handling the surgery. Doc She also assisted and was gentle and accomodating. I hope more people visit this clinic.\",\"text_translated\":\"\",\"published_at\":\"2026-07-31T10:14:23.449772Z\"},{\"Name\":\"Reign Laberinto\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a/ACg8ocJjXu-AcGKVEOPG4MQ7cAje-zEpKQmBX-LdhbC4dg8gm0RZgg=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"i got my x-ray panoramic in this clinic, and it didn't take an hour, they are good at talking and explaining, the staff is nice, friendly and easy to talk too, the place is nice and clean, the sofa is comfortable and soft 💯, overall 100000/10\",\"Images\":null,\"When\":\"2 months ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT2tkcWRDMWhZVkJYZDJwbmRGWmFjWEl3WjJaRU9WRRAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/106797618508508284538/reviews?hl=en-US\",\"posted_at_unix_micros\":1792592608262566,\"updated_at_unix_micros\":1792592608262566,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"i got my x-ray panoramic in this clinic, and it didn't take an hour, they are good at talking and explaining, the staff is nice, friendly and easy to talk too, the place is nice and clean, the sofa is comfortable and soft 💯, overall 100000/10\",\"text_translated\":\"\",\"published_at\":\"2026-10-21T14:23:28.262566Z\"},{\"Name\":\"EN B\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjVki8dkZXx4YjqOSIZauHvvzNMphnGhJ6Xn-NGQHNlBAbtUnkI=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"Very convenient. High quality service.\",\"Images\":[\"https://lh3.googleusercontent.com/grass-cs/AL4_8Wi7gXTPA7rPh7WoopvvORpo7OmYIUpkHsv9XyfCIccRWsQf7tg0-nwkcU2qb8UNdtuSus3rFe-VDXhPLscgKvE3sgWXISyTLfZW-BYR18zLMsoED_0S3EC7Gzjc0H4mlgPtoESHUg_Sq75p=k-no\"],\"When\":\"4 months ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT2pWc2FIWjZYekpUYWw5UVpUZ3hlVkF0VDAxeVQwRRAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/117252176059684440299/reviews?hl=en-US\",\"posted_at_unix_micros\":1785658974132911,\"updated_at_unix_micros\":1785659053470955,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"Very convenient. High quality service.\",\"text_translated\":\"\",\"published_at\":\"2026-08-02T08:22:54.132911Z\"},{\"Name\":\"Mila Guada Mae Barcelona\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjUMpjL5HYK3699xtBemclpUdLV0_Wnc5zULGQm4L26dMcspp_lz=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"Excellent service! Been having dental problems that really hit my self esteem (not able to smile and eat properly). Super tagal kong dinelay magpaayos ng teeth until one random afternoon after my duty, I stumbled into this clinic sa SM. Had my teeth fixed and dentures done in less than a week!! Super kind staff (sorry po hindi ko na nakuha yung names nila Ma'am) and super thankful to Dr. Velasco for helping me restore my confidence. 🩷 10/10 would recommend! Worth it lahat, and ang bilis ng service. Thank you very much po!\",\"Images\":null,\"When\":\"6 months ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT21WZmNtdE5ObWxQVXpkd2JqUkphVlJMVVhodGVHYxAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/102602826526045083344/reviews?hl=en-US\",\"posted_at_unix_micros\":1782285343193631,\"updated_at_unix_micros\":1782285343193631,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"Excellent service! Been having dental problems that really hit my self esteem (not able to smile and eat properly). Super tagal kong dinelay magpaayos ng teeth until one random afternoon after my duty, I stumbled into this clinic sa SM. Had my teeth fixed and dentures done in less than a week!! Super kind staff (sorry po hindi ko na nakuha yung names nila Ma'am) and super thankful to Dr. Velasco for helping me restore my confidence. 🩷 10/10 would recommend! Worth it lahat, and ang bilis ng service. Thank you very much po!\",\"text_translated\":\"\",\"published_at\":\"2026-06-24T07:15:43.193631Z\"},{\"Name\":\"Klyde Jay Eugenio\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjVrcfyS3GK41zH4-hKnUNf0dUITeZniAQbdPpX_wCOAwFFbk0va=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"Great service, accommodating environment also! Thank you so much Doc!\",\"Images\":null,\"When\":\"4 months ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT2pKa1Zra3lVbk5IV0dNeVNVVjVjRXhKYkhSRk9YYxAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/103138798442943217882/reviews?hl=en-US\",\"posted_at_unix_micros\":1786699931985145,\"updated_at_unix_micros\":1786699931985145,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"Great service, accommodating environment also! Thank you so much Doc!\",\"text_translated\":\"\",\"published_at\":\"2026-08-14T09:32:11.985145Z\"}]",
+      "user_reviews_extended": "null",
+      "emails": [],
+      "review_collection": "null",
+      "social_links": "",
+      "audit": {
+        "problems": [],
+        "summary": "No website"
+      },
+      "outreach": {
+        "subject": "",
+        "body": ""
+      }
+    },
+    {
+      "input_id": "539b75c8-3ae6-454b-8a58-5fb9163ce23c",
+      "link": "https://www.google.com/maps/place/Millennium+Smiles+Dental+Center/data=!4m7!3m6!1s0x3397c9d83cef122d:0x5fd751ce9f48e5ba!8m2!3d14.5623234!4d120.9956042!16s%2Fg%2F11j9369hnc!19sChIJLRLvPNjJlzMRuuVIn85R118?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+      "title": "Millennium Smiles Dental Center",
+      "category": "Dental clinic",
+      "address": "3F, Millennium Smiles Dental Center, R Square Mall, Taft Ave, Malate, Manila, 1009 Metro Manila, Philippines",
+      "open_hours": "{\"Friday\":[\"Closed\"],\"Monday\":[\"Closed\"],\"Saturday\":[\"10 AM–6 PM\"],\"Sunday\":[\"9 AM–5 PM\"],\"Thursday\":[\"10 AM–6 PM\"],\"Tuesday\":[\"10 AM–6 PM\"],\"Wednesday\":[\"Closed\"]}",
+      "popular_times": "{}",
+      "website": "https://millenniumsmilesdc.com/",
+      "phone": "+63 928 503 8576",
+      "plus_code": "HX6W+W6 Manila, Metro Manila, Philippines",
+      "review_count": "73",
+      "review_rating": "4.900000",
+      "reviews_per_rating": "{\"1\":1,\"2\":0,\"3\":0,\"4\":0,\"5\":72}",
+      "latitude": "14.562323",
+      "longitude": "120.995604",
+      "cid": "6906078501473412538",
+      "status": "",
+      "descriptions": "",
+      "reviews_link": "",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiJumAMk303nXqspO_Tk_Xr4qItzmTvWCR3ycOXpuT5d1VQv_BjDUcDB1Tn9azcdF1JQhqioMrpIRE2AhidWWZz8KRkJWCWMVUZss7Se247Xwn3Jsr54GVmLkvFTcm9x-zGMU0=w408-h408-k-no",
+      "timezone": "Asia/Manila",
+      "price_range": "",
+      "data_id": "0x3397c9d83cef122d:0x5fd751ce9f48e5ba",
+      "street_view_url": "",
+      "place_id": "ChIJLRLvPNjJlzMRuuVIn85R118",
+      "images": "[]",
+      "reservations": "null",
+      "order_online": "null",
+      "menu": "{\"link\":\"\",\"source\":\"\"}",
+      "owner": "{\"id\":\"108894182157430954333\",\"name\":\"Millennium Smiles Dental Center (Owner)\",\"link\":\"https://www.google.com/maps/contrib/108894182157430954333\"}",
+      "complete_address": "{\"borough\":\"Malate\",\"street\":\"3F, R Square Mall, Taft Ave\",\"city\":\"Manila\",\"postal_code\":\"1009\",\"state\":\"Metro Manila\",\"country\":\"PH\"}",
+      "credit_cards_accepted": "",
+      "about": "[{\"id\":\"accessibility\",\"name\":\"Accessibility\",\"options\":[{\"name\":\"Wheelchair accessible restroom\",\"enabled\":true},{\"name\":\"Wheelchair accessible seating\",\"enabled\":true}]}]",
+      "user_reviews": "[{\"Name\":\"Joed Vince Jinon\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a/ACg8ocKbFK3oGWmFIHa4_kyv6c21IUj-uVzzu-F_WVTAX9O3YJrKsA=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"I had an excellent experience at Millennium Smiles! I recently had my wisdom tooth surgery here, and I can honestly say that everything went beyond my expectations. The service was excellent, and the facilities and equipment were impressive.\\n\\nSpecial thanks to Dr. Alyssa, who was incredibly kind, accommodating, and professional. She has very gentle hands, and the whole procedure was surprisingly painless and comfortable. I never felt nervous because I was in good hands.\\n\\nI'm truly grateful for the wonderful experience. Highly recommended ang Millennium Smiles, especially kay Dr. Alyssa! Thank you so much for taking good care of me. Definitely a 5-star experience! ❤️\",\"Images\":null,\"When\":\"a month ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT25sbWVGWlBaVXhGVldSblpUTkZjMlJDVm1wT01HYxAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/104291558819520508566/reviews?hl=en-US\",\"posted_at_unix_micros\":1793861021009563,\"updated_at_unix_micros\":1793861021009563,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"I had an excellent experience at Millennium Smiles! I recently had my wisdom tooth surgery here, and I can honestly say that everything went beyond my expectations. The service was excellent, and the facilities and equipment were impressive.\\n\\nSpecial thanks to Dr. Alyssa, who was incredibly kind, accommodating, and professional. She has very gentle hands, and the whole procedure was surprisingly painless and comfortable. I never felt nervous because I was in good hands.\\n\\nI'm truly grateful for the wonderful experience. Highly recommended ang Millennium Smiles, especially kay Dr. Alyssa! Thank you so much for taking good care of me. Definitely a 5-star experience! ❤️\",\"text_translated\":\"\",\"published_at\":\"2026-11-05T06:43:41.009563Z\"},{\"Name\":\"Cleinielle Meyre P. Valencerina\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjXK8IVBbKdCZHAlAJeBfGRD5Fdxo_GrrNMdgnpEsujU3LkZs6kQ=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"Wisdom tooth removal. Dentists are friendly, considerate and hindi mabigat ang kamay. Despite my unique case of having abnormal shaped roots they explained the procedure, pre- surgery and post surgery very clearly and in great detail in order for me to understand.\",\"Images\":null,\"When\":\"a month ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT2xvNFpEUjNUbWRUVTB4U1Qxb3liMGhaTUROV1JYYxAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/111947014888505013109/reviews?hl=en-US\",\"posted_at_unix_micros\":1795515467468726,\"updated_at_unix_micros\":1795515467468726,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"Wisdom tooth removal. Dentists are friendly, considerate and hindi mabigat ang kamay. Despite my unique case of having abnormal shaped roots they explained the procedure, pre- surgery and post surgery very clearly and in great detail in order for me to understand.\",\"text_translated\":\"\",\"published_at\":\"2026-11-24T10:17:47.468726Z\"},{\"Name\":\"Allyssa Gwyn Pinoon\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjUAF2oL81ayxE_wbNZZwp7IB10ehWqliYXxQIkP3OLAAL9bfNw=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"Had the best experience with the dentists, especially Dr. Aly! Felt comfortable and safe throughout and the staff is very accommodating!\",\"Images\":null,\"When\":\"a week ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT2tOU1IyWXRUbGhJUVdWc1IzcEdSRGcxTVcxa1ltYxAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/106610929820484994689/reviews?hl=en-US\",\"posted_at_unix_micros\":1797664178418396,\"updated_at_unix_micros\":1797664178418396,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"Had the best experience with the dentists, especially Dr. Aly! Felt comfortable and safe throughout and the staff is very accommodating!\",\"text_translated\":\"\",\"published_at\":\"2026-12-19T07:09:38.418396Z\"},{\"Name\":\"Sabrina Regalario\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a/ACg8ocIjWnjqCqTv1BZ3NE3c7YLG7AOuDIjxmzWCyfkDJ6-K_fycFL0=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"Thank you Dr. Alyssa and assistant Ms. Jovy for a pleasant experience. I had my impacted wisdom tooth removed today and I’m satisfied with the service they provided. Both were very nice and highly skilled professionals. Very much like Dr. Aly for her expertise and practical skills - magaan ang kamay pero pulido gumawa. Highly recommend their team, they take care of their patients very well during and post-operation— provide complete care instructions and inform patients of their case. Plus points for the coziness and cleanliness of their clinic, high tech rin ang equipment. The service I got was worth the price I paid 🙂\",\"Images\":null,\"When\":\"Edited a year ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT2s5MmRUZHFkRTFuVUZoaU16VXhOVTV1VTJaNlpGRRAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/112155619563508683904/reviews?hl=en-US\",\"posted_at_unix_micros\":1759565917665477,\"updated_at_unix_micros\":1759654993948960,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"Thank you Dr. Alyssa and assistant Ms. Jovy for a pleasant experience. I had my impacted wisdom tooth removed today and I’m satisfied with the service they provided. Both were very nice and highly skilled professionals. Very much like Dr. Aly for her expertise and practical skills - magaan ang kamay pero pulido gumawa. Highly recommend their team, they take care of their patients very well during and post-operation— provide complete care instructions and inform patients of their case. Plus points for the coziness and cleanliness of their clinic, high tech rin ang equipment. The service I got was worth the price I paid 🙂\",\"text_translated\":\"\",\"published_at\":\"2025-10-04T08:18:37.665477Z\"},{\"Name\":\"Shaina Heart Pineda\",\"ProfilePicture\":\"https://lh3.googleusercontent.com/a-/ALV-UjUcaOb-jPFMJXtfCcwFa0HVSuUMf9v2nF-ScHt-C6sITXwM87U=s120-c-rp-mo-br100\",\"Rating\":5,\"Description\":\"I had cleaning and laser wisdom tooth removal, and it was an excellent experience from start to finish. Dr. Aly was very accommodating, highly skillful, and made the whole procedure comfortable. The post-op instructions were very clear and helpful. I would definitely recommend Dr. Aly and the clinic. :) Thank you so much po!\",\"Images\":null,\"When\":\"a year ago\",\"review_id\":\"Ci9DQUlRQUNvZENodHljRjlvT2s5T1EwZE9hWHBXZVRodVpuSXpTRXhVTFVKeFJFRRAB\",\"source\":\"Google\",\"rating_scale\":5,\"rating_float\":5,\"author_url\":\"https://www.google.com/maps/contrib/108573490822177206796/reviews?hl=en-US\",\"posted_at_unix_micros\":1765610545010711,\"updated_at_unix_micros\":1765610545010711,\"language\":\"en\",\"translated_lang\":\"\",\"text_original\":\"I had cleaning and laser wisdom tooth removal, and it was an excellent experience from start to finish. Dr. Aly was very accommodating, highly skillful, and made the whole procedure comfortable. The post-op instructions were very clear and helpful. I would definitely recommend Dr. Aly and the clinic. :) Thank you so much po!\",\"text_translated\":\"\",\"published_at\":\"2025-12-13T07:22:25.010711Z\"}]",
+      "user_reviews_extended": "null",
+      "emails": [
+        "%20millenniumsmilesdentalcenter@gmail.com",
+        "millenniumsmilesdentalcenter@gmail.com"
+      ],
+      "review_collection": "null",
+      "social_links": "https://facebook.com/Millenniumsmilesdc",
+      "audit": {
+        "problems": [
+          {
+            "issue": "Missing Organization Logo in Schema Markup",
+            "impact": "The JSON-LD Organization schema has empty values for the logo URL (`url` and `contentUrl` are blank), which can hinder Google's Knowledge Graph display and local SEO authority.",
+            "severity": "medium"
+          }
+        ],
+        "opportunities": [
+          "Implement LocalBusiness schema markup instead of generic Organization schema to enhance local search rankings for dental services in Manila.",
+          "Add geo-coordinates and specific address fields to the structured data to improve visibility in local map packs."
+        ],
+        "summary": "The website for Millennium Smiles Dental Center has a solid SEO foundation using WordPress and Yoast, but lacks optimized LocalBusiness schema details necessary for maximizing local search engine visibility in Manila.",
+        "url": "https://millenniumsmilesdc.com/",
+        "business_type": "business"
+      },
+      "outreach": {
+        "subject": "Quick thought on Millennium Smiles Dental Center's local search presence",
+        "body": "Hi there,\n\nI was looking over the Millennium Smiles Dental Center site and noticed the solid foundation you've built using WordPress. \n\nWhile poking around under the hood, I spotted a small gap in the local schema markup: the organization logo values are currently blank. Fixing that helps Google cleanly connect your brand to its Knowledge Graph, giving your local SEO authority a nice little nudge in Manila.\n\nWe put together a quick, live demo showing the corrected code in place.\n\nWould it be useful if I sent it over?\n\nBest,\nRahul\n\n---\nIf you'd prefer not to hear from me again, just reply 'unsubscribe' and I'll remove you right away.",
+        "provider": "gemini"
+      }
+    }
+  ],
+  "store_stats": {
+    "new": 1
+  }
+}
